@@ -96,7 +96,12 @@ let msgT;const msg=(t,e)=>{$("msg").textContent=t||"";$("msg").style.color=e?"va
 const vnd=n=>(n||0).toLocaleString("vi-VN")+" đ", d=ms=>ms?new Date(ms).toLocaleString("vi-VN"):"—";
 const isLiteApp=s=>/lite/i.test(String(s||""));
 const appBadge=s=>{const raw=String(s||"").trim();const lite=isLiteApp(raw);const ver=raw.replace(/^TPlay\s*(Lite|Auto)\s*/i,"");return `<span class="app-tag ${lite?"app-lite":"app-auto"}">${lite?"TPlay Lite":"TPlay Auto"}${ver?" · "+esc(ver):""}</span>`};
-const planVi={trial:"Dùng thử",month:"1 tháng",year:"1 năm",lifetime:"Vĩnh viễn"};
+const planVi={trial:"Dùng thử",month:"1 tháng",year:"1 năm",lifetime:"Vĩnh viễn",dash_all:"Trọn bộ 9 bảng lái",dash_map_hud:"BL Bản đồ",dash_liquid:"BL CarPlay",dash_sport:"BL Cụm đồng hồ",dash_glass:"BL Siêu xe",dash_garage:"BL Xe của tôi",dash_aurora:"BL Cực quang",dash_cyber:"BL Đua đêm",dash_sky_zen:"BL Sắc trời",dash_jet_hud:"BL Chiến đấu cơ"};
+const DASH_LIST=[
+  ["map_hud","Bản đồ"],["liquid","CarPlay"],["garage","Xe của tôi"],
+  ["sport","Cụm đồng hồ"],["glass","Siêu xe"],["aurora","Cực quang"],
+  ["cyber","Đua đêm"],["sky_zen","Sắc trời"],["jet_hud","Chiến đấu cơ"]
+];
 async function login(){
   const r=await fetch("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key="+KEY,{method:"POST",headers:{"Content-Type":"application/json"},
     body:JSON.stringify({email:$("em").value.trim(),password:$("pw").value,returnSecureToken:true})}).then(r=>r.json());
@@ -184,6 +189,14 @@ function show(r){
   <button onclick="act('setPlan','lifetime')">Đặt vĩnh viễn</button><button class="sec" onclick="act('unbindDevice')">Gỡ thiết bị</button>
   <button class="dan" onclick="act('setPlan','expired')">Cho hết hạn</button></div>
   <div class="row" style="margin-top:8px"><input id="np" placeholder="Mật khẩu mới (≥ 6 ký tự)" style="flex:3"><button style="flex:0;white-space:nowrap" onclick="act('resetPassword',$('np').value)">Đặt lại mật khẩu</button></div>
+  <h3>Bảng lái cao cấp (${(r.dashboards||[]).length}/${DASH_LIST.length}) <span class="mut" style="font-weight:400">(Tối giản luôn miễn phí · bấm từng ô để mở/khóa)</span></h3>
+  <div class="row" style="margin-bottom:6px">
+    ${DASH_LIST.map(([id,name])=>{const on=(r.dashboards||[]).includes(id);return `<button style="flex:0 1 auto;background:${on?"var(--ok)":"#26324a"};color:#fff" onclick="act('${on?"lockDashboard":"unlockDashboard"}','${id}')">${on?"✓ ":"🔒 "}${name}</button>`}).join("")}
+  </div>
+  <div class="row">
+    <button style="flex:0 1 auto" onclick="act('unlockDashboard','all')">Mở khóa tất cả 9 bảng lái</button>
+    <button class="dan" style="flex:0 1 auto" onclick="act('lockDashboard','all')">Khóa hết bảng lái</button>
+  </div>
   <h3>Đơn hàng</h3><table><tr><th>Mã</th><th>Gói</th><th>Số tiền</th><th>KM</th><th>Trạng thái</th><th>Ngày</th></tr>
   ${(r.orders||[]).map(o=>`<tr><td>${o.code}</td><td>${planVi[o.plan]||o.plan}</td><td>${o.currency==="USD"?`US$${o.usd} <span class="mut">PayPal</span>`:vnd(o.amount)}</td><td>${esc(o.promo||"")}</td><td>${o.status}</td><td>${d(o.createdAt)}</td></tr>`).join("")}</table>
   <h3>Nhật ký khách gửi</h3>${(r.logs||[]).length?r.logs.map(l=>`<p><b>${l.id}</b> · ${d(l.at)} · ${appBadge(l.app)} · ${esc(l.device)}<br>${esc(l.note)}</p><pre>${esc(l.text)}</pre>`).join(""):'<p class="mut">Chưa có.</p>'}`;
