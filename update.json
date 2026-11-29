@@ -1,14 +1,12 @@
 {
-  "version": "1.7.1",
-  "versionCode": 10701,
+  "version": "1.7.2",
+  "versionCode": 10702,
   "date": "29/11/2026",
   "notes": [
-    "Bộ 10 bảng lái cao cấp (Tối giản miễn phí, mở khóa lẻ 20.000đ hoặc trọn bộ 120.000đ theo tài khoản)",
-    "Bảng lái Xe của tôi (Showroom Studio) kèm 15 mẫu xe Việt Nam tách nền & tự động tách nền AI",
-    "Giao diện điện thoại tối ưu: Thiết lập nhanh 3 bước, tab Bảng lái có ảnh mô phỏng & chọn bản đồ 1 chạm",
-    "Giữ nguyên bản sửa lỗi lệch vùng cảm ứng chia màn hình Hyundai GEN5 Wide"
+    "Hỗ trợ điều khiển đầy đủ qua phím xoay / cần gạt (rotary / D-pad) trên cả 10 bảng lái cho xe không cảm ứng",
+    "Bấm Back để đóng nhanh bảng chọn giao diện & bảng chọn xe Showroom"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.1/TPlayAuto-1.7.1.apk",
-  "sha256": "b71bf7fe2299f2ec752474683f5a4a9f35f51fb95bd72e481a6d87cafad09a28",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.2/TPlayAuto-1.7.2.apk",
+  "sha256": "8e30cb4ce6d21083c0f104590cd3fab499eee38ad106cd4e693bd040e7febbdb",
   "size": 34109690
 }
