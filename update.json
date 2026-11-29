@@ -1,11 +1,12 @@
 {
-  "version": "1.6.9",
-  "versionCode": 10609,
-  "date": "27/11/2026",
+  "version": "1.7.0",
+  "versionCode": 10700,
+  "date": "29/11/2026",
   "notes": [
-    "Sửa lỗi không kéo được thanh chia để đổi kích thước các ô trên màn xe"
+    "Sửa lỗi lệch vùng cảm ứng trên màn rộng chia màn hình (như Hyundai GEN5 Wide), bấm được đầy đủ các ô",
+    "Ghi thêm thông tin vùng cảm ứng vào nhật ký kết nối để dễ chẩn đoán"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.6.9/TPlayAuto-1.6.9.apk",
-  "sha256": "6b74b015cf62f3c956becc5782622a28c15ec975622ed7fc585c35c738ff54ee",
-  "size": 32106080
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.0/TPlayAuto-1.7.0.apk",
+  "sha256": "9878c719082c2e464cbda75f4ff9644b5760b611fceb052a8df7e89d8e44e9cc",
+  "size": 34006366
 }
