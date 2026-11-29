@@ -1,12 +1,11 @@
 {
-  "version": "1.7.3",
-  "versionCode": 10703,
+  "version": "1.7.4",
+  "versionCode": 10704,
   "date": "29/11/2026",
   "notes": [
-    "Sửa lỗi không kết nối được trên một số đầu xe (như Kia Seltos Motrex MS400A) do gói ServiceDiscoveryRequest vượt quá 1 frame",
-    "Ghi thêm dung lượng gói ServiceDiscoveryRequest vào nhật ký giao thức chi tiết"
+    "Sửa lỗi bỏ qua gói ServiceDiscoveryResponse không mã hóa trên một số đầu xe (như Kia Seltos Motrex MS400A), giúp kết nối thành công cả USB và không dây"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.3/TPlayAuto-1.7.3.apk",
-  "sha256": "e397c3a85fc8761cc6bc784af8561f3e9e683bf72f4615f5b763ec200d54c56f",
-  "size": 34109690
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.4/TPlayAuto-1.7.4.apk",
+  "sha256": "a4b93573dfdc5e534d20d2610bcb6294afccc2b0aa31f9f33130fdfd391dad67",
+  "size": 34109686
 }
