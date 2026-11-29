@@ -1,11 +1,12 @@
 {
-  "version": "1.7.4",
-  "versionCode": 10704,
+  "version": "1.7.5",
+  "versionCode": 10705,
   "date": "29/11/2026",
   "notes": [
-    "Sửa lỗi bỏ qua gói ServiceDiscoveryResponse không mã hóa trên một số đầu xe (như Kia Seltos Motrex MS400A), giúp kết nối thành công cả USB và không dây"
+    "Bấm ô tìm kiếm trên màn xe (Maps, YouTube, VIETMAP...) hiện bàn phím trực tiếp trên màn hình xe",
+    "Hỗ trợ điều khiển phím xoay / cần gạt (rotary / D-pad) trên cả 10 bảng lái cho xe không cảm ứng"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.4/TPlayAuto-1.7.4.apk",
-  "sha256": "a4b93573dfdc5e534d20d2610bcb6294afccc2b0aa31f9f33130fdfd391dad67",
-  "size": 34109686
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.5/TPlayAuto-1.7.5.apk",
+  "sha256": "f74186d0b54f8f4baa791b3143b28a18ca31d461e2db4b4d8edd99ca394a5226",
+  "size": 34109690
 }
