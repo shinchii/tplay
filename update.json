@@ -1,12 +1,12 @@
 {
-  "version": "1.7.2",
-  "versionCode": 10702,
+  "version": "1.7.3",
+  "versionCode": 10703,
   "date": "29/11/2026",
   "notes": [
-    "Hỗ trợ điều khiển đầy đủ qua phím xoay / cần gạt (rotary / D-pad) trên cả 10 bảng lái cho xe không cảm ứng",
-    "Bấm Back để đóng nhanh bảng chọn giao diện & bảng chọn xe Showroom"
+    "Sửa lỗi không kết nối được trên một số đầu xe (như Kia Seltos Motrex MS400A) do gói ServiceDiscoveryRequest vượt quá 1 frame",
+    "Ghi thêm dung lượng gói ServiceDiscoveryRequest vào nhật ký giao thức chi tiết"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.2/TPlayAuto-1.7.2.apk",
-  "sha256": "8e30cb4ce6d21083c0f104590cd3fab499eee38ad106cd4e693bd040e7febbdb",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.3/TPlayAuto-1.7.3.apk",
+  "sha256": "e397c3a85fc8761cc6bc784af8561f3e9e683bf72f4615f5b763ec200d54c56f",
   "size": 34109690
 }
