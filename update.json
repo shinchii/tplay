@@ -1,11 +1,13 @@
 {
-  "version": "1.7.8",
-  "versionCode": 10708,
+  "version": "1.7.9",
+  "versionCode": 10709,
   "date": "30/11/2026",
   "notes": [
-    "Hỗ trợ thông báo Popup có hình ảnh ngay khi mở app trên điện thoại (quản lý trực tiếp từ trang Quản trị)"
+    "Ra mắt bảng lái cao cấp mới \"Xe của VIP\" (50.000đ vĩnh viễn): sân khấu Showroom siêu sang ánh sáng kép, đồng hồ Hyper-HUD tốc độ & dẫn đường bản đồ trực tiếp.",
+    "Tùy chọn màu sơn xe trực tiếp (9 màu: Màu gốc, Trắng ngọc, Đen bóng, Xám Titan, Đỏ Ruby, Xanh Đại Dương, Xanh Ngọc, Vàng Cát, Tím Ánh Kim) đồng bộ ánh sáng nền.",
+    "Bấm biển số xe của riêng bạn ngay trong app (hỗ trợ Biển trắng xe cá nhân, Biển vàng xe dịch vụ hoặc ẩn biển) và xem trước trực tiếp trước khi mua."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.8/TPlayAuto-1.7.8.apk",
-  "sha256": "916784da857c6280426c413fda33d510780f38a5484f4de44b4dab91cf3408b3",
-  "size": 33670490
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.9/TPlayAuto-1.7.9.apk",
+  "sha256": "52ca8399f3b9f8ce0087f2b36bdf4d700f39f6341e82b4bbdc5801f396e29ec3",
+  "size": 33720050
 }

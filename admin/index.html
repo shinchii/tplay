@@ -140,9 +140,9 @@ let msgT;const msg=(t,e)=>{$("msg").textContent=t||"";$("msg").style.color=e?"va
 const vnd=n=>(n||0).toLocaleString("vi-VN")+" đ", d=ms=>ms?new Date(ms).toLocaleString("vi-VN"):"—";
 const isLiteApp=s=>/lite/i.test(String(s||""));
 const appBadge=s=>{const raw=String(s||"").trim();const lite=isLiteApp(raw);const ver=raw.replace(/^TPlay\s*(Lite|Auto)\s*/i,"");return `<span class="app-tag ${lite?"app-lite":"app-auto"}">${lite?"TPlay Lite":"TPlay Auto"}${ver?" · "+esc(ver):""}</span>`};
-const planVi={trial:"Dùng thử",month:"1 tháng",year:"1 năm",lifetime:"Vĩnh viễn",dash_all:"Trọn bộ 9 bảng lái",dash_map_hud:"BL Bản đồ",dash_liquid:"BL CarPlay",dash_sport:"BL Cụm đồng hồ",dash_glass:"BL Siêu xe",dash_garage:"BL Xe của tôi",dash_aurora:"BL Cực quang",dash_cyber:"BL Đua đêm",dash_sky_zen:"BL Sắc trời",dash_jet_hud:"BL Chiến đấu cơ"};
+const planVi={trial:"Dùng thử",month:"1 tháng",year:"1 năm",lifetime:"Vĩnh viễn",dash_all:"Trọn bộ 9 bảng lái",dash_vip_garage:"BL Xe của VIP",dash_map_hud:"BL Bản đồ",dash_liquid:"BL CarPlay",dash_sport:"BL Cụm đồng hồ",dash_glass:"BL Siêu xe",dash_garage:"BL Xe của tôi",dash_aurora:"BL Cực quang",dash_cyber:"BL Đua đêm",dash_sky_zen:"BL Sắc trời",dash_jet_hud:"BL Chiến đấu cơ"};
 const DASH_LIST=[
-  ["map_hud","Bản đồ"],["liquid","CarPlay"],["garage","Xe của tôi"],
+  ["vip_garage","★ Xe của VIP"],["map_hud","Bản đồ"],["liquid","CarPlay"],["garage","Xe của tôi"],
   ["sport","Cụm đồng hồ"],["glass","Siêu xe"],["aurora","Cực quang"],
   ["cyber","Đua đêm"],["sky_zen","Sắc trời"],["jet_hud","Chiến đấu cơ"]
 ];
@@ -188,7 +188,7 @@ function renderUsers(){
    <td><b style="color:var(--pri)">${esc(u.identifier)||"—"}</b>${u.trialDenied?' <span class="mut" title="Máy này đã dùng thử ở tài khoản khác">(máy cũ)</span>':""}${u.clockSkew?' <span style="color:var(--err)" title="Đồng hồ điện thoại lệch xa giờ thật">⏱ chỉnh giờ</span>':""}</td>
    <td>${planVi[u.plan]||u.plan||"—"}</td><td style="color:${c}">${s}</td>
    <td>${u.plan==="lifetime"?"—":(u.expiresAt?new Date(u.expiresAt).toLocaleDateString("vi-VN"):"—")}</td>
-   <td>${dc?`<b style="color:var(--ok)">${dc}/9</b>`:'<span class="mut">0</span>'}</td>
+   <td>${dc?`<b style="color:var(--ok)">${dc}/${DASH_LIST.length}</b>`:'<span class="mut">0</span>'}</td>
    <td>${u.paid?vnd(u.paid):'<span class="mut">0</span>'}</td><td>${esc(u.deviceName)||"—"}</td>
    <td>${u.createdAt?new Date(u.createdAt).toLocaleDateString("vi-VN"):"—"}</td></tr>`}).join("")}</table></div>`;
 }
@@ -240,7 +240,7 @@ function show(r){
     ${DASH_LIST.map(([id,name])=>{const on=(r.dashboards||[]).includes(id);return `<button style="flex:0 1 auto;background:${on?"var(--ok)":"#26324a"};color:#fff" onclick="act('${on?"lockDashboard":"unlockDashboard"}','${id}')">${on?"✓ ":"🔒 "}${name}</button>`}).join("")}
   </div>
   <div class="row">
-    <button style="flex:0 1 auto" onclick="act('unlockDashboard','all')">Mở khóa tất cả 9 bảng lái</button>
+    <button style="flex:0 1 auto" onclick="act('unlockDashboard','all')">Mở khóa tất cả bảng lái</button>
     <button class="dan" style="flex:0 1 auto" onclick="act('lockDashboard','all')">Khóa hết bảng lái</button>
   </div>
   <h3>Đơn hàng</h3><table><tr><th>Mã</th><th>Gói</th><th>Số tiền</th><th>KM</th><th>Trạng thái</th><th>Ngày</th></tr>
