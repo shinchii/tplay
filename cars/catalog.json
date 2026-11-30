@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "cars": [
+    { "id": "vinfast_vf8", "name": "VinFast VF 8", "brand": "VinFast", "file": "vinfast_vf8.webp", "colors": { "red": "vinfast_vf8_red.webp", "white": "vinfast_vf8_white.webp" } },
+    { "id": "vinfast_vf3", "name": "VinFast VF 3", "brand": "VinFast", "file": "vinfast_vf3.webp", "colors": {} },
+    { "id": "vinfast_vf5", "name": "VinFast VF 5", "brand": "VinFast", "file": "vinfast_vf5.webp", "colors": {} },
+    { "id": "vinfast_vf6", "name": "VinFast VF 6", "brand": "VinFast", "file": "vinfast_vf6.webp", "colors": { "white": "vinfast_vf6_white.webp" } },
+    { "id": "vinfast_vf7", "name": "VinFast VF 7", "brand": "VinFast", "file": "vinfast_vf7.webp", "colors": { "red": "vinfast_vf7_red.webp" } },
+    { "id": "vinfast_vf9", "name": "VinFast VF 9", "brand": "VinFast", "file": "vinfast_vf9.webp", "colors": {} },
+    { "id": "vinfast_vfe34", "name": "VinFast VF e34", "brand": "VinFast", "file": "vinfast_vfe34.webp", "colors": { "green": "vinfast_vfe34_green.webp" } },
+    { "id": "vinfast_lux_a", "name": "VinFast Lux A2.0", "brand": "VinFast", "file": "vinfast_lux_a.webp", "colors": { "black": "vinfast_lux_a_black.webp" } },
+    { "id": "vinfast_lux_sa", "name": "VinFast Lux SA2.0", "brand": "VinFast", "file": "vinfast_lux_sa.webp", "colors": { "white": "vinfast_lux_sa_white.webp" } },
+
+    { "id": "toyota_corolla_cross", "name": "Toyota Corolla Cross", "brand": "Toyota", "file": "toyota_corolla_cross.webp", "colors": {} },
+    { "id": "toyota_vios", "name": "Toyota Vios", "brand": "Toyota", "file": "toyota_vios.webp", "colors": {} },
+    { "id": "toyota_camry", "name": "Toyota Camry", "brand": "Toyota", "file": "toyota_camry.webp", "colors": {} },
+    { "id": "toyota_veloz", "name": "Toyota Veloz Cross", "brand": "Toyota", "file": "toyota_veloz.webp", "colors": {} },
+    { "id": "toyota_innova_cross", "name": "Toyota Innova Cross", "brand": "Toyota", "file": "toyota_innova_cross.webp", "colors": {} },
+    { "id": "toyota_fortuner", "name": "Toyota Fortuner", "brand": "Toyota", "file": "toyota_fortuner.webp", "colors": {} },
+    { "id": "toyota_yaris_cross", "name": "Toyota Yaris Cross", "brand": "Toyota", "file": "toyota_yaris_cross.webp", "colors": {} },
+    { "id": "toyota_raize", "name": "Toyota Raize", "brand": "Toyota", "file": "toyota_raize.webp", "colors": {} },
+
+    { "id": "mazda_cx5", "name": "Mazda CX-5", "brand": "Mazda", "file": "mazda_cx5.webp", "colors": {} },
+    { "id": "mazda_3", "name": "Mazda 3", "brand": "Mazda", "file": "mazda_3.webp", "colors": {} },
+    { "id": "mazda_cx8", "name": "Mazda CX-8", "brand": "Mazda", "file": "mazda_cx8.webp", "colors": {} },
+
+    { "id": "honda_crv", "name": "Honda CR-V", "brand": "Honda", "file": "honda_crv.webp", "colors": {} },
+    { "id": "honda_city", "name": "Honda City", "brand": "Honda", "file": "honda_city.webp", "colors": {} },
+    { "id": "honda_civic", "name": "Honda Civic", "brand": "Honda", "file": "honda_civic.webp", "colors": {} },
+    { "id": "honda_hrv", "name": "Honda HR-V", "brand": "Honda", "file": "honda_hrv.webp", "colors": {} },
+
+    { "id": "hyundai_tucson", "name": "Hyundai Tucson", "brand": "Hyundai", "file": "hyundai_tucson.webp", "colors": {} },
+    { "id": "hyundai_santafe", "name": "Hyundai Santa Fe", "brand": "Hyundai", "file": "hyundai_santafe.webp", "colors": {} },
+    { "id": "hyundai_accent", "name": "Hyundai Accent", "brand": "Hyundai", "file": "hyundai_accent.webp", "colors": {} },
+    { "id": "hyundai_creta", "name": "Hyundai Creta", "brand": "Hyundai", "file": "hyundai_creta.webp", "colors": {} },
+
+    { "id": "kia_carnival", "name": "Kia Carnival", "brand": "Kia", "file": "kia_carnival.webp", "colors": {} },
+    { "id": "kia_seltos", "name": "Kia Seltos", "brand": "Kia", "file": "kia_seltos.webp", "colors": {} },
+    { "id": "kia_sonet", "name": "Kia Sonet", "brand": "Kia", "file": "kia_sonet.webp", "colors": {} },
+    { "id": "kia_k3", "name": "Kia K3", "brand": "Kia", "file": "kia_k3.webp", "colors": {} },
+
+    { "id": "mitsubishi_xpander", "name": "Mitsubishi Xpander", "brand": "Mitsubishi", "file": "mitsubishi_xpander.webp", "colors": {} },
+    { "id": "mitsubishi_xforce", "name": "Mitsubishi Xforce", "brand": "Mitsubishi", "file": "mitsubishi_xforce.webp", "colors": {} },
+
+    { "id": "ford_ranger", "name": "Ford Ranger", "brand": "Ford", "file": "ford_ranger.webp", "colors": {} },
+    { "id": "ford_everest", "name": "Ford Everest", "brand": "Ford", "file": "ford_everest.webp", "colors": {} },
+    { "id": "ford_territory", "name": "Ford Territory", "brand": "Ford", "file": "ford_territory.webp", "colors": {} },
+
+    { "id": "mercedes_glc", "name": "Mercedes-Benz GLC", "brand": "Xe sang", "file": "mercedes_glc.webp", "colors": {} },
+    { "id": "mercedes_e_class", "name": "Mercedes-Benz E-Class", "brand": "Xe sang", "file": "mercedes_e_class.webp", "colors": {} },
+    { "id": "lexus_rx", "name": "Lexus RX", "brand": "Xe sang", "file": "lexus_rx.webp", "colors": {} }
+  ]
+}

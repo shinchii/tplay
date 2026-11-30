@@ -1,13 +1,13 @@
 {
-  "version": "1.7.9",
-  "versionCode": 10709,
+  "version": "1.7.10",
+  "versionCode": 10710,
   "date": "30/11/2026",
   "notes": [
-    "Ra mắt bảng lái cao cấp mới \"Xe của VIP\" (50.000đ vĩnh viễn): sân khấu Showroom siêu sang ánh sáng kép, đồng hồ Hyper-HUD tốc độ & dẫn đường bản đồ trực tiếp.",
-    "Tùy chọn màu sơn xe trực tiếp (9 màu: Màu gốc, Trắng ngọc, Đen bóng, Xám Titan, Đỏ Ruby, Xanh Đại Dương, Xanh Ngọc, Vàng Cát, Tím Ánh Kim) đồng bộ ánh sáng nền.",
-    "Bấm biển số xe của riêng bạn ngay trong app (hỗ trợ Biển trắng xe cá nhân, Biển vàng xe dịch vụ hoặc ẩn biển) và xem trước trực tiếp trước khi mua."
+    "Nâng cấp bảng lái \"Xe của VIP\": sử dụng ảnh 3D studio chuẩn từng màu sơn thật tải trực tiếp từ máy chủ (tự động lưu offline, không làm nặng app) và khắc phục hoàn toàn lỗi khi đổi màu xe.",
+    "Mở rộng kho xe VIP lên 40 dòng xe phổ biến tại Việt Nam (đầy đủ toàn bộ dàn xe VinFast: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Lux A2.0, Lux SA2.0 cùng Toyota, Mazda, Honda, Hyundai, Kia, Mitsubishi, Ford, Mercedes, Lexus) phân nhóm theo hãng dễ chọn.",
+    "Cập nhật ảnh xem trước 16:9 riêng cho bảng lái \"Xe của VIP\" trong cửa hàng bảng lái."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.9/TPlayAuto-1.7.9.apk",
-  "sha256": "52ca8399f3b9f8ce0087f2b36bdf4d700f39f6341e82b4bbdc5801f396e29ec3",
-  "size": 33720050
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.10/TPlayAuto-1.7.10.apk",
+  "sha256": "98c4556707bff142f9045b3b037d535ee4ffce16051149a0d1eea9017b7314f0",
+  "size": 33758671
 }
