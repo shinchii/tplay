@@ -302,6 +302,35 @@
     border-top: 1px solid var(--line); background: var(--surface);
   }
 
+  /* 10-Dashboard Showcase */
+  .dash-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 32px;
+  }
+  .dash-card {
+    background: #111520; border: 1px solid rgba(255, 255, 255, .10); border-radius: 22px;
+    overflow: hidden; transition: transform .2s ease, border-color .2s ease;
+  }
+  .dash-card:hover { transform: translateY(-3px); border-color: rgba(255, 255, 255, .24); }
+  .dash-thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #070a12; }
+  .dash-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in; }
+  .dash-badge {
+    position: absolute; top: 12px; right: 12px; padding: 5px 11px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: .01em; backdrop-filter: blur(8px);
+  }
+  .dash-badge.free { background: rgba(20, 83, 45, .90); color: #86efac; border: 1px solid rgba(134, 239, 172, .4); }
+  .dash-badge.paid { background: rgba(9, 13, 22, .86); color: #fde047; border: 1px solid rgba(253, 224, 71, .45); }
+  .dash-body { padding: 16px 18px 18px; }
+  .dash-body h3 { margin: 0 0 6px; font-size: 18px; color: #f5f7fc; letter-spacing: -.01em; }
+  .dash-body p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--dark-muted); }
+  .dash-bundle {
+    margin-top: 26px; padding: 22px 24px; border-radius: 24px;
+    background: linear-gradient(135deg, rgba(29, 78, 216, .32), rgba(124, 58, 237, .32));
+    border: 1px solid rgba(167, 139, 250, .35);
+    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  }
+  .dash-bundle h4 { margin: 0 0 6px; font-size: 18px; color: #fff; }
+  .dash-bundle p { margin: 0; font-size: 14px; color: rgba(255, 255, 255, .82); line-height: 1.5; }
+
   /* Lightbox Zoom */
   #zoom {
     position: fixed; inset: 0; background: rgba(0, 0, 0, .92);
@@ -312,7 +341,7 @@
 
   @media (max-width: 780px) {
     .nav-links { display: none; }
-    .hero-grid, .two-col, .plans { grid-template-columns: 1fr; }
+    .hero-grid, .two-col, .plans, .dash-grid { grid-template-columns: 1fr; }
     .hero-thumb { height: 132px; }
     .band { padding: 54px 0; }
     .shot { flex: 0 0 92%; }
@@ -331,6 +360,7 @@
     </a>
     <div class="nav-links">
       <a href="#tplay-auto">TPlay Auto</a>
+      <a href="#dashboards" data-en="Dashboards">Bảng lái</a>
       <a href="#tplay-lite">TPlay Lite</a>
       <a href="#compare" data-en="Compare">So sánh</a>
       <a href="#pricing" data-en="Pricing">Bảng giá</a>
@@ -471,6 +501,137 @@
           <li data-en="Automatic in-app updates: no need to download again from this page.">TPlay Auto tự động cập nhật bản mới ngay trong ứng dụng.</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2B: 10 PREMIUM DASHBOARDS OF TPLAY AUTO -->
+<section id="dashboards" class="band dark" style="padding-top:20px; border-top:1px solid rgba(255,255,255,.07);">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow" data-en="TPLAY AUTO · 10 AUTOMOTIVE DASHBOARDS">TPLAY AUTO · KHO 10 BẢNG LÁI CAO CẤP</p>
+      <h2 data-en="10 Luxury Dashboards.<br>Switch styles in one tap.">10 Bảng Lái Đẳng Cấp.<br>Đổi phong cách chỉ với 1 chạm.</h2>
+      <p class="sub" data-en="TPlay Auto opens directly on your dashboard with live navigation maps, GPS speedometer, media controls &amp; rotary-knob support. Tap any photo to zoom in.">Mỗi khi kết nối lên xe, TPlay Auto tự mở thẳng vào bảng lái kèm bản đồ trực tiếp (Google Maps, Vietmap, Waze…), tốc độ GPS, trình phát nhạc và hỗ trợ phím xoay xe không cảm ứng. Chạm vào từng ảnh để xem phóng to.</p>
+    </div>
+
+    <div class="dash-grid">
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-minimal.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Tối giản TPlay Auto">
+          <span class="dash-badge free" data-en="FREE WITH ACCOUNT">MIỄN PHÍ THEO TÀI KHOẢN</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Minimal Luxury">Tối giản</h3>
+          <p data-en="Obsidian &amp; champagne-gold minimalist cockpit with large navigation map and clean speedometer.">Phong cách sang trọng tối giản đen – vàng champagne chuẩn xe Đức kèm bản đồ lớn và thẻ nhạc tinh gọn.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-garage.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Xe của tôi Showroom Studio">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="My Car (Showroom Studio)">Xe của tôi (Showroom Studio)</h3>
+          <p data-en="3D illuminated showroom stage with 15 popular cars &amp; on-device AI background removal for your own car photo.">Sân khấu Showroom 3D ánh đèn LED kèm 15 mẫu xe phổ biến tại Việt Nam và AI tự động tách nền ảnh chụp xe thật của bạn.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-map-hud.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Bản đồ TPlay Auto">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Map HUD">Bản đồ</h3>
+          <p data-en="Edge-to-edge live navigation map with dual glowing circular speed &amp; turn-by-turn dials.">Bản đồ dẫn đường tràn viền kèm 2 đồng hồ tròn phát sáng tốc độ &amp; chỉ đường trực quan (ẩn/hiện 1 chạm).</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-carplay.webp" width="1280" height="720" loading="lazy" alt="Bảng lái CarPlay TPlay Auto">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3>CarPlay</h3>
+          <p data-en="Apple CarPlay-inspired layout with live map, wavy-scrubber media card &amp; smart suggestions.">Bố cục kính mờ phong cách Apple CarPlay hiện đại gồm bản đồ trực tiếp, thẻ nhạc sóng âm và thẻ gợi ý thông minh.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-sport.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Cụm đồng hồ thể thao">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Sport Cluster">Cụm đồng hồ</h3>
+          <p data-en="Angled wing digital speed &amp; power gauges flanking the live map with ECO / COMFORT / SPORT modes.">Cụm đồng hồ điện tử cánh chim hai bên bản đồ trung tâm cùng thanh chọn chế độ lái ECO · COMFORT · SPORT.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-supercar.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Siêu xe Supercar HUD">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Supercar HUD">Siêu xe</h3>
+          <p data-en="Sweeping 0–300 km/h top arc, carbon-gold telemetry &amp; interactive C · S · T drive-mode dial.">Thanh vòng tua 0–300 km/h vòm trên phong cách siêu xe, thông số hiệu năng và núm chuyển chế độ C · S · T.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-aurora.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Cực quang Aurora">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Aurora Ambient">Cực quang</h3>
+          <p data-en="Vibrant multi-orb aurora ambient glow with 4 switchable color palettes right from the dock.">Hiệu ứng ánh sáng cực quang rực rỡ lung linh ban đêm kèm 4 bảng màu đổi nhanh ngay trên thanh dock.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-cyber.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Đua đêm Cyberpunk">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Night Racer (Cyber)">Đua đêm</h3>
+          <p data-en="Electric cyan &amp; hot-pink cyberpunk cockpit with top LED speed strip for night drives.">Phong cách Cyberpunk xanh neon – hồng điện tử cá tính với dải LED tốc độ chạy ngang đỉnh màn hình.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-skyzen.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Sắc trời Sky Zen">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Sky Zen">Sắc trời</h3>
+          <p data-en="Warm sunset &amp; sky gradient mood cockpit with 4 sky themes and solar/lunar calendar clock.">Tông màu hoàng hôn &amp; bầu trời dịu mắt thư giãn với 4 sắc thái đổi nhanh kèm lịch âm dương tiện lợi.</p>
+        </div>
+      </article>
+
+      <article class="dash-card">
+        <div class="dash-thumb">
+          <img src="img/dash-jethud.webp" width="1280" height="720" loading="lazy" alt="Bảng lái Chiến đấu cơ Jet HUD">
+          <span class="dash-badge paid" data-en="20,000đ · Lifetime">20.000đ · Vĩnh viễn</span>
+        </div>
+        <div class="dash-body">
+          <h3 data-en="Fighter Jet HUD">Chiến đấu cơ</h3>
+          <p data-en="Emerald radar-green fighter cockpit with live compass tape, vertical speed ladder &amp; HUD reticle.">Buồng lái chiến đấu cơ xanh radar độc đáo với thước la bàn GPS chạy thật và thước đo tốc độ dọc.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="dash-bundle">
+      <div>
+        <h4 data-en="Unlock individually for 20,000đ — or get all 9 for 120,000đ (Save 60,000đ)">Mua lẻ 20.000đ / bảng lái — hoặc trọn bộ 9 bảng chỉ 120.000đ (tiết kiệm 60.000đ)</h4>
+        <p data-en="Minimal dashboard is included free with every TPlay Auto account. Purchased dashboards stay linked to your account permanently — even when switching phones.">Bảng lái <b>Tối giản</b> được tặng miễn phí cùng tài khoản TPlay Auto. Các bảng lái đã mua gắn <b>vĩnh viễn theo tài khoản</b>, đổi điện thoại mới vẫn giữ nguyên.</p>
+      </div>
+      <a class="btn amber" href="#tplay-auto" data-en="Get TPlay Auto">Tải TPlay Auto ngay</a>
     </div>
   </div>
 </section>
@@ -697,6 +858,14 @@
     }
     box.addEventListener("scroll", mark, { passive: true });
     mark();
+  });
+  document.querySelectorAll(".dash-card img").forEach(function (img) {
+    img.onclick = function () {
+      var z = document.createElement("div"); z.id = "zoom";
+      var im = document.createElement("img"); im.src = this.src; im.alt = this.alt;
+      z.appendChild(im); z.onclick = function () { z.remove(); };
+      document.body.appendChild(z);
+    };
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { var z = document.getElementById("zoom"); if (z) z.remove(); }
