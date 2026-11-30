@@ -1,13 +1,12 @@
 {
-  "version": "1.7.6",
-  "versionCode": 10706,
-  "date": "29/11/2026",
+  "version": "1.7.7",
+  "versionCode": 10707,
+  "date": "30/11/2026",
   "notes": [
-    "Luôn mở vào Bảng lái trước tiên khi kết nối lên xe; bấm nút dưới thanh Dock để mở chia màn hình",
-    "Tối ưu phím xoay / cần gạt trên cả 10 bảng lái: tự đặt tiêu điểm ở thanh Dock, phóng to nhẹ viền sáng, bấm Back nhảy về thanh Dock",
-    "Cập nhật hướng dẫn nhanh trên điện thoại: Bước 2 chọn bảng lái hiển thị trên xe"
+    "Làm mới toàn bộ 15 mẫu xe trong bảng lái \"Xe của tôi\" sang chuẩn 3D Studio đồng bộ, sắc nét và nhẹ hơn",
+    "Nâng cấp sân khấu Showroom: đèn viền đổi màu theo bìa nhạc, cảnh báo đỏ khi quá tốc độ, hiệu ứng vệt sáng tốc độ và phản chiếu sàn kính"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.6/TPlayAuto-1.7.6.apk",
-  "sha256": "d7e5ceb3c455c4ac74ba0c6af9a7a1219ce36f4d6d011302783235d3f5e01ee7",
-  "size": 34109690
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.7/TPlayAuto-1.7.7.apk",
+  "sha256": "3f0a4a5b3fed78807e3a40efea94df24fbbf3dd368f8c399218d5c9984ec5bbd",
+  "size": 33654102
 }
