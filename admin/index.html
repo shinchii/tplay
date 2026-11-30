@@ -139,11 +139,12 @@ function renderUsers(){
   const rows=ulist.filter(u=>(uf==="all"||ustate(u)===uf)&&(!q||(u.identifier+" "+u.deviceName).toLowerCase().includes(q)));
   const count=s=>ulist.filter(u=>ustate(u)===s).length;
   $("ulist").innerHTML=`<p class="mut">${rows.length} / ${ulist.length} tài khoản · dùng thử ${count("trial")} · còn hạn ${count("paid")} · vĩnh viễn ${count("lifetime")} · hết hạn ${count("expired")}${ulist.length>=1000?" · chỉ hiện 1000 tài khoản mới nhất":""}</p>
-  <div style="overflow-x:auto"><table><tr><th>Khách</th><th>Gói</th><th>Trạng thái</th><th>Hết hạn</th><th>Đã trả</th><th>Máy</th><th>Đăng ký</th></tr>
-  ${rows.map(u=>{const[s,c]=ustateVi[ustate(u)];return`<tr style="cursor:pointer" data-id="${esc(u.identifier)}" onclick="openUser(this.dataset.id)">
+  <div style="overflow-x:auto"><table><tr><th>Khách</th><th>Gói</th><th>Trạng thái</th><th>Hết hạn</th><th>Bảng lái</th><th>Đã trả</th><th>Máy</th><th>Đăng ký</th></tr>
+  ${rows.map(u=>{const[s,c]=ustateVi[ustate(u)];const dc=u.dashboardsCount||0;return`<tr style="cursor:pointer" data-id="${esc(u.identifier)}" onclick="openUser(this.dataset.id)">
    <td><b style="color:var(--pri)">${esc(u.identifier)||"—"}</b>${u.trialDenied?' <span class="mut" title="Máy này đã dùng thử ở tài khoản khác">(máy cũ)</span>':""}${u.clockSkew?' <span style="color:var(--err)" title="Đồng hồ điện thoại lệch xa giờ thật">⏱ chỉnh giờ</span>':""}</td>
    <td>${planVi[u.plan]||u.plan||"—"}</td><td style="color:${c}">${s}</td>
    <td>${u.plan==="lifetime"?"—":(u.expiresAt?new Date(u.expiresAt).toLocaleDateString("vi-VN"):"—")}</td>
+   <td>${dc?`<b style="color:var(--ok)">${dc}/9</b>`:'<span class="mut">0</span>'}</td>
    <td>${u.paid?vnd(u.paid):'<span class="mut">0</span>'}</td><td>${esc(u.deviceName)||"—"}</td>
    <td>${u.createdAt?new Date(u.createdAt).toLocaleDateString("vi-VN"):"—"}</td></tr>`}).join("")}</table></div>`;
 }
@@ -173,7 +174,8 @@ async function loadStats(){
    <div class="kpi"><span class="mut">Vĩnh viễn</span><b>${s.lifetime}</b></div>
    <div class="kpi"><span class="mut">Tỷ lệ mua</span><b>${s.conversion}%</b><span class="mut">${s.payers} người đã trả tiền</span></div></div>
    <h3>Doanh thu 14 ngày</h3><div class="bars">${s.last14.map(x=>`<div title="${x.day}: ${vnd(x.amount)}" style="height:${Math.round(x.amount*100/max)}%"></div>`).join("")}</div>
-   <p class="mut">Gói đã bán: 1 tháng ${s.plans.month} · 1 năm ${s.plans.year} · vĩnh viễn ${s.plans.lifetime}</p>`}catch(e){$("stats").textContent=e.message}
+   <p class="mut">Gói đã bán: 1 tháng ${s.plans.month} · 1 năm ${s.plans.year} · vĩnh viễn ${s.plans.lifetime}</p>
+   <p class="mut">Bảng lái đã bán: lẻ ${(s.dashboards&&s.dashboards.single)||0} · trọn bộ ${(s.dashboards&&s.dashboards.bundle)||0} · doanh thu bảng lái <b style="color:var(--ok)">${vnd((s.dashboards&&s.dashboards.revenue)||0)}</b></p>`}catch(e){$("stats").textContent=e.message}
 }
 async function find(){
   msg("");try{const r=await call("adminFind",{q:$("q").value});
