@@ -1,12 +1,11 @@
 {
-  "version": "1.7.7",
-  "versionCode": 10707,
+  "version": "1.7.8",
+  "versionCode": 10708,
   "date": "30/11/2026",
   "notes": [
-    "Làm mới toàn bộ 15 mẫu xe trong bảng lái \"Xe của tôi\" sang chuẩn 3D Studio đồng bộ, sắc nét và nhẹ hơn",
-    "Nâng cấp sân khấu Showroom: đèn viền đổi màu theo bìa nhạc, cảnh báo đỏ khi quá tốc độ, hiệu ứng vệt sáng tốc độ và phản chiếu sàn kính"
+    "Hỗ trợ thông báo Popup có hình ảnh ngay khi mở app trên điện thoại (quản lý trực tiếp từ trang Quản trị)"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.7/TPlayAuto-1.7.7.apk",
-  "sha256": "3f0a4a5b3fed78807e3a40efea94df24fbbf3dd368f8c399218d5c9984ec5bbd",
-  "size": 33654102
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.8/TPlayAuto-1.7.8.apk",
+  "sha256": "916784da857c6280426c413fda33d510780f38a5484f4de44b4dab91cf3408b3",
+  "size": 33670490
 }

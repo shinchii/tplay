@@ -57,7 +57,51 @@ pre{white-space:pre-wrap;background:#0e1422;padding:10px;border-radius:10px;max-
     <div class="card"><div class="tabs row" id="cf"><button class="on" data-a="all">Tất cả</button><button data-a="auto">TPlay Auto</button><button data-a="lite">TPlay Lite</button></div></div>
     <div class="card" id="crashes">Đang tải…</div>
   </section>
-  <section id="t-push" style="display:none"><div class="card"><h2>Gửi thông báo đến điện thoại khách</h2>
+  <section id="t-push" style="display:none">
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:center">
+        <h2 style="flex:1;margin:0">Popup trong app (có hình ảnh)</h2>
+        <span id="pop_status" class="mut" style="flex:0;white-space:nowrap">Đang tải…</span>
+      </div>
+      <p class="mut">Tự hiện 1 popup đẹp ngay khi khách mở TPlay Auto trên điện thoại (bản 1.7.8 trở lên). Không hiện trên màn hình ô tô khi đang lái.</p>
+      <div class="row">
+        <select id="pop_target">
+          <option value="all">Hiện cho: Tất cả người dùng</option>
+          <option value="trial">Chỉ khách đang dùng thử</option>
+          <option value="paid">Chỉ khách đã mua</option>
+          <option value="expired">Chỉ khách đã hết hạn</option>
+        </select>
+        <select id="pop_action" onchange="$('pop_url').style.display=this.value==='url'?'':'none'">
+          <option value="close">Nút bấm: Đóng popup</option>
+          <option value="dashboards">Nút bấm: Mở kho Bảng lái</option>
+          <option value="renew">Nút bấm: Mở gói / Gia hạn</option>
+          <option value="update">Nút bấm: Kiểm tra cập nhật</option>
+          <option value="url">Nút bấm: Mở link web / Zalo</option>
+        </select>
+      </div>
+      <input id="pop_title" placeholder="Tiêu đề popup (VD: Ra mắt bộ 15 xe 3D Studio mới!)" maxlength="120">
+      <textarea id="pop_body" placeholder="Nội dung thông báo..." maxlength="1500" rows="3"></textarea>
+      <div class="row">
+        <input id="pop_btn" placeholder="Chữ nút bấm (VD: Xem ngay)" maxlength="40">
+        <input id="pop_url" placeholder="https://zalo.me/... hoặc https://..." style="display:none">
+      </div>
+      <div class="row" style="align-items:center;margin-top:4px">
+        <input id="pop_img_url" placeholder="Dán link ảnh (https://...) hoặc chọn ảnh từ máy bên cạnh" oninput="previewPopupImg(this.value)" style="flex:3">
+        <label style="flex:0;white-space:nowrap;cursor:pointer;padding:9px 14px;border-radius:12px;background:#26324a;color:#fff;font-size:14px">
+          Chọn ảnh <input type="file" id="pop_file" accept="image/*" style="display:none" onchange="pickPopupImage(this)">
+        </label>
+        <button class="sec" type="button" style="flex:0;white-space:nowrap" onclick="clearPopupImg()">Xóa ảnh</button>
+      </div>
+      <div id="pop_preview_wrap" style="display:none;margin-top:8px">
+        <img id="pop_preview" style="max-width:100%;max-height:220px;border-radius:14px;border:1px solid #2c3446;display:block">
+      </div>
+      <div style="margin-top:8px">
+        <button onclick="savePopup(true)">Lưu &amp; Bật Popup (hiện cho mọi người)</button>
+        <button class="sec" onclick="savePopup(false)">Lưu (không hiện lại người đã đóng)</button>
+        <button class="dan" onclick="disablePopup()">Tắt Popup</button>
+      </div>
+    </div>
+    <div class="card"><h2>Gửi thông báo đẩy (Push Notification)</h2>
     <p class="mut">Khách nhận ngay trên thanh thông báo, kể cả khi không mở app. Chỉ máy cài TPlay Auto 1.4.8 trở lên và có dịch vụ Google Play mới nhận được.</p>
     <div class="row"><select id="ptarget" onchange="$('pq').style.display=this.value==='user'?'':'none'">
       <option value="all">Tất cả người cài app</option><option value="user">Một khách</option><option value="trial">Đang dùng thử</option>
@@ -160,7 +204,7 @@ document.querySelectorAll("#cf button").forEach(b=>b.onclick=()=>{
 document.querySelectorAll(".tabs:not(#uf):not(#lf):not(#cf) button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".tabs:not(#uf):not(#lf):not(#cf) button").forEach(x=>x.classList.toggle("on",x===b));
   ["stats","users","logs","promos","crashes","drives","push"].forEach(t=>$("t-"+t).style.display=t===b.dataset.t?"":"none");
-  if(b.dataset.t==="stats")loadStats(); if(b.dataset.t==="users"&&!ulist)loadUsers(); if(b.dataset.t==="promos")loadPromos(); if(b.dataset.t==="logs")loadLogs(); if(b.dataset.t==="crashes")loadCrashes(); if(b.dataset.t==="drives")loadDrives();
+  if(b.dataset.t==="stats")loadStats(); if(b.dataset.t==="users"&&!ulist)loadUsers(); if(b.dataset.t==="promos")loadPromos(); if(b.dataset.t==="logs")loadLogs(); if(b.dataset.t==="crashes")loadCrashes(); if(b.dataset.t==="drives")loadDrives(); if(b.dataset.t==="push")loadPopup();
 });
 async function loadStats(){
   try{const s=await call("adminStats");const max=Math.max(1,...s.last14.map(x=>x.amount));
@@ -246,6 +290,59 @@ async function sendPush(){
   try{const r=await call("adminPush",{target,q:$("pq").value,title:$("ptitle").value,body:$("pbody").value,action:$("paction").value,url:$("purl").value});
     $("presult").textContent=r.sent<0?"Đã gửi đến tất cả máy đã cài.":"Đã gửi: "+r.sent+" máy nhận / "+r.accounts+" tài khoản.";msg("Đã gửi thông báo")}
   catch(e){$("presult").textContent="";msg(e.message==="no such account"?"Không tìm thấy khách":e.message,1)}
+}
+let popImageData="";
+function previewPopupImg(src){
+  popImageData=src||"";
+  if(popImageData){$("pop_preview").src=popImageData;$("pop_preview_wrap").style.display="";}
+  else{$("pop_preview").removeAttribute("src");$("pop_preview_wrap").style.display="none";}
+}
+function clearPopupImg(){$("pop_img_url").value="";$("pop_file").value="";previewPopupImg("");}
+function pickPopupImage(inp){
+  const f=inp.files&&inp.files[0]; if(!f)return;
+  const img=new Image(), r=new FileReader();
+  r.onload=()=>{img.onload=()=>{
+    const maxW=960, sc=Math.min(1,maxW/img.width);
+    const cv=document.createElement("canvas"); cv.width=Math.round(img.width*sc); cv.height=Math.round(img.height*sc);
+    cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+    let q=0.84, data=cv.toDataURL("image/jpeg",q);
+    while(data.length>420000&&q>0.45){q-=0.1;data=cv.toDataURL("image/jpeg",q);}
+    $("pop_img_url").value="";
+    previewPopupImg(data);
+    msg("Đã nén ảnh ("+Math.round(data.length*0.75/1024)+" KB)");
+  }; img.src=r.result;};
+  r.readAsDataURL(f);
+}
+async function loadPopup(){
+  try{
+    const p=(await call("adminPopup",{op:"get"})).popup||{};
+    $("pop_status").innerHTML=p.enabled?`<b style="color:var(--ok)">● Đang bật</b> · ${d(p.updatedAt)}`:`<span class="mut">○ Đang tắt</span>`;
+    $("pop_title").value=p.title||""; $("pop_body").value=p.body||"";
+    $("pop_btn").value=p.buttonText||""; $("pop_target").value=p.target||"all";
+    $("pop_action").value=p.action||"close"; $("pop_url").value=p.url||"";
+    $("pop_url").style.display=$("pop_action").value==="url"?"":"none";
+    const img=p.imageUrl||"";
+    $("pop_img_url").value=img.startsWith("http")?img:"";
+    previewPopupImg(img);
+  }catch(e){$("pop_status").textContent=e.message}
+}
+async function savePopup(resetSeen){
+  const imgUrl=$("pop_img_url").value.trim()||popImageData||"";
+  try{
+    await call("adminPopup",{
+      op:"save", enabled:true, resetSeen,
+      title:$("pop_title").value, body:$("pop_body").value,
+      imageUrl:imgUrl, buttonText:$("pop_btn").value,
+      action:$("pop_action").value, url:$("pop_url").value,
+      target:$("pop_target").value
+    });
+    msg(resetSeen?"Đã bật Popup — mọi người mở app sẽ thấy!":"Đã lưu Popup");
+    loadPopup();
+  }catch(e){msg(e.message,1)}
+}
+async function disablePopup(){
+  try{await call("adminPopup",{op:"disable"});msg("Đã tắt Popup");loadPopup();}
+  catch(e){msg(e.message,1)}
 }
 function openUser(id){$("q").value=id;document.querySelector("[data-t=users]").click();find();window.scrollTo(0,0)}
 function renderCrashes(){
