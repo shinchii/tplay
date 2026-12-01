@@ -1,12 +1,12 @@
 {
-  "version": "1.7.12",
-  "versionCode": 10712,
+  "version": "1.7.13",
+  "versionCode": 10713,
   "date": "01/12/2026",
   "notes": [
-    "Sửa lỗi lệch/không bấm được cảm ứng trên một số đầu Hyundai GEN5 Wide PIO khai báo khung cảm ứng bất thường (ví dụ 16000x0).",
-    "Chuyển mục Chế độ dùng app ngân hàng (tự tắt Tùy chọn nhà phát triển) vào Cài đặt → Nâng cao và giữ mặc định tắt để tránh bấm nhầm gây ngắt kết nối USB."
+    "Ra mắt bảng lái mới Xe của VIP 2 (50.000đ): phong cách Showroom White Studio tối giản tự chuyển Ngày/Đêm, hiện thông số thực tế 40 dòng xe, sàn gương phản chiếu & biển số dài cờ Việt Nam tùy chọn trắng/vàng.",
+    "Nâng cấp hiển thị kho 40 xe 3D ở cả Xe của VIP & Xe của VIP 2: tự cắt sát viền giúp kích cỡ các xe to đồng đều và bám sát mặt sàn showroom."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.12/TPlayAuto-1.7.12.apk",
-  "sha256": "86ea958b8515a549ff7cceb7bcb15c2ce18c9c1d4100d19962702e7525bcbf8a",
-  "size": 33844255
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.13/TPlayAuto-1.7.13.apk",
+  "sha256": "6d2234eadcadb4f62a1d7a9a217c0c947b444d98f51b9818019ed46d3413e46b",
+  "size": 33934544
 }
