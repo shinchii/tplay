@@ -1,13 +1,13 @@
 {
-  "version": "1.7.10",
-  "versionCode": 10710,
-  "date": "30/11/2026",
+  "version": "1.7.11",
+  "versionCode": 10711,
+  "date": "01/12/2026",
   "notes": [
-    "Nâng cấp bảng lái \"Xe của VIP\": sử dụng ảnh 3D studio chuẩn từng màu sơn thật tải trực tiếp từ máy chủ (tự động lưu offline, không làm nặng app) và khắc phục hoàn toàn lỗi khi đổi màu xe.",
-    "Mở rộng kho xe VIP lên 40 dòng xe phổ biến tại Việt Nam (đầy đủ toàn bộ dàn xe VinFast: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Lux A2.0, Lux SA2.0 cùng Toyota, Mazda, Honda, Hyundai, Kia, Mitsubishi, Ford, Mercedes, Lexus) phân nhóm theo hãng dễ chọn.",
-    "Cập nhật ảnh xem trước 16:9 riêng cho bảng lái \"Xe của VIP\" trong cửa hàng bảng lái."
+    "Nâng cấp toàn bộ kho 40 dòng xe VIP sang ảnh 3D nền trong suốt sắc nét với sân khấu Showroom Double Halo ánh sáng kép và phản chiếu mặt sàn gương.",
+    "Đồng bộ tức thì khi đổi mẫu xe, màu sơn hoặc biển số trên điện thoại sang màn hình xe (không cần chuyển bảng lái).",
+    "Tự động hiển thị đúng các màu sơn 3D có sẵn theo từng dòng xe."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.10/TPlayAuto-1.7.10.apk",
-  "sha256": "98c4556707bff142f9045b3b037d535ee4ffce16051149a0d1eea9017b7314f0",
-  "size": 33758671
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.11/TPlayAuto-1.7.11.apk",
+  "sha256": "f9ba9aa8ca1792b900486abf2311a713c249292834159eed2dc6c5d5eb77fff5",
+  "size": 33844255
 }
