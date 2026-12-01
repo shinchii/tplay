@@ -8,7 +8,11 @@
       "file": "vinfast_vf8.webp",
       "colors": {
         "red": "vinfast_vf8_red.webp",
-        "white": "vinfast_vf8_white.webp"
+        "white": "vinfast_vf8_white.webp",
+        "black": "vinfast_vf8_black.webp",
+        "gray": "vinfast_vf8_gray.webp",
+        "blue": "vinfast_vf8_blue.webp",
+        "green": "vinfast_vf8_green.webp"
       }
     },
     {
@@ -16,14 +20,30 @@
       "name": "VinFast VF 3",
       "brand": "VinFast",
       "file": "vinfast_vf3.webp",
-      "colors": {}
+      "colors": {
+        "white": "vinfast_vf3_white.webp",
+        "black": "vinfast_vf3_black.webp",
+        "gray": "vinfast_vf3_gray.webp",
+        "red": "vinfast_vf3_red.webp",
+        "blue": "vinfast_vf3_blue.webp",
+        "yellow": "vinfast_vf3_yellow.webp",
+        "green": "vinfast_vf3_green.webp"
+      }
     },
     {
       "id": "vinfast_vf5",
       "name": "VinFast VF 5",
       "brand": "VinFast",
       "file": "vinfast_vf5.webp",
-      "colors": {}
+      "colors": {
+        "white": "vinfast_vf5_white.webp",
+        "black": "vinfast_vf5_black.webp",
+        "gray": "vinfast_vf5_gray.webp",
+        "red": "vinfast_vf5_red.webp",
+        "blue": "vinfast_vf5_blue.webp",
+        "yellow": "vinfast_vf5_yellow.webp",
+        "green": "vinfast_vf5_green.webp"
+      }
     },
     {
       "id": "vinfast_vf6",
@@ -31,7 +51,12 @@
       "brand": "VinFast",
       "file": "vinfast_vf6.webp",
       "colors": {
-        "white": "vinfast_vf6_white.webp"
+        "white": "vinfast_vf6_white.webp",
+        "black": "vinfast_vf6_black.webp",
+        "gray": "vinfast_vf6_gray.webp",
+        "red": "vinfast_vf6_red.webp",
+        "blue": "vinfast_vf6_blue.webp",
+        "green": "vinfast_vf6_green.webp"
       }
     },
     {
@@ -40,7 +65,12 @@
       "brand": "VinFast",
       "file": "vinfast_vf7.webp",
       "colors": {
-        "red": "vinfast_vf7_red.webp"
+        "red": "vinfast_vf7_red.webp",
+        "white": "vinfast_vf7_white.webp",
+        "black": "vinfast_vf7_black.webp",
+        "gray": "vinfast_vf7_gray.webp",
+        "blue": "vinfast_vf7_blue.webp",
+        "green": "vinfast_vf7_green.webp"
       }
     },
     {
@@ -48,7 +78,14 @@
       "name": "VinFast VF 9",
       "brand": "VinFast",
       "file": "vinfast_vf9.webp",
-      "colors": {}
+      "colors": {
+        "white": "vinfast_vf9_white.webp",
+        "black": "vinfast_vf9_black.webp",
+        "gray": "vinfast_vf9_gray.webp",
+        "red": "vinfast_vf9_red.webp",
+        "blue": "vinfast_vf9_blue.webp",
+        "green": "vinfast_vf9_green.webp"
+      }
     },
     {
       "id": "vinfast_vfe34",
@@ -56,7 +93,12 @@
       "brand": "VinFast",
       "file": "vinfast_vfe34.webp",
       "colors": {
-        "green": "vinfast_vfe34_green.webp"
+        "green": "vinfast_vfe34_green.webp",
+        "white": "vinfast_vfe34_white.webp",
+        "black": "vinfast_vfe34_black.webp",
+        "gray": "vinfast_vfe34_gray.webp",
+        "red": "vinfast_vfe34_red.webp",
+        "blue": "vinfast_vfe34_blue.webp"
       }
     },
     {
@@ -65,7 +107,11 @@
       "brand": "VinFast",
       "file": "vinfast_lux_a.webp",
       "colors": {
-        "black": "vinfast_lux_a_black.webp"
+        "black": "vinfast_lux_a_black.webp",
+        "white": "vinfast_lux_a_white.webp",
+        "gray": "vinfast_lux_a_gray.webp",
+        "red": "vinfast_lux_a_red.webp",
+        "blue": "vinfast_lux_a_blue.webp"
       }
     },
     {
@@ -74,7 +120,11 @@
       "brand": "VinFast",
       "file": "vinfast_lux_sa.webp",
       "colors": {
-        "white": "vinfast_lux_sa_white.webp"
+        "white": "vinfast_lux_sa_white.webp",
+        "black": "vinfast_lux_sa_black.webp",
+        "gray": "vinfast_lux_sa_gray.webp",
+        "red": "vinfast_lux_sa_red.webp",
+        "blue": "vinfast_lux_sa_blue.webp"
       }
     },
     {
@@ -82,21 +132,39 @@
       "name": "Toyota Corolla Cross",
       "brand": "Toyota",
       "file": "toyota_corolla_cross.webp",
-      "colors": {}
+      "colors": {
+        "white": "toyota_corolla_cross_white.webp",
+        "black": "toyota_corolla_cross_black.webp",
+        "gray": "toyota_corolla_cross_gray.webp",
+        "red": "toyota_corolla_cross_red.webp",
+        "blue": "toyota_corolla_cross_blue.webp"
+      }
     },
     {
       "id": "toyota_vios",
       "name": "Toyota Vios",
       "brand": "Toyota",
       "file": "toyota_vios.webp",
-      "colors": {}
+      "colors": {
+        "white": "toyota_vios_white.webp",
+        "black": "toyota_vios_black.webp",
+        "gray": "toyota_vios_gray.webp",
+        "red": "toyota_vios_red.webp",
+        "blue": "toyota_vios_blue.webp"
+      }
     },
     {
       "id": "toyota_camry",
       "name": "Toyota Camry",
       "brand": "Toyota",
       "file": "toyota_camry.webp",
-      "colors": {}
+      "colors": {
+        "white": "toyota_camry_white.webp",
+        "black": "toyota_camry_black.webp",
+        "gray": "toyota_camry_gray.webp",
+        "red": "toyota_camry_red.webp",
+        "blue": "toyota_camry_blue.webp"
+      }
     },
     {
       "id": "toyota_veloz",
@@ -104,7 +172,11 @@
       "brand": "Toyota",
       "file": "toyota_veloz.webp",
       "colors": {
-        "white": "toyota_veloz_white.webp"
+        "white": "toyota_veloz_white.webp",
+        "black": "toyota_veloz_black.webp",
+        "gray": "toyota_veloz_gray.webp",
+        "red": "toyota_veloz_red.webp",
+        "blue": "toyota_veloz_blue.webp"
       }
     },
     {
@@ -113,7 +185,11 @@
       "brand": "Toyota",
       "file": "toyota_innova_cross.webp",
       "colors": {
-        "gray": "toyota_innova_cross_gray.webp"
+        "gray": "toyota_innova_cross_gray.webp",
+        "white": "toyota_innova_cross_white.webp",
+        "black": "toyota_innova_cross_black.webp",
+        "red": "toyota_innova_cross_red.webp",
+        "blue": "toyota_innova_cross_blue.webp"
       }
     },
     {
@@ -122,7 +198,11 @@
       "brand": "Toyota",
       "file": "toyota_fortuner.webp",
       "colors": {
-        "black": "toyota_fortuner_black.webp"
+        "black": "toyota_fortuner_black.webp",
+        "white": "toyota_fortuner_white.webp",
+        "gray": "toyota_fortuner_gray.webp",
+        "red": "toyota_fortuner_red.webp",
+        "blue": "toyota_fortuner_blue.webp"
       }
     },
     {
@@ -131,7 +211,11 @@
       "brand": "Toyota",
       "file": "toyota_yaris_cross.webp",
       "colors": {
-        "white": "toyota_yaris_cross_white.webp"
+        "white": "toyota_yaris_cross_white.webp",
+        "black": "toyota_yaris_cross_black.webp",
+        "gray": "toyota_yaris_cross_gray.webp",
+        "red": "toyota_yaris_cross_red.webp",
+        "blue": "toyota_yaris_cross_blue.webp"
       }
     },
     {
@@ -140,7 +224,11 @@
       "brand": "Toyota",
       "file": "toyota_raize.webp",
       "colors": {
-        "red": "toyota_raize_red.webp"
+        "red": "toyota_raize_red.webp",
+        "white": "toyota_raize_white.webp",
+        "black": "toyota_raize_black.webp",
+        "gray": "toyota_raize_gray.webp",
+        "blue": "toyota_raize_blue.webp"
       }
     },
     {
@@ -148,7 +236,13 @@
       "name": "Mazda CX-5",
       "brand": "Mazda",
       "file": "mazda_cx5.webp",
-      "colors": {}
+      "colors": {
+        "white": "mazda_cx5_white.webp",
+        "black": "mazda_cx5_black.webp",
+        "gray": "mazda_cx5_gray.webp",
+        "red": "mazda_cx5_red.webp",
+        "blue": "mazda_cx5_blue.webp"
+      }
     },
     {
       "id": "mazda_3",
@@ -156,7 +250,11 @@
       "brand": "Mazda",
       "file": "mazda_3.webp",
       "colors": {
-        "red": "mazda_3_red.webp"
+        "red": "mazda_3_red.webp",
+        "white": "mazda_3_white.webp",
+        "black": "mazda_3_black.webp",
+        "gray": "mazda_3_gray.webp",
+        "blue": "mazda_3_blue.webp"
       }
     },
     {
@@ -165,7 +263,11 @@
       "brand": "Mazda",
       "file": "mazda_cx8.webp",
       "colors": {
-        "gray": "mazda_cx8_gray.webp"
+        "gray": "mazda_cx8_gray.webp",
+        "white": "mazda_cx8_white.webp",
+        "black": "mazda_cx8_black.webp",
+        "red": "mazda_cx8_red.webp",
+        "blue": "mazda_cx8_blue.webp"
       }
     },
     {
@@ -173,7 +275,13 @@
       "name": "Honda CR-V",
       "brand": "Honda",
       "file": "honda_crv.webp",
-      "colors": {}
+      "colors": {
+        "white": "honda_crv_white.webp",
+        "black": "honda_crv_black.webp",
+        "gray": "honda_crv_gray.webp",
+        "red": "honda_crv_red.webp",
+        "blue": "honda_crv_blue.webp"
+      }
     },
     {
       "id": "honda_city",
@@ -181,7 +289,11 @@
       "brand": "Honda",
       "file": "honda_city.webp",
       "colors": {
-        "white": "honda_city_white.webp"
+        "white": "honda_city_white.webp",
+        "black": "honda_city_black.webp",
+        "gray": "honda_city_gray.webp",
+        "red": "honda_city_red.webp",
+        "blue": "honda_city_blue.webp"
       }
     },
     {
@@ -190,7 +302,11 @@
       "brand": "Honda",
       "file": "honda_civic.webp",
       "colors": {
-        "gray": "honda_civic_gray.webp"
+        "gray": "honda_civic_gray.webp",
+        "white": "honda_civic_white.webp",
+        "black": "honda_civic_black.webp",
+        "red": "honda_civic_red.webp",
+        "blue": "honda_civic_blue.webp"
       }
     },
     {
@@ -199,7 +315,11 @@
       "brand": "Honda",
       "file": "honda_hrv.webp",
       "colors": {
-        "red": "honda_hrv_red.webp"
+        "red": "honda_hrv_red.webp",
+        "white": "honda_hrv_white.webp",
+        "black": "honda_hrv_black.webp",
+        "gray": "honda_hrv_gray.webp",
+        "blue": "honda_hrv_blue.webp"
       }
     },
     {
@@ -207,14 +327,26 @@
       "name": "Hyundai Tucson",
       "brand": "Hyundai",
       "file": "hyundai_tucson.webp",
-      "colors": {}
+      "colors": {
+        "white": "hyundai_tucson_white.webp",
+        "black": "hyundai_tucson_black.webp",
+        "gray": "hyundai_tucson_gray.webp",
+        "red": "hyundai_tucson_red.webp",
+        "blue": "hyundai_tucson_blue.webp"
+      }
     },
     {
       "id": "hyundai_santafe",
       "name": "Hyundai Santa Fe",
       "brand": "Hyundai",
       "file": "hyundai_santafe.webp",
-      "colors": {}
+      "colors": {
+        "white": "hyundai_santafe_white.webp",
+        "black": "hyundai_santafe_black.webp",
+        "gray": "hyundai_santafe_gray.webp",
+        "red": "hyundai_santafe_red.webp",
+        "blue": "hyundai_santafe_blue.webp"
+      }
     },
     {
       "id": "hyundai_accent",
@@ -222,7 +354,11 @@
       "brand": "Hyundai",
       "file": "hyundai_accent.webp",
       "colors": {
-        "white": "hyundai_accent_white.webp"
+        "white": "hyundai_accent_white.webp",
+        "black": "hyundai_accent_black.webp",
+        "gray": "hyundai_accent_gray.webp",
+        "red": "hyundai_accent_red.webp",
+        "blue": "hyundai_accent_blue.webp"
       }
     },
     {
@@ -231,7 +367,11 @@
       "brand": "Hyundai",
       "file": "hyundai_creta.webp",
       "colors": {
-        "red": "hyundai_creta_red.webp"
+        "red": "hyundai_creta_red.webp",
+        "white": "hyundai_creta_white.webp",
+        "black": "hyundai_creta_black.webp",
+        "gray": "hyundai_creta_gray.webp",
+        "blue": "hyundai_creta_blue.webp"
       }
     },
     {
@@ -239,7 +379,13 @@
       "name": "Kia Carnival",
       "brand": "Kia",
       "file": "kia_carnival.webp",
-      "colors": {}
+      "colors": {
+        "white": "kia_carnival_white.webp",
+        "black": "kia_carnival_black.webp",
+        "gray": "kia_carnival_gray.webp",
+        "red": "kia_carnival_red.webp",
+        "blue": "kia_carnival_blue.webp"
+      }
     },
     {
       "id": "kia_seltos",
@@ -247,7 +393,11 @@
       "brand": "Kia",
       "file": "kia_seltos.webp",
       "colors": {
-        "white": "kia_seltos_white.webp"
+        "white": "kia_seltos_white.webp",
+        "black": "kia_seltos_black.webp",
+        "gray": "kia_seltos_gray.webp",
+        "red": "kia_seltos_red.webp",
+        "blue": "kia_seltos_blue.webp"
       }
     },
     {
@@ -256,7 +406,11 @@
       "brand": "Kia",
       "file": "kia_sonet.webp",
       "colors": {
-        "blue": "kia_sonet_blue.webp"
+        "blue": "kia_sonet_blue.webp",
+        "white": "kia_sonet_white.webp",
+        "black": "kia_sonet_black.webp",
+        "gray": "kia_sonet_gray.webp",
+        "red": "kia_sonet_red.webp"
       }
     },
     {
@@ -265,7 +419,11 @@
       "brand": "Kia",
       "file": "kia_k3.webp",
       "colors": {
-        "red": "kia_k3_red.webp"
+        "red": "kia_k3_red.webp",
+        "white": "kia_k3_white.webp",
+        "black": "kia_k3_black.webp",
+        "gray": "kia_k3_gray.webp",
+        "blue": "kia_k3_blue.webp"
       }
     },
     {
@@ -273,7 +431,13 @@
       "name": "Mitsubishi Xpander",
       "brand": "Mitsubishi",
       "file": "mitsubishi_xpander.webp",
-      "colors": {}
+      "colors": {
+        "white": "mitsubishi_xpander_white.webp",
+        "black": "mitsubishi_xpander_black.webp",
+        "gray": "mitsubishi_xpander_gray.webp",
+        "red": "mitsubishi_xpander_red.webp",
+        "blue": "mitsubishi_xpander_blue.webp"
+      }
     },
     {
       "id": "mitsubishi_xforce",
@@ -281,7 +445,12 @@
       "brand": "Mitsubishi",
       "file": "mitsubishi_xforce.webp",
       "colors": {
-        "yellow": "mitsubishi_xforce_yellow.webp"
+        "yellow": "mitsubishi_xforce_yellow.webp",
+        "white": "mitsubishi_xforce_white.webp",
+        "black": "mitsubishi_xforce_black.webp",
+        "gray": "mitsubishi_xforce_gray.webp",
+        "red": "mitsubishi_xforce_red.webp",
+        "blue": "mitsubishi_xforce_blue.webp"
       }
     },
     {
@@ -289,7 +458,13 @@
       "name": "Ford Ranger",
       "brand": "Ford",
       "file": "ford_ranger.webp",
-      "colors": {}
+      "colors": {
+        "white": "ford_ranger_white.webp",
+        "black": "ford_ranger_black.webp",
+        "gray": "ford_ranger_gray.webp",
+        "red": "ford_ranger_red.webp",
+        "blue": "ford_ranger_blue.webp"
+      }
     },
     {
       "id": "ford_everest",
@@ -297,7 +472,11 @@
       "brand": "Ford",
       "file": "ford_everest.webp",
       "colors": {
-        "black": "ford_everest_black.webp"
+        "black": "ford_everest_black.webp",
+        "white": "ford_everest_white.webp",
+        "gray": "ford_everest_gray.webp",
+        "red": "ford_everest_red.webp",
+        "blue": "ford_everest_blue.webp"
       }
     },
     {
@@ -306,7 +485,11 @@
       "brand": "Ford",
       "file": "ford_territory.webp",
       "colors": {
-        "white": "ford_territory_white.webp"
+        "white": "ford_territory_white.webp",
+        "black": "ford_territory_black.webp",
+        "gray": "ford_territory_gray.webp",
+        "red": "ford_territory_red.webp",
+        "blue": "ford_territory_blue.webp"
       }
     },
     {
@@ -314,7 +497,13 @@
       "name": "Mercedes-Benz GLC",
       "brand": "Xe sang",
       "file": "mercedes_glc.webp",
-      "colors": {}
+      "colors": {
+        "white": "mercedes_glc_white.webp",
+        "black": "mercedes_glc_black.webp",
+        "gray": "mercedes_glc_gray.webp",
+        "red": "mercedes_glc_red.webp",
+        "blue": "mercedes_glc_blue.webp"
+      }
     },
     {
       "id": "mercedes_e_class",
@@ -322,7 +511,11 @@
       "brand": "Xe sang",
       "file": "mercedes_e_class.webp",
       "colors": {
-        "black": "mercedes_e_class_black.webp"
+        "black": "mercedes_e_class_black.webp",
+        "white": "mercedes_e_class_white.webp",
+        "gray": "mercedes_e_class_gray.webp",
+        "red": "mercedes_e_class_red.webp",
+        "blue": "mercedes_e_class_blue.webp"
       }
     },
     {
@@ -331,7 +524,11 @@
       "brand": "Xe sang",
       "file": "lexus_rx.webp",
       "colors": {
-        "gray": "lexus_rx_gray.webp"
+        "gray": "lexus_rx_gray.webp",
+        "white": "lexus_rx_white.webp",
+        "black": "lexus_rx_black.webp",
+        "red": "lexus_rx_red.webp",
+        "blue": "lexus_rx_blue.webp"
       }
     }
   ]
