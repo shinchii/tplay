@@ -1,13 +1,12 @@
 {
-  "version": "1.7.11",
-  "versionCode": 10711,
+  "version": "1.7.12",
+  "versionCode": 10712,
   "date": "01/12/2026",
   "notes": [
-    "Nâng cấp toàn bộ kho 40 dòng xe VIP sang ảnh 3D nền trong suốt sắc nét với sân khấu Showroom Double Halo ánh sáng kép và phản chiếu mặt sàn gương.",
-    "Đồng bộ tức thì khi đổi mẫu xe, màu sơn hoặc biển số trên điện thoại sang màn hình xe (không cần chuyển bảng lái).",
-    "Tự động hiển thị đúng các màu sơn 3D có sẵn theo từng dòng xe."
+    "Sửa lỗi lệch/không bấm được cảm ứng trên một số đầu Hyundai GEN5 Wide PIO khai báo khung cảm ứng bất thường (ví dụ 16000x0).",
+    "Chuyển mục Chế độ dùng app ngân hàng (tự tắt Tùy chọn nhà phát triển) vào Cài đặt → Nâng cao và giữ mặc định tắt để tránh bấm nhầm gây ngắt kết nối USB."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.11/TPlayAuto-1.7.11.apk",
-  "sha256": "f9ba9aa8ca1792b900486abf2311a713c249292834159eed2dc6c5d5eb77fff5",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.12/TPlayAuto-1.7.12.apk",
+  "sha256": "86ea958b8515a549ff7cceb7bcb15c2ce18c9c1d4100d19962702e7525bcbf8a",
   "size": 33844255
 }
