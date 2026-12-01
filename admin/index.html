@@ -140,9 +140,9 @@ let msgT;const msg=(t,e)=>{$("msg").textContent=t||"";$("msg").style.color=e?"va
 const vnd=n=>(n||0).toLocaleString("vi-VN")+" đ", d=ms=>ms?new Date(ms).toLocaleString("vi-VN"):"—";
 const isLiteApp=s=>/lite/i.test(String(s||""));
 const appBadge=s=>{const raw=String(s||"").trim();const lite=isLiteApp(raw);const ver=raw.replace(/^TPlay\s*(Lite|Auto)\s*/i,"");return `<span class="app-tag ${lite?"app-lite":"app-auto"}">${lite?"TPlay Lite":"TPlay Auto"}${ver?" · "+esc(ver):""}</span>`};
-const planVi={trial:"Dùng thử",month:"1 tháng",year:"1 năm",lifetime:"Vĩnh viễn",dash_all:"Trọn bộ 9 bảng lái",dash_vip_garage:"BL Xe của VIP",dash_map_hud:"BL Bản đồ",dash_liquid:"BL CarPlay",dash_sport:"BL Cụm đồng hồ",dash_glass:"BL Siêu xe",dash_garage:"BL Xe của tôi",dash_aurora:"BL Cực quang",dash_cyber:"BL Đua đêm",dash_sky_zen:"BL Sắc trời",dash_jet_hud:"BL Chiến đấu cơ"};
+const planVi={trial:"Dùng thử",month:"1 tháng",year:"1 năm",lifetime:"Vĩnh viễn",dash_all:"Trọn bộ 9 bảng lái",dash_vip_garage:"BL Xe của VIP",dash_vip_garage_2:"BL Xe của VIP 2",dash_map_hud:"BL Bản đồ",dash_liquid:"BL CarPlay",dash_sport:"BL Cụm đồng hồ",dash_glass:"BL Siêu xe",dash_garage:"BL Xe của tôi",dash_aurora:"BL Cực quang",dash_cyber:"BL Đua đêm",dash_sky_zen:"BL Sắc trời",dash_jet_hud:"BL Chiến đấu cơ"};
 const DASH_LIST=[
-  ["vip_garage","★ Xe của VIP"],["map_hud","Bản đồ"],["liquid","CarPlay"],["garage","Xe của tôi"],
+  ["vip_garage","★ Xe của VIP"],["vip_garage_2","★ Xe của VIP 2"],["map_hud","Bản đồ"],["liquid","CarPlay"],["garage","Xe của tôi"],
   ["sport","Cụm đồng hồ"],["glass","Siêu xe"],["aurora","Cực quang"],
   ["cyber","Đua đêm"],["sky_zen","Sắc trời"],["jet_hud","Chiến đấu cơ"]
 ];
