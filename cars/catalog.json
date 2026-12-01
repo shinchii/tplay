@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cars": [
     {
       "id": "vinfast_vf8",
@@ -108,10 +108,7 @@
       "file": "vinfast_lux_a.webp",
       "colors": {
         "black": "vinfast_lux_a_black.webp",
-        "white": "vinfast_lux_a_white.webp",
-        "gray": "vinfast_lux_a_gray.webp",
-        "red": "vinfast_lux_a_red.webp",
-        "blue": "vinfast_lux_a_blue.webp"
+        "white": "vinfast_lux_a_white.webp"
       }
     },
     {
@@ -134,10 +131,7 @@
       "file": "toyota_corolla_cross.webp",
       "colors": {
         "white": "toyota_corolla_cross_white.webp",
-        "black": "toyota_corolla_cross_black.webp",
-        "gray": "toyota_corolla_cross_gray.webp",
-        "red": "toyota_corolla_cross_red.webp",
-        "blue": "toyota_corolla_cross_blue.webp"
+        "black": "toyota_corolla_cross_black.webp"
       }
     },
     {
@@ -147,10 +141,7 @@
       "file": "toyota_vios.webp",
       "colors": {
         "white": "toyota_vios_white.webp",
-        "black": "toyota_vios_black.webp",
-        "gray": "toyota_vios_gray.webp",
-        "red": "toyota_vios_red.webp",
-        "blue": "toyota_vios_blue.webp"
+        "black": "toyota_vios_black.webp"
       }
     },
     {
@@ -159,11 +150,8 @@
       "brand": "Toyota",
       "file": "toyota_camry.webp",
       "colors": {
-        "white": "toyota_camry_white.webp",
         "black": "toyota_camry_black.webp",
-        "gray": "toyota_camry_gray.webp",
-        "red": "toyota_camry_red.webp",
-        "blue": "toyota_camry_blue.webp"
+        "white": "toyota_camry_white.webp"
       }
     },
     {
@@ -211,11 +199,7 @@
       "brand": "Toyota",
       "file": "toyota_yaris_cross.webp",
       "colors": {
-        "white": "toyota_yaris_cross_white.webp",
-        "black": "toyota_yaris_cross_black.webp",
-        "gray": "toyota_yaris_cross_gray.webp",
-        "red": "toyota_yaris_cross_red.webp",
-        "blue": "toyota_yaris_cross_blue.webp"
+        "white": "toyota_yaris_cross_white.webp"
       }
     },
     {
@@ -225,10 +209,7 @@
       "file": "toyota_raize.webp",
       "colors": {
         "red": "toyota_raize_red.webp",
-        "white": "toyota_raize_white.webp",
-        "black": "toyota_raize_black.webp",
-        "gray": "toyota_raize_gray.webp",
-        "blue": "toyota_raize_blue.webp"
+        "white": "toyota_raize_white.webp"
       }
     },
     {
@@ -251,10 +232,7 @@
       "file": "mazda_3.webp",
       "colors": {
         "red": "mazda_3_red.webp",
-        "white": "mazda_3_white.webp",
-        "black": "mazda_3_black.webp",
-        "gray": "mazda_3_gray.webp",
-        "blue": "mazda_3_blue.webp"
+        "white": "mazda_3_white.webp"
       }
     },
     {
@@ -290,10 +268,7 @@
       "file": "honda_city.webp",
       "colors": {
         "white": "honda_city_white.webp",
-        "black": "honda_city_black.webp",
-        "gray": "honda_city_gray.webp",
-        "red": "honda_city_red.webp",
-        "blue": "honda_city_blue.webp"
+        "black": "honda_city_black.webp"
       }
     },
     {
@@ -316,10 +291,7 @@
       "file": "honda_hrv.webp",
       "colors": {
         "red": "honda_hrv_red.webp",
-        "white": "honda_hrv_white.webp",
-        "black": "honda_hrv_black.webp",
-        "gray": "honda_hrv_gray.webp",
-        "blue": "honda_hrv_blue.webp"
+        "white": "honda_hrv_white.webp"
       }
     },
     {
@@ -420,10 +392,7 @@
       "file": "kia_k3.webp",
       "colors": {
         "red": "kia_k3_red.webp",
-        "white": "kia_k3_white.webp",
-        "black": "kia_k3_black.webp",
-        "gray": "kia_k3_gray.webp",
-        "blue": "kia_k3_blue.webp"
+        "white": "kia_k3_white.webp"
       }
     },
     {
@@ -524,11 +493,8 @@
       "brand": "Xe sang",
       "file": "lexus_rx.webp",
       "colors": {
-        "gray": "lexus_rx_gray.webp",
-        "white": "lexus_rx_white.webp",
         "black": "lexus_rx_black.webp",
-        "red": "lexus_rx_red.webp",
-        "blue": "lexus_rx_blue.webp"
+        "white": "lexus_rx_white.webp"
       }
     }
   ]
