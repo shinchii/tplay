@@ -1,12 +1,13 @@
 {
-  "version": "1.7.14",
-  "versionCode": 10714,
+  "version": "1.7.15",
+  "versionCode": 10715,
   "date": "02/12/2026",
   "notes": [
-    "Chế độ Sáng/Tối Tự động nay tự chuyển chuẩn theo khung giờ thực tế (06:00–18:00 Sáng, 18:00–06:00 Tối), tự đổi mượt ngay khi đang lái mà không phụ thuộc tín hiệu đèn pha đầu xe.",
-    "Thêm chế độ Dùng thử miễn phí 10 phút bảng lái Xe của VIP 2 (White Studio) ngay trên điện thoại hoặc màn hình xe để khách trải nghiệm trước khi mở khóa vĩnh viễn."
+    "Thiết kế lại hoàn toàn trang Thiết lập & Cấp quyền gộp thành 3 bước tự thu gọn: mục đã xong tự thu thành 1 dòng tích xanh, chỉ mở to bước đang thiếu, có nút nhảy thẳng sang Pin Không hạn chế & tắt 1 chạm Android Auto gốc.",
+    "Thêm chế độ Dùng thử miễn phí 10 phút cho cả 2 bảng lái VIP (Xe của VIP & Xe của VIP 2) ngay trên điện thoại và màn hình xe.",
+    "Chỉnh thẳng hàng giao diện thẻ Sẵn sàng lên xe trên màn hình chính."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.14/TPlayAuto-1.7.14.apk",
-  "sha256": "7893d30744be9ec2445e9d7ffdc7f7637984e7fb7f3df55796baa21b12f35483",
-  "size": 33934540
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.15/TPlayAuto-1.7.15.apk",
+  "sha256": "a5a054ad1fb9240a53e18aa9d2d69b961660dc83523e103a5a527041c632ee5a",
+  "size": 33950928
 }
