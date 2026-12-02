@@ -1,12 +1,12 @@
 {
-  "version": "1.7.13",
-  "versionCode": 10713,
-  "date": "01/12/2026",
+  "version": "1.7.14",
+  "versionCode": 10714,
+  "date": "02/12/2026",
   "notes": [
-    "Ra mắt bảng lái mới Xe của VIP 2 (50.000đ): phong cách Showroom White Studio tối giản tự chuyển Ngày/Đêm, hiện thông số thực tế 40 dòng xe, sàn gương phản chiếu & biển số dài cờ Việt Nam tùy chọn trắng/vàng.",
-    "Nâng cấp hiển thị kho 40 xe 3D ở cả Xe của VIP & Xe của VIP 2: tự cắt sát viền giúp kích cỡ các xe to đồng đều và bám sát mặt sàn showroom."
+    "Chế độ Sáng/Tối Tự động nay tự chuyển chuẩn theo khung giờ thực tế (06:00–18:00 Sáng, 18:00–06:00 Tối), tự đổi mượt ngay khi đang lái mà không phụ thuộc tín hiệu đèn pha đầu xe.",
+    "Thêm chế độ Dùng thử miễn phí 10 phút bảng lái Xe của VIP 2 (White Studio) ngay trên điện thoại hoặc màn hình xe để khách trải nghiệm trước khi mở khóa vĩnh viễn."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.13/TPlayAuto-1.7.13.apk",
-  "sha256": "6d2234eadcadb4f62a1d7a9a217c0c947b444d98f51b9818019ed46d3413e46b",
-  "size": 33934544
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.14/TPlayAuto-1.7.14.apk",
+  "sha256": "7893d30744be9ec2445e9d7ffdc7f7637984e7fb7f3df55796baa21b12f35483",
+  "size": 33934540
 }
