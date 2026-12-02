@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TPlay – TPlay Auto &amp; TPlay Lite cho Android Auto</title>
-<meta name="description" content="Hai ứng dụng cho Android Auto, dùng chung 1 tài khoản: TPlay Auto (mở mọi ứng dụng, chia 4 màn hình) và TPlay Lite (nhẹ mượt, không cần bật chế độ nhà phát triển, dùng Ngân hàng &amp; VNeID thoải mái).">
-<meta property="og:title" content="TPlay – TPlay Auto &amp; TPlay Lite">
-<meta property="og:description" content="Hai phiên bản cho Android Auto, dùng chung 1 tài khoản. Dùng thử miễn phí 7 ngày.">
-<meta property="og:image" content="https://tplay.io.vn/logo.png">
+<title>TPlay Auto – Đưa mọi ứng dụng &amp; 12 Bảng lái VIP lên màn hình ô tô</title>
+<meta name="description" content="TPlay Auto cho Android Auto: mở mọi ứng dụng điện thoại (Vietmap, Google Maps, YouTube, Zalo), chia 4 màn hình cùng lúc và kho 12 Bảng lái Showroom VIP cực sang (dùng thử VIP 2 miễn phí 10 phút).">
+<meta property="og:title" content="TPlay Auto – Ứng dụng &amp; Bảng lái Showroom VIP cho Android Auto">
+<meta property="og:description" content="Chia 4 màn hình, mở mọi app Android và kho 12 Bảng lái VIP (nổi bật Xe của VIP 2 White Studio). Dùng thử miễn phí 7 ngày.">
+<meta property="og:image" content="https://tplay.io.vn/img/dash-vip-2.webp">
 <link rel="icon" href="favicon.png">
 <style>
   :root {
@@ -321,6 +321,44 @@
   .dash-badge.paid { background: rgba(9, 13, 22, .86); color: #fde047; border: 1px solid rgba(253, 224, 71, .45); }
   .dash-badge.vip { background: linear-gradient(90deg, #f5c451, #d97706); color: #1a1204; border: 1px solid rgba(254, 240, 138, .85); font-weight: 800; }
   .dash-card.vip { border-color: rgba(245, 196, 81, .45); }
+
+  /* VIP 2 Hero Spotlight Showcase */
+  .vip2-spotlight {
+    margin-top: 28px; padding: 28px; border-radius: 30px;
+    background: linear-gradient(135deg, #0b101b 0%, #121826 55%, #0a1412 100%);
+    border: 1.5px solid rgba(34, 197, 94, .45);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .24), 0 0 0 1px rgba(245, 196, 81, .16) inset;
+    display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; align-items: center;
+    color: #f5f7fc; text-align: left;
+  }
+  .vip2-media {
+    position: relative; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .45);
+    border: 1px solid rgba(255, 255, 255, .16);
+  }
+  .vip2-media img { width: 100%; height: auto; cursor: zoom-in; display: block; }
+  .vip2-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .vip2-tag {
+    display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .vip2-tag.gold { background: linear-gradient(90deg, #f5c451, #d97706); color: #1a1204; }
+  .vip2-tag.green { background: rgba(34, 197, 94, .18); color: #4ade80; border: 1px solid rgba(74, 222, 128, .45); }
+  .vip2-info h3 { font-size: clamp(24px, 3vw, 32px); line-height: 1.15; margin: 0 0 10px; color: #fff; }
+  .vip2-info p.lead { margin: 0 0 16px; color: #cbd5e1; font-size: 15px; line-height: 1.55; }
+  .vip2-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 9px; font-size: 14.5px; color: #e2e8f0; }
+  .vip2-list li { display: flex; gap: 9px; align-items: flex-start; }
+  .vip2-list .dot { color: #22c55e; font-weight: 800; flex: none; }
+  .lite-pill-link {
+    display: inline-flex; align-items: center; gap: 6px; margin-top: 18px;
+    padding: 8px 16px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+    background: var(--surface); color: var(--muted); border: 1px solid var(--line);
+    transition: color .15s, border-color .15s;
+  }
+  .lite-pill-link:hover { color: var(--blue); border-color: rgba(0, 113, 227, .35); }
+  @media (max-width: 860px) {
+    .vip2-spotlight { grid-template-columns: 1fr; padding: 20px; gap: 20px; }
+  }
   .dash-body { padding: 16px 18px 18px; }
   .dash-body h3 { margin: 0 0 6px; font-size: 18px; color: #f5f7fc; letter-spacing: -.01em; }
   .dash-body p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--dark-muted); }
@@ -357,83 +395,65 @@
 <nav class="nav">
   <div class="nav-inner">
     <a class="brand" href="#">
-      <img src="logo.png" alt="TPlay">
-      <span>TPlay</span>
+      <img src="logo.png" alt="TPlay Auto">
+      <span>TPlay Auto</span>
     </a>
     <div class="nav-links">
-      <a href="#tplay-auto">TPlay Auto</a>
-      <a href="#dashboards" data-en="Dashboards">Bảng lái</a>
-      <a href="#tplay-lite">TPlay Lite</a>
-      <a href="#compare" data-en="Compare">So sánh</a>
+      <a href="#vip2-spotlight" data-en="VIP 2 Spotlight">Bảng lái VIP 2</a>
+      <a href="#tplay-auto" data-en="Features">Tính năng</a>
+      <a href="#dashboards" data-en="12 Dashboards">12 Bảng lái</a>
       <a href="#pricing" data-en="Pricing">Bảng giá</a>
       <a href="#support" data-en="Support">Hỗ trợ</a>
+      <a href="lite.html" data-en="TPlay Lite ↗">TPlay Lite ↗</a>
     </div>
     <button id="lang" class="lang-btn" type="button" aria-label="Language">English</button>
   </div>
 </nav>
 
-<!-- HERO: CLEAR 2-APP SHOWCASE -->
+<!-- HERO: FOCUSED ON TPLAY AUTO + VIP 2 WHITE STUDIO SPOTLIGHT -->
 <section class="hero band light">
-  <div class="wrap">
-    <img class="hero-logo" src="logo.png" alt="TPlay">
-    <p class="eyebrow" data-en="ANDROID AUTO ECOSYSTEM">HỆ SINH THÁI ANDROID AUTO</p>
-    <h1 data-en="Two apps. One account.<br>Built for every car.">Hai phiên bản. Một tài khoản.<br>Trọn vẹn cho mọi dòng xe.</h1>
-    <p class="sub" data-en="Choose TPlay Auto for full Android app mirroring &amp; 4-way split screen, or TPlay Lite for a clean ad-free YouTube &amp; Dashboard experience with Developer Options turned completely OFF.">Chọn <b>TPlay Auto</b> nếu muốn mở mọi ứng dụng điện thoại &amp; chia 4 màn hình, hoặc chọn <b>TPlay Lite</b> nếu muốn xem YouTube sạch quảng cáo, gọn nhẹ và <b>tắt hoàn toàn Chế độ nhà phát triển</b> để dùng Ngân hàng &amp; VNeID thoải mái.</p>
+  <div class="wrap center">
+    <img class="hero-logo" src="logo.png" alt="TPlay Auto">
+    <p class="eyebrow" data-en="TPLAY AUTO · ANDROID AUTO PRO">TPLAY AUTO · ANDROID AUTO ĐỈNH CAO</p>
+    <h1 data-en="Every phone app.<br>Luxury VIP cockpit on your car.">Mọi ứng dụng điện thoại.<br>Bảng lái Showroom VIP trên màn xe.</h1>
+    <p class="sub" data-en="Bring Vietmap, Google Maps, YouTube, Zalo &amp; Netflix to your car screen, split up to 4 apps at once, and transform your cockpit with 12 Luxury Dashboards.">Đưa mọi ứng dụng Android (Vietmap Live, Google Maps, YouTube, Zalo, Netflix…) lên màn hình ô tô, <b>chia tối đa 4 màn hình</b> cùng lúc và biến khoang lái thành <b>Showroom VIP</b> với 12 Bảng lái cao cấp.</p>
 
-    <div class="hero-grid">
-      <!-- CARD 1: TPLAY AUTO -->
-      <div class="product-card auto-card">
-        <div>
-          <span class="pill pro" data-en="FULL EDITION · SPLIT SCREEN">BẢN ĐẦY ĐỦ · ĐA NHIỆM</span>
-          <h3>TPlay Auto</h3>
-          <img class="hero-thumb" src="img/xe-1.webp" width="1600" height="900" alt="TPlay Auto trên màn hình xe">
-          <p class="desc" data-en="Bring every app on your Android phone to the car screen: Google Maps, Waze, YouTube, Netflix, split up to 4 apps at once.">Đưa mọi ứng dụng trên điện thoại Android lên màn hình ô tô: Google Maps, Vietmap, YouTube, Zalo, chia tối đa 4 màn hình cùng lúc.</p>
-          <ul class="card-points">
-            <li><span class="ck">✓</span><span data-en="Open any app installed on your phone">Mở được mọi ứng dụng trên điện thoại</span></li>
-            <li><span class="ck">✓</span><span data-en="Split screen up to 4 apps side by side">Chia 2–4 màn hình (vừa xem bản đồ vừa xem video)</span></li>
-            <li><span class="ck">✓</span><span data-en="Voice commands &amp; rotary knob support">Điều khiển giọng nói tiếng Việt &amp; xe không cảm ứng</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="btn-row">
-            <a id="dl-auto-hero" class="btn amber" href="https://github.com/shinchii/tplay/releases/latest">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
-              <span id="dl-auto-text" data-en="Download TPlay Auto">Tải TPlay Auto</span>
-            </a>
-            <a class="btn ghost-dark" href="#tplay-auto" data-en="Explore">Xem chi tiết</a>
-          </div>
-          <div class="ver-meta" id="meta-auto" data-en="Android 8.0+ · Auto OTA updates">Android 8.0 trở lên · Tự cập nhật OTA</div>
-        </div>
+    <div class="btn-row" style="justify-content:center; margin-top:26px;">
+      <a id="dl-auto-hero" class="btn amber" href="https://github.com/shinchii/tplay/releases/latest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        <span id="dl-auto-text" data-en="Download TPlay Auto">Tải TPlay Auto</span>
+      </a>
+      <a class="btn ghost" href="#dashboards" data-en="Explore 12 Dashboards">Xem 12 Bảng lái</a>
+    </div>
+    <div class="ver-meta" id="meta-auto" data-en="Android 8.0+ · Auto OTA updates · 7-day free trial">Android 8.0 trở lên · Tự cập nhật OTA · Dùng thử miễn phí 7 ngày</div>
+
+    <!-- FLAGSHIP VIP 2 WHITE STUDIO SPOTLIGHT -->
+    <div id="vip2-spotlight" class="vip2-spotlight">
+      <div class="vip2-media">
+        <img src="img/dash-vip-2.webp" width="960" height="540" alt="Bảng lái Xe của VIP 2 White Studio Showroom">
       </div>
-
-      <!-- CARD 2: TPLAY LITE -->
-      <div class="product-card lite-card">
-        <div>
-          <span class="pill safe" data-en="NO DEVELOPER OPTIONS · BANKING SAFE">KHÔNG CẦN BẬT DEV · AN TOÀN NGÂN HÀNG &amp; VNEID</span>
-          <h3>TPlay Lite</h3>
-          <img class="hero-thumb" src="img/lite-car-1.webp" width="1600" height="893" alt="TPlay Lite trên màn hình xe">
-          <p class="desc" data-en="Lightweight Dashboard &amp; ad-free WebView (YouTube, VTV Go, web video) with Trackpad for non-touch cars. Keep Developer Options OFF.">Giao diện Dashboard đồng hồ, thời tiết &amp; WebView YouTube không quảng cáo, VTV Go, Trackpad cho xe không cảm ứng. Tắt hoàn toàn Chế độ nhà phát triển.</p>
-          <ul class="card-points">
-            <li><span class="ck">✓</span><span data-en="<b>Developer Options OFF</b> — 100% safe for Banking &amp; eID apps"><b>Không cần bật Chế độ nhà phát triển</b> — dùng app Ngân hàng &amp; VNeID thoải mái</span></li>
-            <li><span class="ck">✓</span><span data-en="Ad-free YouTube &amp; background audio across Android Auto apps">Xem YouTube chặn quảng cáo, phát nhạc nền khi chuyển sang Google Maps</span></li>
-            <li><span class="ck">✓</span><span data-en="Bento Dashboard: live clock, GPS weather, custom wallpaper &amp; Trackpad">Dashboard đồng hồ, thời tiết GPS, ảnh cá nhân &amp; Trackpad xe không cảm ứng</span></li>
-          </ul>
+      <div class="vip2-info">
+        <div class="vip2-badges">
+          <span class="vip2-tag gold" data-en="NEW · ★ VIP 2 · 50,000đ">MỚI · ★ VIP 2 · 50.000đ</span>
+          <span class="vip2-tag green" data-en="FREE 10-MIN TRIAL IN APP">DÙNG THỬ MIỄN PHÍ 10 PHÚT</span>
         </div>
-        <div>
-          <div class="btn-row">
-            <a id="dl-lite-hero" class="btn blue" href="https://github.com/shinchii/tplay/releases/download/lite-v1.2.2/TPlayLite-1.2.2.apk">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
-              <span id="dl-lite-text" data-en="Download TPlay Lite">Tải TPlay Lite</span>
-            </a>
-            <a class="btn ghost" href="#tplay-lite" data-en="Explore">Xem chi tiết</a>
-          </div>
-          <div class="ver-meta" id="meta-lite" data-en="Android 8.0+ · Auto OTA updates">Android 8.0 trở lên · Tự cập nhật OTA</div>
+        <h3 data-en="VIP Garage 2 — White Studio">Xe của VIP 2 — Showroom White Studio</h3>
+        <p class="lead" data-en="Minimalist editorial showroom cockpit inspired by luxury European cars. Tap the preview to zoom in.">Phong cách Showroom trắng tối giản chuẩn xe sang châu Âu — cực kỳ nổi bật trên mọi màn hình ngang ô tô. Chạm vào ảnh để phóng to.</p>
+        <ul class="vip2-list">
+          <li><span class="dot">✓</span><span data-en="&lt;b&gt;Auto Day / Night by clock (06:00–18:00):&lt;/b&gt; Crisp White Studio by day, anti-glare Obsidian dark studio at night."><b>Tự chuyển Sáng / Tối theo giờ (06:00–18:00):</b> Ban ngày trắng sứ sang trọng, ban đêm tự chuyển tối chống chói mắt.</span></li>
+          <li><span class="dot">✓</span><span data-en="&lt;b&gt;40 3D VN cars &amp; real specs:&lt;/b&gt; Displays Power (HP), Top Speed, 0–100 km/h &amp; glossy floor reflection."><b>Kho 40 dòng xe 3D &amp; thông số thực tế:</b> Hiện Công suất (HP), Tốc độ tối đa, Tăng tốc 0–100 &amp; sàn gương phản chiếu.</span></li>
+          <li><span class="dot">✓</span><span data-en="&lt;b&gt;Custom Vietnamese long flag plate:&lt;/b&gt; Enter your own plate number with Vietnam flag badge (white or yellow)."><b>Biển số dài cờ Việt Nam tùy biến:</b> Bấm đúng biển số xe của bạn, tùy chọn biển trắng cá nhân hoặc biển vàng dịch vụ.</span></li>
+          <li><span class="dot">✓</span><span data-en="&lt;b&gt;Try both VIP 1 &amp; VIP 2 free for 10 minutes&lt;/b&gt; right inside TPlay Auto before unlocking permanently."><b>Dùng thử miễn phí 10 phút ngay trong app</b> cho cả <b>Xe của VIP</b> &amp; <b>Xe của VIP 2</b> trước khi mua vĩnh viễn.</span></li>
+        </ul>
+        <div class="btn-row" style="justify-content:flex-start; margin-top:0;">
+          <a id="dl-auto-vip2" class="btn amber" href="https://github.com/shinchii/tplay/releases/latest" data-en="Try VIP 2 Free (10 min)">Tải app &amp; Dùng thử VIP 2 ngay</a>
+          <a class="btn ghost-dark" href="#dashboards" data-en="See all 12 themes">Xem tất cả 12 mẫu</a>
         </div>
       </div>
     </div>
 
-    <div class="shared-banner" data-en="&lt;b&gt;One shared account:&lt;/b&gt; Sign in once on your phone and use both TPlay Auto and TPlay Lite with the same subscription. 7-day free trial included.">
-      <b>Dùng chung 100% tài khoản &amp; gói cước:</b> Đăng ký 1 tài khoản dùng được cả <b>TPlay Auto</b> và <b>TPlay Lite</b> trên cùng 1 điện thoại. Tặng ngay 7 ngày dùng thử miễn phí.
+    <div>
+      <a class="lite-pill-link" href="lite.html" data-en="Need a lightweight version with Developer Options OFF (for Banking &amp; VNeID)? View TPlay Lite →">Cần bản nhẹ gọn tắt hẳn Chế độ nhà phát triển (dùng Ngân hàng &amp; VNeID)? Xem <b>TPlay Lite →</b></a>
     </div>
   </div>
 </section>
@@ -660,137 +680,6 @@
   </div>
 </section>
 
-<!-- SECTION 1: TPLAY LITE (AIRY APPLE LIGHT) -->
-<section id="tplay-lite" class="band gray">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow" data-en="TPLAY LITE · SAFE &amp; EFFORTLESS">TPLAY LITE · NHẸ MƯỢT &amp; AN TOÀN</p>
-      <h2 data-en="Clean Dashboard. Ad-free YouTube.<br>Zero banking app headaches.">Dashboard tinh gọn. YouTube sạch quảng cáo.<br>Dùng Ngân hàng &amp; VNeID hoàn toàn thoải mái.</h2>
-      <p class="sub" data-en="Designed natively for Android Auto so you never have to keep Developer Options enabled while driving or paying bills.">Chạy chuẩn nguồn Android Auto, giúp bạn tắt hoàn toàn Chế độ nhà phát triển sau khi thiết lập để dùng mọi ứng dụng Ngân hàng, VNeID mượt mà không bị cảnh báo.</p>
-    </div>
-
-    <div class="trust-box">
-      <div class="trust-icon">🛡</div>
-      <div class="trust-copy">
-        <h3 data-en="No Developer Options required — 100% Banking &amp; VNeID friendly">Không cần bật Chế độ nhà phát triển — Dùng Ngân hàng &amp; VNeID thoải mái</h3>
-        <p data-en="Unlike mirroring bridges that require Developer Options to stay on, TPlay Lite runs directly as an Android Auto app. Turn Developer Options off right after setup and enjoy full banking security.">Khác với các giải pháp phải giữ Chế độ nhà phát triển luôn bật, TPlay Lite chạy trực tiếp trên Android Auto. Sau khi đổi nguồn CH Play xong, bạn tắt hẳn Tùy chọn nhà phát triển là dùng app Ngân hàng &amp; VNeID hoàn toàn bình thường.</p>
-      </div>
-      <a id="dl-lite-sec" class="btn blue" href="https://github.com/shinchii/tplay/releases/download/lite-v1.2.2/TPlayLite-1.2.2.apk" data-en="Download TPlay Lite">Tải TPlay Lite</a>
-    </div>
-
-    <div class="gallery-block">
-      <p class="gallery-label" data-en="TPlay Lite on the car display">Hình ảnh TPlay Lite trên màn hình xe</p>
-      <div class="shots" id="lite-car-shots">
-        <figure class="shot"><img src="img/lite-car-1.webp" width="1600" height="893" alt="Dashboard TPlay Lite trên màn hình xe"><figcaption data-en="DailyMe Bento Dashboard: live clock, GPS weather, custom photo &amp; quick links">Dashboard đồng hồ, thời tiết, ảnh nền cá nhân &amp; lối tắt YouTube, VTV Go</figcaption></figure>
-        <figure class="shot"><img src="img/lite-car-2.webp" width="1600" height="893" loading="lazy" alt="Xem YouTube không quảng cáo trên TPlay Lite"><figcaption data-en="Ad-free YouTube with sleek left toolbar &amp; background playback">Xem YouTube chặn &amp; tự bỏ qua quảng cáo, thanh điều khiển gọn bên trái</figcaption></figure>
-        <figure class="shot"><img src="img/lite-car-3.webp" width="1600" height="893" loading="lazy" alt="Tìm kiếm video YouTube ngay trên màn hình xe"><figcaption data-en="Search YouTube or web pages right on the car screen or from your phone">Tìm kiếm video YouTube, VTV Go trực tiếp trên màn xe hoặc gửi từ điện thoại</figcaption></figure>
-      </div>
-      <div class="shot-nav" id="lite-car-nav"></div>
-    </div>
-
-    <div class="gallery-block">
-      <p class="gallery-label" data-en="TPlay Lite phone app">Giao diện TPlay Lite trên điện thoại</p>
-      <div class="shots" id="lite-app-shots">
-        <figure class="shot phone"><img src="img/lite-app-1.webp" width="720" height="1616" loading="lazy" alt="Trang chủ TPlay Lite"><figcaption data-en="Home: status, quick links, recent history &amp; voice search">Trang chủ: trạng thái sẵn sàng, liên kết nhanh &amp; tìm giọng nói</figcaption></figure>
-        <figure class="shot phone"><img src="img/lite-app-2.webp" width="720" height="1616" loading="lazy" alt="Bàn di chuột Trackpad cho xe không cảm ứng"><figcaption data-en="Built-in Trackpad &amp; media controls for non-touch cars">Bàn di chuột Trackpad &amp; điều khiển nhạc cho xe không cảm ứng</figcaption></figure>
-        <figure class="shot phone"><img src="img/lite-app-3.webp" width="720" height="1616" loading="lazy" alt="Tùy biến giao diện Dashboard, ảnh nền, thời tiết GPS"><figcaption data-en="Customize wallpaper, GPS weather, Day/Night theme &amp; Desktop zoom">Tùy biến ảnh nền xe, thời tiết GPS, chế độ Ngày/Đêm &amp; Desktop Mode</figcaption></figure>
-        <figure class="shot phone"><img src="img/lite-app-4.webp" width="720" height="1616" loading="lazy" alt="Cài đặt tài khoản, ngôn ngữ Anh/Việt, cập nhật OTA"><figcaption data-en="Shared account, EN/VI language, diagnostic logs &amp; auto OTA">Tài khoản dùng chung, đa ngôn ngữ Anh/Việt, gửi log lỗi &amp; OTA</figcaption></figure>
-      </div>
-      <div class="shot-nav" id="lite-app-nav"></div>
-    </div>
-
-    <div class="bento">
-      <div class="bento-card" data-en="&lt;b&gt;No Developer Options&lt;/b&gt;&lt;span&gt;Turn off Developer Options permanently after setup. Banking apps &amp; eID work with zero warnings.&lt;/span&gt;"><b>Tắt hẳn Chế độ nhà phát triển</b><span>Dùng ứng dụng Ngân hàng, VNeID hoàn toàn thoải mái, không bị chặn bảo mật.</span></div>
-      <div class="bento-card" data-en="&lt;b&gt;Ad-Free YouTube &amp; Background Audio&lt;/b&gt;&lt;span&gt;Auto-skips YouTube ads and keeps music playing even when you switch to Google Maps.&lt;/span&gt;"><b>YouTube sạch quảng cáo &amp; phát nền</b><span>Tự bỏ qua quảng cáo YouTube, nhạc vẫn phát mượt khi chuyển sang Google Maps.</span></div>
-      <div class="bento-card" data-en="&lt;b&gt;Non-Touch Car Trackpad&lt;/b&gt;&lt;span&gt;Control the car screen with a smooth virtual cursor from your phone + steering wheel media buttons.&lt;/span&gt;"><b>Trackpad cho xe không cảm ứng</b><span>Di chuột ảo mượt mà từ điện thoại, hỗ trợ phím chuyển bài trên vô lăng.</span></div>
-      <div class="bento-card" data-en="&lt;b&gt;Personal Dashboard &amp; Desktop Mode&lt;/b&gt;&lt;span&gt;Custom car wallpaper, GPS weather, Day/Night auto theme, Desktop Mode &amp; text zoom.&lt;/span&gt;"><b>Dashboard cá nhân &amp; Chế độ Máy tính</b><span>Đặt ảnh gia đình lên màn xe, thời tiết GPS, chế độ Ngày/Đêm, Desktop Mode &amp; Zoom.</span></div>
-    </div>
-
-    <div class="two-col">
-      <div class="info-card">
-        <h4 data-en="Quick Setup (TPlay Lite)">Hướng dẫn cài TPlay Lite</h4>
-        <ol>
-          <li data-en="Tap &lt;b&gt;Download TPlay Lite&lt;/b&gt; and install the &lt;b&gt;.apk&lt;/b&gt; file.">Bấm <b>Tải TPlay Lite</b> và cài file <b>.apk</b>.</li>
-          <li data-en="Open TPlay Lite and complete the 3 guided steps to activate Play Store source.">Mở TPlay Lite, làm theo 3 bước hướng dẫn trên màn hình để kích hoạt nguồn CH Play.</li>
-          <li data-en="Turn &lt;b&gt;Developer Options OFF&lt;/b&gt; right on the Home screen so banking apps work normally.">Bấm <b>Tắt Tùy chọn nhà phát triển</b> ngay trên Trang chủ để dùng app Ngân hàng &amp; VNeID thoải mái.</li>
-          <li data-en="Sign in with your existing TPlay account (or register for a 7-day free trial) and plug into your car.">Đăng nhập bằng tài khoản TPlay Auto sẵn có (hoặc đăng ký mới dùng thử 7 ngày) rồi cắm vào xe.</li>
-        </ol>
-      </div>
-      <div class="info-card" id="lite-news-card">
-        <h4 id="lite-news-title" data-en="Latest in TPlay Lite">Có gì mới trong TPlay Lite</h4>
-        <ul id="lite-news">
-          <li data-en="Auto OTA update popup, EN/VI language selector, FCM push notifications &amp; GPS weather.">Tự động báo cập nhật OTA, đa ngôn ngữ Anh/Việt, thông báo đẩy FCM &amp; thời tiết GPS.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPARISON TABLE -->
-<section id="compare" class="band light">
-  <div class="wrap">
-    <div class="center">
-      <p class="eyebrow" data-en="WHICH ONE FITS YOU?">SO SÁNH NHANH</p>
-      <h2 data-en="TPlay Auto vs. TPlay Lite">Chọn phiên bản phù hợp với bạn.</h2>
-      <p class="sub" data-en="Or install both — your single TPlay account unlocks both apps on the same phone.">Hoặc cài song song cả hai — 1 tài khoản duy nhất mở khóa cả hai ứng dụng trên cùng 1 điện thoại.</p>
-    </div>
-
-    <div class="table-wrap">
-      <table class="cmp">
-        <thead>
-          <tr>
-            <th data-en="Feature">Tính năng</th>
-            <th>TPlay Auto</th>
-            <th>TPlay Lite</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-en="&lt;b&gt;Developer Options OFF (Banking &amp; VNeID safe)&lt;/b&gt;"><b>Không cần bật Chế độ nhà phát triển (Ngân hàng, VNeID)</b></td>
-            <td class="muted-cell" data-en="Needed for bridge">Cần khi dùng cầu nối</td>
-            <td class="yes" data-en="✓ Always OFF">✓ Tắt hoàn toàn</td>
-          </tr>
-          <tr>
-            <td data-en="Open every phone app (Vietmap, Zalo, Netflix…)">Mở mọi ứng dụng điện thoại (Vietmap, Zalo, Netflix…)</td>
-            <td class="yes">✓</td>
-            <td class="muted-cell" data-en="WebView apps">Chạy qua WebView</td>
-          </tr>
-          <tr>
-            <td data-en="Split screen up to 4 apps simultaneously">Chia 2–4 màn hình cùng lúc</td>
-            <td class="yes">✓</td>
-            <td class="muted-cell">—</td>
-          </tr>
-          <tr>
-            <td data-en="Ad-free YouTube &amp; VTV Go while driving">Xem YouTube chặn quảng cáo &amp; VTV Go khi xe chạy</td>
-            <td class="yes">✓</td>
-            <td class="yes">✓</td>
-          </tr>
-          <tr>
-            <td data-en="Background audio when switching to Google Maps">Phát nhạc nền khi chuyển sang Google Maps</td>
-            <td class="yes">✓</td>
-            <td class="yes">✓</td>
-          </tr>
-          <tr>
-            <td data-en="Custom Photo Dashboard, Live Clock &amp; GPS Weather">Dashboard ảnh cá nhân, đồng hồ &amp; thời tiết GPS</td>
-            <td class="muted-cell" data-en="Themes &amp; wallpaper">Hình nền &amp; màu sắc</td>
-            <td class="yes">✓</td>
-          </tr>
-          <tr>
-            <td data-en="Non-touch car support (Rotary knob / Trackpad)">Hỗ trợ xe không cảm ứng (Núm xoay / Trackpad)</td>
-            <td class="yes">✓</td>
-            <td class="yes">✓</td>
-          </tr>
-          <tr>
-            <td data-en="Shared account, VietQR / PayPal &amp; Auto OTA updates">Dùng chung tài khoản, gói cước &amp; tự cập nhật OTA</td>
-            <td class="yes">✓</td>
-            <td class="yes">✓</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
 <!-- PRICING -->
 <section id="pricing" class="band gray">
   <div class="wrap">
@@ -883,7 +772,7 @@
     box.addEventListener("scroll", mark, { passive: true });
     mark();
   });
-  document.querySelectorAll(".dash-card img").forEach(function (img) {
+  document.querySelectorAll(".dash-card img, .vip2-media img").forEach(function (img) {
     img.onclick = function () {
       var z = document.createElement("div"); z.id = "zoom";
       var im = document.createElement("img"); im.src = this.src; im.alt = this.alt;
@@ -909,7 +798,7 @@
     var u = updateAuto;
     if (!u || !u.apk) return;
     var en = LANG === "en";
-    ["dl-auto-hero", "dl-auto-sec"].forEach(function (id) {
+    ["dl-auto-hero", "dl-auto-sec", "dl-auto-vip2"].forEach(function (id) {
       var el = document.getElementById(id); if (el) el.href = u.apk;
     });
     ["dl-auto-text", "dl-auto-sec-text"].forEach(function (id) {
@@ -960,7 +849,7 @@
   function applyLang() {
     var en = LANG === "en";
     document.documentElement.lang = LANG;
-    document.title = en ? "TPlay – TPlay Auto & TPlay Lite for Android Auto" : "TPlay – TPlay Auto & TPlay Lite cho Android Auto";
+    document.title = en ? "TPlay Auto – Every Phone App & 12 Luxury VIP Dashboards" : "TPlay Auto – Đưa mọi ứng dụng & 12 Bảng lái VIP lên màn hình ô tô";
     document.querySelectorAll("[data-en]").forEach(function (el) {
       if (el.dataset.vi === undefined) el.dataset.vi = el.innerHTML;
       el.innerHTML = en ? el.dataset.en : el.dataset.vi;
