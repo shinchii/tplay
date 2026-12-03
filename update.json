@@ -1,13 +1,13 @@
 {
-  "version": "1.7.15",
-  "versionCode": 10715,
-  "date": "02/12/2026",
+  "version": "1.7.16",
+  "versionCode": 10716,
+  "date": "03/12/2026",
   "notes": [
-    "Thiết kế lại hoàn toàn trang Thiết lập & Cấp quyền gộp thành 3 bước tự thu gọn: mục đã xong tự thu thành 1 dòng tích xanh, chỉ mở to bước đang thiếu, có nút nhảy thẳng sang Pin Không hạn chế & tắt 1 chạm Android Auto gốc.",
-    "Thêm chế độ Dùng thử miễn phí 10 phút cho cả 2 bảng lái VIP (Xe của VIP & Xe của VIP 2) ngay trên điện thoại và màn hình xe.",
-    "Chỉnh thẳng hàng giao diện thẻ Sẵn sàng lên xe trên màn hình chính."
+    "Thêm tính năng Tự kiểm tra & Vá lỗi ngay ngoài Trang chủ và trong Nhật ký: tự quét log kết nối, cầu nối ADB, pin & đầu xe để chỉ rõ nguyên nhân kèm nút Sửa ngay 1 chạm.",
+    "Tự động nhớ màn Chia màn hình lần trước khi cắm lại xe và nhớ riêng bộ ứng dụng cho từng kiểu chia (2 ô / 3 ô / 4 ô).",
+    "Chuyển công tắc Tự tắt chế độ nhà phát triển ra tab Cài đặt ngay dưới phần Tài khoản cho dễ tìm (mặc định vẫn tắt)."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.15/TPlayAuto-1.7.15.apk",
-  "sha256": "a5a054ad1fb9240a53e18aa9d2d69b961660dc83523e103a5a527041c632ee5a",
-  "size": 33950928
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.16/TPlayAuto-1.7.16.apk",
+  "sha256": "680755ce18c30d30d4a9aa50fb91db52866b619c3964c25379507dc05ffea64d",
+  "size": 33967308
 }
