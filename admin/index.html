@@ -45,6 +45,22 @@ pre{white-space:pre-wrap;background:#0e1422;padding:10px;border-radius:10px;max-
     <div class="card" id="logs">Đang tải…</div>
   </section>
   <section id="t-promos" style="display:none">
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:center">
+        <h2 style="flex:1;margin:0">🎁 Khuyến mãi tặng bảng lái theo gói</h2>
+        <span id="pp_status" class="mut" style="flex:0;white-space:nowrap">Đang tải…</span>
+      </div>
+      <p class="mut">Tự động tặng bảng lái khi khách mua gói (VietQR &amp; PayPal). Có thể cho khách tự chọn hoặc admin chọn sẵn.</p>
+      <div class="row" style="align-items:center">
+        <label style="flex:1"><input type="checkbox" id="pp_en" style="width:auto"> <b>Bật khuyến mãi tặng bảng lái</b></label>
+        <input id="pp_exp" type="date" title="Ngày hết hạn (để trống = không giới hạn)" style="flex:1">
+      </div>
+      <div id="pp_plans" style="display:flex;flex-direction:column;gap:12px;margin:10px 0"></div>
+      <div class="row">
+        <button onclick="savePlanPromos()">Lưu khuyến mãi gói</button>
+        <button class="dan" onclick="disablePlanPromos()">Tắt khuyến mãi</button>
+      </div>
+    </div>
     <div class="card"><h2>Tạo / sửa mã</h2>
       <div class="row"><input id="pc" placeholder="Mã (VD: TET2027)"><input id="pp" type="number" placeholder="% giảm (0-100)"><input id="pd" type="number" placeholder="Tặng thêm ngày"></div>
       <div class="row"><input id="pm" type="number" placeholder="Số lần dùng tối đa (0 = không giới hạn)"><input id="pe" type="date" title="Hết hạn"></div>
@@ -243,6 +259,11 @@ function show(r){
     <button style="flex:0 1 auto" onclick="act('unlockDashboard','all')">Mở khóa tất cả bảng lái</button>
     <button class="dan" style="flex:0 1 auto" onclick="act('lockDashboard','all')">Khóa hết bảng lái</button>
   </div>
+  <p class="mut" style="margin-top:8px">Lượt nhận bảng lái miễn phí: <b>${r.freeDashStandard||0}</b> bảng thường · <b>${r.freeDashAny||0}</b> bảng bất kỳ (kể cả VIP)</p>
+  <div class="row">
+    <button class="sec" style="flex:0 1 auto" onclick="act('grantFreeDash','standard')">+1 lượt chọn bảng thường</button>
+    <button class="sec" style="flex:0 1 auto" onclick="act('grantFreeDash','any')">+1 lượt chọn bảng bất kỳ (VIP)</button>
+  </div>
   <h3>Đơn hàng</h3><table><tr><th>Mã</th><th>Gói</th><th>Số tiền</th><th>KM</th><th>Trạng thái</th><th>Ngày</th></tr>
   ${(r.orders||[]).map(o=>`<tr><td>${o.code}</td><td>${planVi[o.plan]||o.plan}</td><td>${o.currency==="USD"?`US$${o.usd} <span class="mut">PayPal</span>`:vnd(o.amount)}</td><td>${esc(o.promo||"")}</td><td>${o.status}</td><td>${d(o.createdAt)}</td></tr>`).join("")}</table>
   <h3>Nhật ký khách gửi</h3>${(r.logs||[]).length?r.logs.map(l=>`<p><b>${l.id}</b> · ${d(l.at)} · ${appBadge(l.app)} · ${esc(l.device)}<br>${esc(l.note)}</p><pre>${esc(l.text)}</pre>`).join(""):'<p class="mut">Chưa có.</p>'}`;
@@ -257,7 +278,59 @@ function renderPromos(list){
   <td>${p.expiresAt?new Date(p.expiresAt).toLocaleDateString("vi-VN"):"—"}</td><td>${(p.plans||[]).map(x=>planVi[x]).join(", ")||"Tất cả"}</td>
   <td>${p.active===false?"":`<button class="dan" onclick="disablePromo('${esc(p.code)}')">Tắt</button>`}</td></tr>`).join("")}</table>`;
 }
-async function loadPromos(){try{renderPromos((await call("adminPromos",{})).promos)}catch(e){$("promos").textContent=e.message}}
+const PLAN_PROMO_KEYS=[["year","Gói 1 năm (100K)"],["lifetime","Gói Vĩnh viễn (300K)"],["month","Gói 1 tháng (50K)"]];
+function renderPlanPromos(cfg){
+  cfg=cfg||{};
+  $("pp_en").checked=!!cfg.enabled;
+  $("pp_exp").value=cfg.expiresAt?new Date(cfg.expiresAt).toISOString().slice(0,10):"";
+  $("pp_status").textContent=cfg.enabled?"🟢 Đang bật":"⚪ Đang tắt";
+  $("pp_plans").innerHTML=PLAN_PROMO_KEYS.map(([k,title])=>{
+    const r=cfg[k]||{mode:"none",scope:"standard",dashboards:[],label:""};
+    const sel=r.mode==="user_pick"?(r.scope==="any"?"pick_any":"pick_std"):r.mode==="fixed"?"fixed":"none";
+    const checks=DASH_LIST.map(([id,name])=>`<label style="display:inline-flex;align-items:center;gap:4px;margin:2px 8px 2px 0;font-size:13px"><input type="checkbox" class="pp_d_${k}" value="${id}" ${(r.dashboards||[]).includes(id)?"checked":""} style="width:auto"> ${name}</label>`).join("");
+    return `<div style="border:1px solid #26324a;border-radius:12px;padding:10px 12px">
+      <div class="row" style="align-items:center;margin-bottom:6px">
+        <b style="flex:0 0 175px">${title}</b>
+        <select id="pp_m_${k}" onchange="togglePlanPromoMode('${k}')">
+          <option value="none" ${sel==="none"?"selected":""}>Không tặng</option>
+          <option value="pick_std" ${sel==="pick_std"?"selected":""}>Khách tự chọn 1 bảng thường (20K)</option>
+          <option value="pick_any" ${sel==="pick_any"?"selected":""}>Khách tự chọn 1 bảng bất kỳ (kể cả VIP)</option>
+          <option value="fixed" ${sel==="fixed"?"selected":""}>Admin chọn sẵn bảng lái</option>
+        </select>
+      </div>
+      <div id="pp_box_${k}" style="display:${sel==="fixed"?"block":"none"};margin:6px 0;padding:8px;background:#101624;border-radius:8px">${checks}</div>
+      <input id="pp_l_${k}" value="${esc(r.label||"")}" placeholder="Nhãn hiển thị trên app (để trống sẽ tự tạo)" maxlength="80" style="display:${sel==="none"?"none":""}">
+    </div>`;
+  }).join("");
+}
+function togglePlanPromoMode(k){
+  const v=$("pp_m_"+k).value;
+  $("pp_box_"+k).style.display=v==="fixed"?"block":"none";
+  $("pp_l_"+k).style.display=v==="none"?"none":"";
+}
+function readPlanRule(k){
+  const v=$("pp_m_"+k).value;
+  const label=$("pp_l_"+k).value.trim();
+  if(v==="pick_std")return {mode:"user_pick",scope:"standard",dashboards:[],label};
+  if(v==="pick_any")return {mode:"user_pick",scope:"any",dashboards:[],label};
+  if(v==="fixed")return {mode:"fixed",scope:"any",dashboards:[...document.querySelectorAll(".pp_d_"+k+":checked")].map(x=>x.value),label};
+  return {mode:"none",scope:"standard",dashboards:[],label:""};
+}
+async function loadPlanPromos(){
+  try{const r=await call("adminPlanPromos",{op:"get"});renderPlanPromos(r.config)}catch(e){$("pp_status").textContent=e.message}
+}
+async function savePlanPromos(){
+  const exp=$("pp_exp").value?new Date($("pp_exp").value+"T23:59:59").getTime():null;
+  try{
+    const r=await call("adminPlanPromos",{op:"save",enabled:$("pp_en").checked,expiresAt:exp,
+      month:readPlanRule("month"),year:readPlanRule("year"),lifetime:readPlanRule("lifetime")});
+    renderPlanPromos(r.config);msg("Đã lưu khuyến mãi tặng bảng lái");
+  }catch(e){msg(e.message,1)}
+}
+async function disablePlanPromos(){
+  try{await call("adminPlanPromos",{op:"disable"});await loadPlanPromos();msg("Đã tắt khuyến mãi gói")}catch(e){msg(e.message,1)}
+}
+async function loadPromos(){loadPlanPromos();try{renderPromos((await call("adminPromos",{})).promos)}catch(e){$("promos").textContent=e.message}}
 async function savePromo(){
   const exp=$("pe").value?new Date($("pe").value+"T23:59:59").getTime():null;
   try{renderPromos((await call("adminPromos",{action:"save",code:$("pc").value,percent:$("pp").value,bonusDays:$("pd").value,maxUses:$("pm").value,expiresAt:exp,
