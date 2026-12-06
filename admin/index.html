@@ -247,7 +247,7 @@ function show(r){
   $("res").style.display="";
   $("res").innerHTML=`<h2>${esc(r.identifier)}</h2>
   <p>Gói: <b>${planVi[r.plan]||r.plan||"—"}</b> · Hết hạn: <b>${exp}</b><br><span class="mut">Tạo lúc ${esc(r.createdAt)} · Máy: ${esc(r.deviceName)||"—"} (từ ${d(r.deviceSince)}) · Mã giới thiệu ${esc(r.referral)} (${r.referred} lượt)</span>${r.clockSkew?`<br><span style="color:var(--err)">⏱ Điện thoại từng để giờ lệch ${Math.round(Math.abs(r.clockSkew)/86400000)} ngày ${r.clockSkew<0?"về trước":"về sau"} so với giờ thật (${d(r.clockSkewAt)}). Thường là chỉnh giờ để kéo dài dùng thử; app vẫn khoá đúng hạn theo giờ máy chủ.</span>`:""}</p>
-  <div class="row"><button onclick="act('addDays',30)">+30 ngày</button><button onclick="act('addDays',365)">+1 năm</button>
+  <div class="row"><button onclick="act('addDays',7)">+7 ngày</button><button onclick="act('addDays',30)">+30 ngày</button><button onclick="act('addDays',365)">+1 năm</button>
   <button onclick="act('setPlan','lifetime')">Đặt vĩnh viễn</button><button class="sec" onclick="act('unbindDevice')">Gỡ thiết bị</button>
   <button class="dan" onclick="act('setPlan','expired')">Cho hết hạn</button></div>
   <div class="row" style="margin-top:8px"><input id="np" placeholder="Mật khẩu mới (≥ 6 ký tự)" style="flex:3"><button style="flex:0;white-space:nowrap" onclick="act('resetPassword',$('np').value)">Đặt lại mật khẩu</button></div>

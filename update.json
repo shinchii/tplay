@@ -1,12 +1,12 @@
 {
-  "version": "1.7.17",
-  "versionCode": 10717,
-  "date": "04/12/2026",
+  "version": "1.7.18",
+  "versionCode": 10718,
+  "date": "06/12/2026",
   "notes": [
-    "Hỗ trợ khuyến mãi tặng bảng lái theo gói (1 năm / Vĩnh viễn): hiển thị ưu đãi trực tiếp trên màn chọn gói và đổi bảng lái miễn phí 0đ ngay trong kho Bảng lái.",
-    "Sửa lỗi đồng hồ bị che một phần khi chuyển thanh dock chia màn hình sang bên Trái hoặc Phải."
+    "Thêm Widget Chế độ Ngân hàng ngoài màn hình chính điện thoại: bấm 1 chạm để tắt/bật Nhà phát triển & Gỡ lỗi khi dùng app ngân hàng / VNeID (có nút ghim nhanh trong Cài đặt).",
+    "Thêm nút Chế độ Ngân hàng trên thanh Cài đặt nhanh kéo xuống (Quick Settings Tile) để tắt/bật tức thì ở bất kỳ ứng dụng nào."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.17/TPlayAuto-1.7.17.apk",
-  "sha256": "1ed2f16e6a60e667fda3ade6b82fe920c865c7c1c694bd306bbf1b467437f36a",
-  "size": 33967308
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.18/TPlayAuto-1.7.18.apk",
+  "sha256": "254724e8ccc78da378b05239f2b3839cd8acdd832ee80782b15578e813c68082",
+  "size": 33973457
 }
