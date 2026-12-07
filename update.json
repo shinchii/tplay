@@ -1,12 +1,11 @@
 {
-  "version": "1.7.19",
-  "versionCode": 10719,
+  "version": "1.7.20",
+  "versionCode": 10720,
   "date": "07/12/2026",
   "notes": [
-    "Tách riêng Bật/Tắt Nhà phát triển thủ công với Widget màn hình chính & nút thanh kéo xuống (trạng thái BẬT/TẮT rõ ràng 1 chiều, có nút thêm nhanh 1 chạm trên Android 13+).",
-    "Nâng cấp Làm tối màn hình điện thoại: phủ màn đen tuyền OLED tiết kiệm pin & chống chạm nhầm (chạm đúp để mở sáng), tự động sáng lại khi rút xe và thêm công tắc Tự làm tối khi cắm xe."
+    "Tự động bật giữ màn hình ảo luôn hoạt động trên Android 17+ để màn hình chia đôi / ứng dụng trên xe không bị tắt theo khi tắt màn hình điện thoại."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.19/TPlayAuto-1.7.19.apk",
-  "sha256": "ba4c42cb803bb1c26f88c42429819a84e485dc68a3cb06d8b51f0e88b1087f80",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.20/TPlayAuto-1.7.20.apk",
+  "sha256": "7450de1e241790ac9283627b0ad162dfff35057e1896a3464a4c8b3350c0b382",
   "size": 33993737
 }
