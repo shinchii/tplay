@@ -1,12 +1,12 @@
 {
-  "version": "1.7.18",
-  "versionCode": 10718,
-  "date": "06/12/2026",
+  "version": "1.7.19",
+  "versionCode": 10719,
+  "date": "07/12/2026",
   "notes": [
-    "Thêm Widget Chế độ Ngân hàng ngoài màn hình chính điện thoại: bấm 1 chạm để tắt/bật Nhà phát triển & Gỡ lỗi khi dùng app ngân hàng / VNeID (có nút ghim nhanh trong Cài đặt).",
-    "Thêm nút Chế độ Ngân hàng trên thanh Cài đặt nhanh kéo xuống (Quick Settings Tile) để tắt/bật tức thì ở bất kỳ ứng dụng nào."
+    "Tách riêng Bật/Tắt Nhà phát triển thủ công với Widget màn hình chính & nút thanh kéo xuống (trạng thái BẬT/TẮT rõ ràng 1 chiều, có nút thêm nhanh 1 chạm trên Android 13+).",
+    "Nâng cấp Làm tối màn hình điện thoại: phủ màn đen tuyền OLED tiết kiệm pin & chống chạm nhầm (chạm đúp để mở sáng), tự động sáng lại khi rút xe và thêm công tắc Tự làm tối khi cắm xe."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.18/TPlayAuto-1.7.18.apk",
-  "sha256": "254724e8ccc78da378b05239f2b3839cd8acdd832ee80782b15578e813c68082",
-  "size": 33973457
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.19/TPlayAuto-1.7.19.apk",
+  "sha256": "ba4c42cb803bb1c26f88c42429819a84e485dc68a3cb06d8b51f0e88b1087f80",
+  "size": 33993737
 }
