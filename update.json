@@ -1,11 +1,12 @@
 {
-  "version": "1.7.20",
-  "versionCode": 10720,
-  "date": "07/12/2026",
+  "version": "1.7.21",
+  "versionCode": 10721,
+  "date": "09/12/2026",
   "notes": [
-    "Tự động bật giữ màn hình ảo luôn hoạt động trên Android 17+ để màn hình chia đôi / ứng dụng trên xe không bị tắt theo khi tắt màn hình điện thoại."
+    "Sửa lỗi một số máy Xiaomi Turbo / HyperOS bị báo hết hạn ngay khi đăng ký dùng thử lần đầu.",
+    "Thêm công tắc Tắt Quyền nhà phát triển sau khi đã nối ADB cục bộ trong tab Cài đặt (giữ chia màn hình & âm thanh chạy bình thường)."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.20/TPlayAuto-1.7.20.apk",
-  "sha256": "7450de1e241790ac9283627b0ad162dfff35057e1896a3464a4c8b3350c0b382",
-  "size": 33993737
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.21/TPlayAuto-1.7.21.apk",
+  "sha256": "b8de81caf4ad117ec64fcfffd7afe0b20f3e60da984e4f77bc78b697825adbcd",
+  "size": 33994553
 }
