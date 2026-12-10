@@ -1,12 +1,12 @@
 {
-  "version": "1.7.21",
-  "versionCode": 10721,
-  "date": "09/12/2026",
+  "version": "1.7.22",
+  "versionCode": 10722,
+  "date": "10/12/2026",
   "notes": [
-    "Sửa lỗi một số máy Xiaomi Turbo / HyperOS bị báo hết hạn ngay khi đăng ký dùng thử lần đầu.",
-    "Thêm công tắc Tắt Quyền nhà phát triển sau khi đã nối ADB cục bộ trong tab Cài đặt (giữ chia màn hình & âm thanh chạy bình thường)."
+    "Ra mắt bảng lái mới Xe của VIP 3 (3 thẻ kính mờ): xe VIP 3D tùy chỉnh 40 dòng xe + biển số Việt Nam, trình phát nhạc bìa lớn & bản đồ trực tiếp.",
+    "Hỗ trợ đổi ảnh nền đằng sau trong Xe của VIP 3 (Mây Tây Bắc, Bình minh nắng đẹp hoặc chọn ảnh riêng từ máy) kèm dùng thử miễn phí 10 phút."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.21/TPlayAuto-1.7.21.apk",
-  "sha256": "b8de81caf4ad117ec64fcfffd7afe0b20f3e60da984e4f77bc78b697825adbcd",
-  "size": 33994553
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.22/TPlayAuto-1.7.22.apk",
+  "sha256": "59374e74aa228eed4ea15c75fd8d3487b1e516ca9e66ed29ae5445954d4d6bc2",
+  "size": 34181528
 }
