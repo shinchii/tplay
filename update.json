@@ -1,12 +1,12 @@
 {
-  "version": "1.7.22",
-  "versionCode": 10722,
+  "version": "1.7.23",
+  "versionCode": 10723,
   "date": "10/12/2026",
   "notes": [
-    "Ra mắt bảng lái mới Xe của VIP 3 (3 thẻ kính mờ): xe VIP 3D tùy chỉnh 40 dòng xe + biển số Việt Nam, trình phát nhạc bìa lớn & bản đồ trực tiếp.",
-    "Hỗ trợ đổi ảnh nền đằng sau trong Xe của VIP 3 (Mây Tây Bắc, Bình minh nắng đẹp hoặc chọn ảnh riêng từ máy) kèm dùng thử miễn phí 10 phút."
+    "Nâng cấp Xe của VIP 3: thẻ giữa chạy YouTube trực tiếp song song cùng Xe VIP 3D + biển số và Bản đồ trực tiếp.",
+    "Hỗ trợ thanh toán PayPal / Thẻ quốc tế cho toàn bộ Bảng lái (bảng thường US$2, bảng VIP US$5, trọn bộ 9 bảng thường US$8)."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.22/TPlayAuto-1.7.22.apk",
-  "sha256": "59374e74aa228eed4ea15c75fd8d3487b1e516ca9e66ed29ae5445954d4d6bc2",
-  "size": 34181528
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.7.23/TPlayAuto-1.7.23.apk",
+  "sha256": "51dde23d1d7e3df8e2facdaabcf1f38fc5f28b5b50a1f6cecf3bd6c0ee84e68f",
+  "size": 34194376
 }
