@@ -1,13 +1,15 @@
 {
-  "version": "1.2.2",
-  "versionName": "1.2.2",
-  "versionCode": 6,
-  "date": "28/11/2026",
+  "version": "1.3.0",
+  "versionName": "1.3.0",
+  "versionCode": 7,
+  "date": "10/12/2026",
   "notes": [
-    "Tối giản luồng kích hoạt nguồn CH Play (bỏ quyền hiển thị trên ứng dụng khác), tự động mở lại app sau khi hoàn tất"
+    "Nâng cấp trình xem YouTube Native hoàn toàn mới (Media3 ExoPlayer) chuẩn giao diện YouTube màn hình ngang ô tô",
+    "Sạch 100% quảng cáo từ gốc, chạm đúp tua ±10s, cột Video tiếp theo, phóng toàn màn hình, chọn chất lượng HD, Lịch sử & Yêu thích",
+    "Phát nhạc nền cực mượt khi chuyển sang Google Maps và hỗ trợ đầy đủ phím vô lăng"
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/lite-v1.2.2/TPlayLite-1.2.2.apk",
-  "url": "https://github.com/shinchii/tplay/releases/download/lite-v1.2.2/TPlayLite-1.2.2.apk",
-  "sha256": "990b25aa985d7aec185cd4069a603a3a2460937ce3eee121250841bc6b960f01",
-  "size": 18676820
+  "apk": "https://github.com/shinchii/tplay/releases/download/lite-v1.3.0/TPlayLite-1.3.0.apk",
+  "url": "https://github.com/shinchii/tplay/releases/download/lite-v1.3.0/TPlayLite-1.3.0.apk",
+  "sha256": "0a1177f794649dac710bb51059c1704d4dc848aa57e0c72fff2d90386fe568e8",
+  "size": 20046779
 }
