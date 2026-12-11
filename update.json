@@ -1,12 +1,11 @@
 {
-  "version": "1.8.0",
-  "versionCode": 10800,
-  "date": "10/12/2026",
+  "version": "1.8.1",
+  "versionCode": 10801,
+  "date": "11/12/2026",
   "notes": [
-    "Nâng cấp Xe của VIP 3: thẻ giữa chạy YouTube trực tiếp song song cùng Xe VIP 3D + biển số và Bản đồ trực tiếp.",
-    "Hỗ trợ thanh toán PayPal / Thẻ quốc tế cho toàn bộ Bảng lái (bảng thường US$2, bảng VIP US$5, trọn bộ 9 bảng thường US$8)."
+    "Nâng cấp Xe của VIP 3: cho phép tự do chọn bất kỳ ứng dụng nào (YouTube, Vietmap Live, Google Maps, Spotify, Zing MP3, Zalo...) cho cả Khung giữa và Khung phải ngay trên màn hình xe lẫn điện thoại, tự động nhớ cho các lần lên xe sau."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.0/TPlayAuto-1.8.0.apk",
-  "sha256": "c93a0b967cd6c50d82cd7415a55598ea22d31c08be2fe5af4553982f4b88b167",
-  "size": 34194376
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.1/TPlayAuto-1.8.1.apk",
+  "sha256": "a04419f3d472d6073b7c405e39f912b9d47cab65ae377b3bb7ca660ae76ca5ff",
+  "size": 34210760
 }
