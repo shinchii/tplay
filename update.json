@@ -1,11 +1,11 @@
 {
-  "version": "1.8.1",
-  "versionCode": 10801,
-  "date": "11/12/2026",
+  "version": "1.8.2",
+  "versionCode": 10802,
+  "date": "13/12/2026",
   "notes": [
-    "Nâng cấp Xe của VIP 3: cho phép tự do chọn bất kỳ ứng dụng nào (YouTube, Vietmap Live, Google Maps, Spotify, Zing MP3, Zalo...) cho cả Khung giữa và Khung phải ngay trên màn hình xe lẫn điện thoại, tự động nhớ cho các lần lên xe sau."
+    "Thêm nút trở về Chia màn hình giữ nguyên bố cục (2 màn ngang, 3 ô, 4 ô...) ngay trên thanh dock và menu nhanh của tất cả bảng lái, không còn bị reset về chia 2 màn dọc."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.1/TPlayAuto-1.8.1.apk",
-  "sha256": "a04419f3d472d6073b7c405e39f912b9d47cab65ae377b3bb7ca660ae76ca5ff",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.2/TPlayAuto-1.8.2.apk",
+  "sha256": "ae6a426c253eac3b69ef4e62c3a2ace1e167b5e26e43d1fa4e4893fb882e5698",
   "size": 34210760
 }
