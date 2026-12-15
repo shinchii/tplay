@@ -1,14 +1,12 @@
 {
-  "version": "1.8.5",
-  "versionCode": 10805,
+  "version": "1.8.6",
+  "versionCode": 10806,
   "date": "15/12/2026",
   "notes": [
-    "Khắc phục lỗi liệt cảm ứng trên VinFast VF e34 (lọc bỏ kích thước tấm cảm ứng lỗi do đầu xe gửi).",
-    "Sửa triệt để lỗi phím xoay (núm xoay) không di chuyển focus trên xe không cảm ứng như Mazda 3.",
-    "Tự động mở thẳng ứng dụng YouTube xem video toàn màn hình khi bấm YouTube từ danh sách ứng dụng hoặc thẻ nhạc (hết lỗi 'YouTube không chấp nhận kết nối').",
-    "Đặt mặc định độ phân giải 720p · 30fps giúp kết nối ổn định, ít đen màn hơn."
+    "Khắc phục lỗi âm thanh vẫn phát ra loa điện thoại trên một số máy nội địa / Android 15 (như Nubia MyOS 15): tự động chuyển sang chế độ Remote Submix qua cầu nối ADB khi không bắt được tiếng.",
+    "Thêm công tắc 'Chế độ tương thích cầu nối (Remote Submix)' trong Cài đặt → Âm thanh xe hơi để bật ngay cho các dòng máy kén âm thanh."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.5/TPlayAuto-1.8.5.apk",
-  "sha256": "da2338d92e74bee132d9b024e215157ccec547257c0021eb29cb214bfcdcd38c",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.6/TPlayAuto-1.8.6.apk",
+  "sha256": "e391906fe5740cab89b380c9491d99598b9cc4a47c7c9360ca05e8b1dfc8722e",
   "size": 34227144
 }
