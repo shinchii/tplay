@@ -1,11 +1,11 @@
 {
-  "version": "1.8.3",
-  "versionCode": 10803,
+  "version": "1.8.4",
+  "versionCode": 10804,
   "date": "15/12/2026",
   "notes": [
-    "Khắc phục lỗi màn hình đen lúc mới cắm trên một số dòng xe khởi tạo giải mã chậm (như Mazda Connect phải vào số lùi mới lên hình): tự động gửi nhắc khung hình gốc sau khi xe mở giao diện TPlay."
+    "Khắc phục lỗi phím xoay (núm xoay) không di chuyển được trên xe không có cảm ứng (Mazda 3 / Visteon CMU): chống kẹt chế độ cảm ứng khi điện thoại tắt màn, mở đủ kênh tín hiệu input và hỗ trợ thêm mã phím điều hướng NAVIGATE."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.3/TPlayAuto-1.8.3.apk",
-  "sha256": "75d5890626867d4f22ec5c71805a8b5bda855246290605a6e81b8df6e857fe24",
-  "size": 34210760
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.4/TPlayAuto-1.8.4.apk",
+  "sha256": "dbac9ef42decd07b9dccdeb62639ec67c1682c663544ccc8c9eee6496c9ee156",
+  "size": 34227144
 }
