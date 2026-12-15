@@ -1,11 +1,11 @@
 {
-  "version": "1.8.2",
-  "versionCode": 10802,
-  "date": "13/12/2026",
+  "version": "1.8.3",
+  "versionCode": 10803,
+  "date": "15/12/2026",
   "notes": [
-    "Thêm nút trở về Chia màn hình giữ nguyên bố cục (2 màn ngang, 3 ô, 4 ô...) ngay trên thanh dock và menu nhanh của tất cả bảng lái, không còn bị reset về chia 2 màn dọc."
+    "Khắc phục lỗi màn hình đen lúc mới cắm trên một số dòng xe khởi tạo giải mã chậm (như Mazda Connect phải vào số lùi mới lên hình): tự động gửi nhắc khung hình gốc sau khi xe mở giao diện TPlay."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.2/TPlayAuto-1.8.2.apk",
-  "sha256": "ae6a426c253eac3b69ef4e62c3a2ace1e167b5e26e43d1fa4e4893fb882e5698",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.3/TPlayAuto-1.8.3.apk",
+  "sha256": "75d5890626867d4f22ec5c71805a8b5bda855246290605a6e81b8df6e857fe24",
   "size": 34210760
 }
