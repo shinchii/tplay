@@ -1,11 +1,14 @@
 {
-  "version": "1.8.4",
-  "versionCode": 10804,
+  "version": "1.8.5",
+  "versionCode": 10805,
   "date": "15/12/2026",
   "notes": [
-    "Khắc phục lỗi phím xoay (núm xoay) không di chuyển được trên xe không có cảm ứng (Mazda 3 / Visteon CMU): chống kẹt chế độ cảm ứng khi điện thoại tắt màn, mở đủ kênh tín hiệu input và hỗ trợ thêm mã phím điều hướng NAVIGATE."
+    "Khắc phục lỗi liệt cảm ứng trên VinFast VF e34 (lọc bỏ kích thước tấm cảm ứng lỗi do đầu xe gửi).",
+    "Sửa triệt để lỗi phím xoay (núm xoay) không di chuyển focus trên xe không cảm ứng như Mazda 3.",
+    "Tự động mở thẳng ứng dụng YouTube xem video toàn màn hình khi bấm YouTube từ danh sách ứng dụng hoặc thẻ nhạc (hết lỗi 'YouTube không chấp nhận kết nối').",
+    "Đặt mặc định độ phân giải 720p · 30fps giúp kết nối ổn định, ít đen màn hơn."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.4/TPlayAuto-1.8.4.apk",
-  "sha256": "dbac9ef42decd07b9dccdeb62639ec67c1682c663544ccc8c9eee6496c9ee156",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.5/TPlayAuto-1.8.5.apk",
+  "sha256": "da2338d92e74bee132d9b024e215157ccec547257c0021eb29cb214bfcdcd38c",
   "size": 34227144
 }
