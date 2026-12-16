@@ -1,14 +1,14 @@
 {
-  "version": "1.8.8",
-  "versionCode": 10808,
+  "version": "1.8.9",
+  "versionCode": 10809,
   "date": "16/12/2026",
   "notes": [
-    "Cải thiện toàn diện luồng cấp quyền cho máy Samsung & Android 13+: đưa bước tắt Trình chặn tự động lên đầu trước khi ghép cầu nối ADB.",
-    "Tự động mở khóa 'Cài đặt bị hạn chế' (Restricted settings) qua cầu nối và bổ sung hướng dẫn + nút mở nhanh Thông tin ứng dụng nếu công tắc bị mờ.",
-    "Sửa lỗi đếm thừa quyền READ_EXTERNAL_STORAGE trên Android 13–16 (hết tình trạng báo kẹt 14/15).",
-    "Nâng cấp cấp quyền thủ công bằng popup bấm 'Cho phép' trực tiếp cùng nút 1 chạm cho Truy cập thông báo và Pin không hạn chế."
+    "Khắc phục lỗi xoay mãi 'Đang khởi động…' trong khung chia màn hình: tự thử lại thông minh khi cầu nối bận, dừng vòng xoay và hiện rõ lý do kèm nút 'Thử lại' 1 chạm nếu mất cầu nối ADB.",
+    "Sửa lỗi báo xanh 'Đã sẵn sàng' giả khi chưa ghép cầu nối ADB hoặc chưa hoàn tất bước Samsung; nhắc bật lại cổng cục bộ sau khi khởi động lại điện thoại.",
+    "Nâng cấp hướng dẫn ghép cầu nối cho người mới: tự kiểm tra Wi-Fi, Tùy chọn nhà phát triển, mở lại quyền thông báo khi bị từ chối và bổ sung mẹo mở rộng thông báo nhập mã 6 số trên Samsung.",
+    "Bỏ cảnh báo đỏ giả cho quyền mic của các ứng dụng bên thứ 3 khi bấm Cấp tất cả quyền tự động."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.8/TPlayAuto-1.8.8.apk",
-  "sha256": "aff50f9698e03ac46424faa3ea64f35faa8113ff714fe80eeec2bb1876a69a57",
-  "size": 34228884
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.9/TPlayAuto-1.8.9.apk",
+  "sha256": "96f3ee4d8c3de5aa382d3cd75ef5b6bf34ca75a0aafe1e91319d595b1419b64f",
+  "size": 34232104
 }
