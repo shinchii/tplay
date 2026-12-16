@@ -1,12 +1,12 @@
 {
-  "version": "1.8.6",
-  "versionCode": 10806,
-  "date": "15/12/2026",
+  "version": "1.8.7",
+  "versionCode": 10807,
+  "date": "16/12/2026",
   "notes": [
-    "Khắc phục lỗi âm thanh vẫn phát ra loa điện thoại trên một số máy nội địa / Android 15 (như Nubia MyOS 15): tự động chuyển sang chế độ Remote Submix qua cầu nối ADB khi không bắt được tiếng.",
-    "Thêm công tắc 'Chế độ tương thích cầu nối (Remote Submix)' trong Cài đặt → Âm thanh xe hơi để bật ngay cho các dòng máy kén âm thanh."
+    "Thêm công tắc 'Bộ mã hóa video phần mềm (sửa màn đen)' ngay tại tab Cài đặt — bật để khắc phục lỗi màn hình xe bị đen dù vẫn có tiếng trên các đầu xe kén hình (Mazda, Toyota Pioneer, máy Xiaomi…).",
+    "Tự động bật chế độ giữ màn hình cho máy Android 16+ (Samsung One UI 8.0) để tránh bị tắt ứng dụng trên xe khi màn hình điện thoại hết thời gian chờ."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.6/TPlayAuto-1.8.6.apk",
-  "sha256": "e391906fe5740cab89b380c9491d99598b9cc4a47c7c9360ca05e8b1dfc8722e",
-  "size": 34227144
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.7/TPlayAuto-1.8.7.apk",
+  "sha256": "9fbf22a4760635578dbecd7db0aaf1b00dfb0edfd7d5090423b29c161b76b102",
+  "size": 34227744
 }
