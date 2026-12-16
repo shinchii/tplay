@@ -1,12 +1,14 @@
 {
-  "version": "1.8.7",
-  "versionCode": 10807,
+  "version": "1.8.8",
+  "versionCode": 10808,
   "date": "16/12/2026",
   "notes": [
-    "Thêm công tắc 'Bộ mã hóa video phần mềm (sửa màn đen)' ngay tại tab Cài đặt — bật để khắc phục lỗi màn hình xe bị đen dù vẫn có tiếng trên các đầu xe kén hình (Mazda, Toyota Pioneer, máy Xiaomi…).",
-    "Tự động bật chế độ giữ màn hình cho máy Android 16+ (Samsung One UI 8.0) để tránh bị tắt ứng dụng trên xe khi màn hình điện thoại hết thời gian chờ."
+    "Cải thiện toàn diện luồng cấp quyền cho máy Samsung & Android 13+: đưa bước tắt Trình chặn tự động lên đầu trước khi ghép cầu nối ADB.",
+    "Tự động mở khóa 'Cài đặt bị hạn chế' (Restricted settings) qua cầu nối và bổ sung hướng dẫn + nút mở nhanh Thông tin ứng dụng nếu công tắc bị mờ.",
+    "Sửa lỗi đếm thừa quyền READ_EXTERNAL_STORAGE trên Android 13–16 (hết tình trạng báo kẹt 14/15).",
+    "Nâng cấp cấp quyền thủ công bằng popup bấm 'Cho phép' trực tiếp cùng nút 1 chạm cho Truy cập thông báo và Pin không hạn chế."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.7/TPlayAuto-1.8.7.apk",
-  "sha256": "9fbf22a4760635578dbecd7db0aaf1b00dfb0edfd7d5090423b29c161b76b102",
-  "size": 34227744
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.8/TPlayAuto-1.8.8.apk",
+  "sha256": "aff50f9698e03ac46424faa3ea64f35faa8113ff714fe80eeec2bb1876a69a57",
+  "size": 34228884
 }
