@@ -1,14 +1,12 @@
 {
-  "version": "1.8.9",
-  "versionCode": 10809,
-  "date": "16/12/2026",
+  "version": "1.9.0",
+  "versionCode": 10900,
+  "date": "17/12/2026",
   "notes": [
-    "Khắc phục lỗi xoay mãi 'Đang khởi động…' trong khung chia màn hình: tự thử lại thông minh khi cầu nối bận, dừng vòng xoay và hiện rõ lý do kèm nút 'Thử lại' 1 chạm nếu mất cầu nối ADB.",
-    "Sửa lỗi báo xanh 'Đã sẵn sàng' giả khi chưa ghép cầu nối ADB hoặc chưa hoàn tất bước Samsung; nhắc bật lại cổng cục bộ sau khi khởi động lại điện thoại.",
-    "Nâng cấp hướng dẫn ghép cầu nối cho người mới: tự kiểm tra Wi-Fi, Tùy chọn nhà phát triển, mở lại quyền thông báo khi bị từ chối và bổ sung mẹo mở rộng thông báo nhập mã 6 số trên Samsung.",
-    "Bỏ cảnh báo đỏ giả cho quyền mic của các ứng dụng bên thứ 3 khi bấm Cấp tất cả quyền tự động."
+    "Khắc phục triệt để lỗi treo xoay 'Đang khởi động…' và sập cầu nối (DeadObjectException) khi mở song song 2 ứng dụng bản đồ (ví dụ Google Maps + Vietmap Live) trong chế độ chia màn hình không đều.",
+    "Tự động khởi tạo lại cầu nối helper khi tiến trình nền bị ngắt bất ngờ để ứng dụng trên màn hình xe mở lại ngay lập tức."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.8.9/TPlayAuto-1.8.9.apk",
-  "sha256": "96f3ee4d8c3de5aa382d3cd75ef5b6bf34ca75a0aafe1e91319d595b1419b64f",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.0/TPlayAuto-1.9.0.apk",
+  "sha256": "81f7cbf65373f2d1e21021c8f22fbae564b5857c073d4e83b57637e4b6e70233",
   "size": 34232104
 }
