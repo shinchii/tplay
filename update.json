@@ -1,12 +1,11 @@
 {
-  "version": "1.9.0",
-  "versionCode": 10900,
+  "version": "1.9.1",
+  "versionCode": 10901,
   "date": "17/12/2026",
   "notes": [
-    "Khắc phục triệt để lỗi treo xoay 'Đang khởi động…' và sập cầu nối (DeadObjectException) khi mở song song 2 ứng dụng bản đồ (ví dụ Google Maps + Vietmap Live) trong chế độ chia màn hình không đều.",
-    "Tự động khởi tạo lại cầu nối helper khi tiến trình nền bị ngắt bất ngờ để ứng dụng trên màn hình xe mở lại ngay lập tức."
+    "Khắc phục lỗi mất mạng 4G/5G khi kết nối không dây qua cục dongle Android Auto hoặc đầu xe (như Samsung S24 Ultra): chủ động giữ kết nối dữ liệu di động chạy song song với Wi-Fi cục bộ trong suốt phiên chiếu."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.0/TPlayAuto-1.9.0.apk",
-  "sha256": "81f7cbf65373f2d1e21021c8f22fbae564b5857c073d4e83b57637e4b6e70233",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.1/TPlayAuto-1.9.1.apk",
+  "sha256": "2a3e832759752f78f0ba1a759e631975c01f003fcbfd1a27aca3ad3b57bc6579",
   "size": 34232104
 }
