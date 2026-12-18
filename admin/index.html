@@ -27,8 +27,25 @@ pre{white-space:pre-wrap;background:#0e1422;padding:10px;border-radius:10px;max-
   <button onclick="login()">Đăng nhập</button>
 </div>
 <div id="app" style="display:none">
-  <div class="tabs row" style="margin-bottom:12px"><button class="on" data-t="stats">Thống kê</button><button data-t="users">Khách hàng</button><button data-t="logs">Nhật ký</button><button data-t="promos">Mã khuyến mãi</button><button data-t="crashes">Lỗi app</button><button data-t="drives">Thống kê lỗi</button><button data-t="push">Gửi thông báo</button></div>
+  <div class="tabs row" style="margin-bottom:12px"><button class="on" data-t="stats">Thống kê</button><button data-t="orders">Đơn hàng</button><button data-t="users">Khách hàng</button><button data-t="logs">Nhật ký</button><button data-t="promos">Mã khuyến mãi</button><button data-t="crashes">Lỗi app</button><button data-t="drives">Thống kê lỗi</button><button data-t="push">Gửi thông báo</button></div>
   <section id="t-stats"><div class="card" id="stats">Đang tải…</div></section>
+  <section id="t-orders" style="display:none">
+    <div class="card">
+      <div class="row" style="justify-content:space-between"><h2 style="flex:1">Lịch sử đơn hàng</h2><button class="sec" onclick="loadOrders()" style="flex:0;white-space:nowrap">Làm mới</button></div>
+      <div class="row" style="margin-bottom:6px">
+        <input id="oq" placeholder="Tìm theo mã đơn (VD: 8UM2W8), SĐT, email hoặc tên gói..." style="flex:3" oninput="renderOrders()" onkeydown="if(event.key==='Enter')searchOrderCode()">
+        <button onclick="searchOrderCode()" style="flex:0;white-space:nowrap">Tra mã đơn</button>
+      </div>
+      <div class="tabs row" id="of" style="margin-bottom:6px">
+        <button class="on" data-f="paid">Đã thanh toán</button>
+        <button data-f="plan">Gia hạn / Gói</button>
+        <button data-f="dashboard">Bảng lái</button>
+        <button data-f="pending">Chờ / Thiếu tiền</button>
+        <button data-f="all">Tất cả</button>
+      </div>
+      <div id="olist">Đang tải…</div>
+    </div>
+  </section>
   <section id="t-users" style="display:none">
     <div class="card"><div class="row"><input id="q" placeholder="Số điện thoại hoặc email khách" style="flex:3"><button onclick="find()" style="flex:0">Tìm</button></div></div>
     <div class="card" id="res" style="display:none"></div>
@@ -181,7 +198,62 @@ async function call(name,data){
   if(r.error) throw new Error(r.error.status==="PERMISSION_DENIED"?"Tài khoản này không có quyền quản trị":r.error.message);
   return r.result;
 }
-let ulist=null, uf="all";
+let ulist=null, uf="all", olist=null, ofilt="paid";
+const oStatusVi={paid:["Đã TT","var(--ok)"],underpaid:["Thiếu tiền","var(--err)"],pending:["Chờ CK","var(--mut)"]};
+async function loadOrders(code){
+  $("olist").textContent="Đang tải…";
+  try{
+    const r=await call("adminOrders", code?{code}:{});
+    olist=r.orders||[];
+    if(code){
+      ofilt="all";
+      document.querySelectorAll("#of button").forEach(x=>x.classList.toggle("on",x.dataset.f==="all"));
+    }
+    renderOrders();
+  }catch(e){$("olist").textContent=e.message}
+}
+function searchOrderCode(){
+  const raw=$("oq").value.trim().toUpperCase().replace(/^TPLAY\s*/i,"");
+  if(/^[A-Z0-9]{6}$/.test(raw)) loadOrders(raw);
+  else if(!raw) loadOrders();
+  else renderOrders();
+}
+function renderOrders(){
+  if(!olist)return;
+  const q=$("oq").value.trim().toLowerCase().replace(/^tplay\s+/,"");
+  const rows=olist.filter(o=>{
+    if(ofilt==="paid"&&o.status!=="paid")return false;
+    if(ofilt==="plan"&&(o.status!=="paid"||o.type!=="plan"))return false;
+    if(ofilt==="dashboard"&&(o.status!=="paid"||o.type!=="dashboard"))return false;
+    if(ofilt==="pending"&&o.status==="paid")return false;
+    if(!q)return true;
+    const hay=(o.code+" "+o.identifier+" "+(planVi[o.plan]||o.plan)+" "+(o.promo||"")).toLowerCase();
+    return hay.includes(q);
+  });
+  const paidRows=olist.filter(o=>o.status==="paid");
+  const planCnt=paidRows.filter(o=>o.type==="plan").length;
+  const dashCnt=paidRows.filter(o=>o.type==="dashboard").length;
+  $("olist").innerHTML=`<p class="mut">${rows.length} đơn đang hiện · trong ${olist.length} đơn mới nhất: <b>${paidRows.length}</b> đã thanh toán (gia hạn/gói ${planCnt} · bảng lái ${dashCnt})</p>
+  <div style="overflow-x:auto"><table><tr><th>Thời gian</th><th>Mã đơn</th><th>Khách</th><th>Loại</th><th>Chi tiết</th><th>Số tiền</th><th>KM / GT</th><th>Trạng thái</th></tr>
+  ${rows.length?rows.map(o=>{
+    const [st,sc]=oStatusVi[o.status]||[o.status,"var(--mut)"];
+    const isDash=o.type==="dashboard";
+    const typeTag=isDash?'<span class="app-tag app-lite">Bảng lái</span>':'<span class="app-tag app-auto">Gia hạn</span>';
+    const amt=o.currency==="USD"?`US$${o.usd} <span class="mut">PayPal</span>`:vnd(o.received||o.amount);
+    const extra=o.status==="underpaid"&&o.received?`<br><span class="mut">cần ${vnd(o.amount)}</span>`:"";
+    const promoTxt=o.promo?`${esc(o.promo)}${o.hasReferrer?' <span class="mut">(GT)</span>':""}`:'<span class="mut">—</span>';
+    return `<tr>
+      <td style="white-space:nowrap">${d(o.paidAt||o.createdAt)}</td>
+      <td><code>${esc(o.code)}</code></td>
+      <td>${o.identifier?`<a href="javascript:void(0)" style="color:var(--pri);font-weight:600;text-decoration:none" onclick="openUser('${esc(o.identifier)}')">${esc(o.identifier)}</a>`:'<span class="mut">—</span>'}</td>
+      <td>${typeTag}</td>
+      <td>${esc(planVi[o.plan]||o.plan)}</td>
+      <td style="white-space:nowrap"><b>${amt}</b>${extra}</td>
+      <td>${promoTxt}</td>
+      <td style="color:${sc};white-space:nowrap">${st}</td>
+    </tr>`;
+  }).join(""):'<tr><td colspan="8" class="mut">Không có đơn hàng nào khớp bộ lọc.</td></tr>'}</table></div>`;
+}
 function ustate(u){
   const now=Date.now();
   if(u.plan==="lifetime")return"lifetime";
@@ -208,6 +280,9 @@ function renderUsers(){
    <td>${u.paid?vnd(u.paid):'<span class="mut">0</span>'}</td><td>${esc(u.deviceName)||"—"}</td>
    <td>${u.createdAt?new Date(u.createdAt).toLocaleDateString("vi-VN"):"—"}</td></tr>`}).join("")}</table></div>`;
 }
+document.querySelectorAll("#of button").forEach(b=>b.onclick=()=>{
+  ofilt=b.dataset.f;document.querySelectorAll("#of button").forEach(x=>x.classList.toggle("on",x===b));renderOrders();
+});
 document.querySelectorAll("#uf button").forEach(b=>b.onclick=()=>{
   uf=b.dataset.f;document.querySelectorAll("#uf button").forEach(x=>x.classList.toggle("on",x===b));renderUsers();
 });
@@ -217,10 +292,10 @@ document.querySelectorAll("#lf button").forEach(b=>b.onclick=()=>{
 document.querySelectorAll("#cf button").forEach(b=>b.onclick=()=>{
   cf=b.dataset.a;document.querySelectorAll("#cf button").forEach(x=>x.classList.toggle("on",x===b));renderCrashes();
 });
-document.querySelectorAll(".tabs:not(#uf):not(#lf):not(#cf) button").forEach(b=>b.onclick=()=>{
-  document.querySelectorAll(".tabs:not(#uf):not(#lf):not(#cf) button").forEach(x=>x.classList.toggle("on",x===b));
-  ["stats","users","logs","promos","crashes","drives","push"].forEach(t=>$("t-"+t).style.display=t===b.dataset.t?"":"none");
-  if(b.dataset.t==="stats")loadStats(); if(b.dataset.t==="users"&&!ulist)loadUsers(); if(b.dataset.t==="promos")loadPromos(); if(b.dataset.t==="logs")loadLogs(); if(b.dataset.t==="crashes")loadCrashes(); if(b.dataset.t==="drives")loadDrives(); if(b.dataset.t==="push")loadPopup();
+document.querySelectorAll(".tabs:not(#uf):not(#of):not(#lf):not(#cf) button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tabs:not(#uf):not(#of):not(#lf):not(#cf) button").forEach(x=>x.classList.toggle("on",x===b));
+  ["stats","orders","users","logs","promos","crashes","drives","push"].forEach(t=>$("t-"+t).style.display=t===b.dataset.t?"":"none");
+  if(b.dataset.t==="stats")loadStats(); if(b.dataset.t==="orders")loadOrders(); if(b.dataset.t==="users"&&!ulist)loadUsers(); if(b.dataset.t==="promos")loadPromos(); if(b.dataset.t==="logs")loadLogs(); if(b.dataset.t==="crashes")loadCrashes(); if(b.dataset.t==="drives")loadDrives(); if(b.dataset.t==="push")loadPopup();
 });
 async function loadStats(){
   try{const s=await call("adminStats");const max=Math.max(1,...s.last14.map(x=>x.amount));
