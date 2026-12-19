@@ -1,12 +1,12 @@
 {
-  "version": "1.9.3",
-  "versionCode": 10903,
-  "date": "18/12/2026",
+  "version": "1.9.4",
+  "versionCode": 10904,
+  "date": "19/12/2026",
   "notes": [
-    "Hỗ trợ truyền mũi tên chỉ đường, khoảng cách và tên đường lên HUD / màn hình sau vô-lăng (VinFast VF8/VF9, Mazda, Hyundai/Kia, BMW...) khi dẫn đường bằng Google Maps hoặc Vietmap Live bản điện thoại.",
-    "Mở thẳng Spotify, Spotify Lite và YouTube Music bản đầy đủ toàn màn hình giống YouTube (khắc phục lỗi từ chối kết nối MediaBrowser)."
+    "Sửa lỗi đứng hình ngay ở khung hình đầu tiên (giống ảnh chụp màn hình) trên các đầu xe không gửi xác nhận ACK video như Toyota Pioneer 9 inch.",
+    "Bỏ công tắc gạt dễ bấm nhầm trong mục Nhà phát triển (tránh tự tắt cầu nối ADB), chỉ giữ nút thêm lên thanh vuốt xuống & Widget màn hình chính."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.3/TPlayAuto-1.9.3.apk",
-  "sha256": "ac3457f07222d132504900f2c302d4699471a771898a4a9473c4a31bad4b636d",
-  "size": 34232104
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.4/TPlayAuto-1.9.4.apk",
+  "sha256": "6c23a3035c9f7f246e3e2303682bb7984d8c50988765366661345360bc42dbb0",
+  "size": 34232280
 }
