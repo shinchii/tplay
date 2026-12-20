@@ -1,6 +1,6 @@
 {
-  "version": "1.9.5",
-  "versionCode": 10905,
+  "version": "1.9.6",
+  "versionCode": 10906,
   "date": "20/12/2026",
   "notes": [
     "Chống đơ và chớp tắt màn hình liên tục trên các đầu xe màn rộng gửi lặp cấu hình giao diện (UiConfig).",
@@ -8,7 +8,7 @@
     "Sửa lệnh giọng nói gọi điện bằng số (\"Gọi điện thoại số 098…\") không bị hiểu nhầm thành tìm tên danh bạ.",
     "Sửa lệnh giọng nói chỉ đường tự động dùng đúng bản đồ mặc định bạn đã chọn (VietMap Live) và nhận chuẩn câu \"bằng bản đồ VietMap\"."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.5/TPlayAuto-1.9.5.apk",
-  "sha256": "902d9a08f447d14c4de366bc9716c1fa3e20519c92d1732f0f4f14ab1db760bd",
-  "size": 35845287
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.6/TPlayAuto-1.9.6.apk",
+  "sha256": "e9993ee0baa0bbf3371cf1a5132f21b7ea036c6cb7b93bb9abc49dbb67d99b69",
+  "size": 34232280
 }
