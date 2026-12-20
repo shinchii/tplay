@@ -1,12 +1,14 @@
 {
-  "version": "1.9.4",
-  "versionCode": 10904,
-  "date": "19/12/2026",
+  "version": "1.9.5",
+  "versionCode": 10905,
+  "date": "20/12/2026",
   "notes": [
-    "Sửa lỗi đứng hình ngay ở khung hình đầu tiên (giống ảnh chụp màn hình) trên các đầu xe không gửi xác nhận ACK video như Toyota Pioneer 9 inch.",
-    "Bỏ công tắc gạt dễ bấm nhầm trong mục Nhà phát triển (tránh tự tắt cầu nối ADB), chỉ giữ nút thêm lên thanh vuốt xuống & Widget màn hình chính."
+    "Chống đơ và chớp tắt màn hình liên tục trên các đầu xe màn rộng gửi lặp cấu hình giao diện (UiConfig).",
+    "Tự động chuyển sang bộ mã hóa video phần mềm nếu bộ mã hóa phần cứng bị lỗi (CodecException) khi đang chiếu.",
+    "Sửa lệnh giọng nói gọi điện bằng số (\"Gọi điện thoại số 098…\") không bị hiểu nhầm thành tìm tên danh bạ.",
+    "Sửa lệnh giọng nói chỉ đường tự động dùng đúng bản đồ mặc định bạn đã chọn (VietMap Live) và nhận chuẩn câu \"bằng bản đồ VietMap\"."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.4/TPlayAuto-1.9.4.apk",
-  "sha256": "6c23a3035c9f7f246e3e2303682bb7984d8c50988765366661345360bc42dbb0",
-  "size": 34232280
+  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.5/TPlayAuto-1.9.5.apk",
+  "sha256": "902d9a08f447d14c4de366bc9716c1fa3e20519c92d1732f0f4f14ab1db760bd",
+  "size": 35845287
 }
