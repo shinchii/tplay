@@ -1,13 +1,13 @@
 {
-  "version": "2.0.2",
-  "versionCode": 20002,
+  "version": "2.0.3",
+  "versionCode": 20003,
   "date": "21/12/2026",
   "notes": [
-    "Cải thiện mạnh kết nối không dây (Wireless Android Auto): bổ sung quyền NEARBY_WIFI_DEVICES cho bản Lite trên Android 13–16, tự thử lại nối Wi-Fi không khóa BSSID, cải thiện bắt tay Bluetooth RFCOMM & TCP cho đầu xe và cục chuyển Carlinkit/AAWireless.",
-    "Bật ký APK chuẩn v2 + v3 giúp cập nhật OTA ổn định hơn trên các máy Samsung và Android đời mới.",
-    "Giữ nguyên toàn bộ tính năng bản 2.0.1 (TPlay Lite tích hợp sẵn, YouTube không quảng cáo, Bản đồ 3D dẫn đường, Mã QR nổi trên màn xe, sửa nút giọng nói vô-lăng VinFast VF3)."
+    "Sửa lỗi ra lệnh giọng nói khi tắt màn hình điện thoại hoặc bật chế độ Tự làm tối: tự đánh thức ngắn khi bấm mic, tự xử lý lỗi mic (Error 9/3) và tự nhả ngay sau khi nghe xong.",
+    "Nâng cấp tính năng Tắt / Tự làm tối màn hình điện thoại ổn định trên mọi dòng máy: tự chuyển sang phủ màn đen tuyền OLED giữ máy thức nếu hãng chặn tắt tấm nền vật lý.",
+    "Giữ nguyên toàn bộ cải tiến kết nối không dây (NEARBY_WIFI_DEVICES, fallback Wi-Fi/RFCOMM/TCP) và ký APK v2 + v3 của bản 2.0.2."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.2/TPlayAuto-2.0.2.apk",
-  "sha256": "59c734e8cdfde7f035f54d10126417b1d23bbfa2f8efe3ddd4f8e7927ac53a19",
-  "size": 51130761
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.3/TPlayAuto-2.0.3.apk",
+  "sha256": "871f86544e8126223cb11bd4cf2ba1c04d34e35ec6bc8bc620bb47e953d94c1d",
+  "size": 51130885
 }
