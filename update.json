@@ -1,14 +1,14 @@
 {
-  "version": "1.9.6",
-  "versionCode": 10906,
-  "date": "20/12/2026",
+  "version": "2.0.0",
+  "versionCode": 20000,
+  "date": "21/12/2026",
   "notes": [
-    "Chống đơ và chớp tắt màn hình liên tục trên các đầu xe màn rộng gửi lặp cấu hình giao diện (UiConfig).",
-    "Tự động chuyển sang bộ mã hóa video phần mềm nếu bộ mã hóa phần cứng bị lỗi (CodecException) khi đang chiếu.",
-    "Sửa lệnh giọng nói gọi điện bằng số (\"Gọi điện thoại số 098…\") không bị hiểu nhầm thành tìm tên danh bạ.",
-    "Sửa lệnh giọng nói chỉ đường tự động dùng đúng bản đồ mặc định bạn đã chọn (VietMap Live) và nhận chuẩn câu \"bằng bản đồ VietMap\"."
+    "Tích hợp sẵn chế độ TPlay Lite (không cần bật Chế độ nhà phát triển, an toàn Ngân hàng & VNeID) ngay trong cùng 1 ứng dụng, chuyển đổi 1 chạm giữa Bản đầy đủ và Bản Lite.",
+    "YouTube gốc không quảng cáo & Bản đồ 3D dẫn đường giọng nói tiếng Việt tích hợp sẵn cho chế độ Lite, hỗ trợ cảm ứng đa điểm và núm xoay xe không cảm ứng.",
+    "Đưa mã QR chuyển khoản của bạn nổi trực tiếp lên màn hình ô tô — kéo di chuyển, phóng to/thu nhỏ hoặc đóng ngay trên màn xe.",
+    "Tối ưu kích thước APK gọn nhẹ, giữ nguyên 100% tính năng bản Đầy đủ cùng các bản sửa lỗi ổn định giọng nói và màn hình."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v1.9.6/TPlayAuto-1.9.6.apk",
-  "sha256": "e9993ee0baa0bbf3371cf1a5132f21b7ea036c6cb7b93bb9abc49dbb67d99b69",
-  "size": 34232280
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.0/TPlayAuto-2.0.0.apk",
+  "sha256": "c9755b3363152e233f965773eb0c9508bfd6313645cf3bc29672981457b22486",
+  "size": 51042040
 }
