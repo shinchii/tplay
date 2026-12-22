@@ -1,13 +1,12 @@
 {
-  "version": "2.0.3",
-  "versionCode": 20003,
-  "date": "21/12/2026",
+  "version": "2.0.4",
+  "versionCode": 20004,
+  "date": "22/12/2026",
   "notes": [
-    "Sửa lỗi ra lệnh giọng nói khi tắt màn hình điện thoại hoặc bật chế độ Tự làm tối: tự đánh thức ngắn khi bấm mic, tự xử lý lỗi mic (Error 9/3) và tự nhả ngay sau khi nghe xong.",
-    "Nâng cấp tính năng Tắt / Tự làm tối màn hình điện thoại ổn định trên mọi dòng máy: tự chuyển sang phủ màn đen tuyền OLED giữ máy thức nếu hãng chặn tắt tấm nền vật lý.",
-    "Giữ nguyên toàn bộ cải tiến kết nối không dây (NEARBY_WIFI_DEVICES, fallback Wi-Fi/RFCOMM/TCP) và ký APK v2 + v3 của bản 2.0.2."
+    "Sửa triệt để lỗi ra lệnh giọng nói chập chờn (Error 9) trên Android 14/15/16 khi kết nối không dây tự động từ nền: tự động nâng cấp dịch vụ nền lên quyền micro (FOREGROUND_SERVICE_TYPE_MICROPHONE) và kết nối lại trình nhận dạng giọng nói ngay lần đầu bấm mic.",
+    "Tự động khôi phục quyền micro nền cho dịch vụ mỗi khi mở lại app TPlay trong lúc đang kết nối xe."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.3/TPlayAuto-2.0.3.apk",
-  "sha256": "871f86544e8126223cb11bd4cf2ba1c04d34e35ec6bc8bc620bb47e953d94c1d",
-  "size": 51130885
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.4/TPlayAuto-2.0.4.apk",
+  "sha256": "284f259602f792655658a78e28975dbe7b8c63c844a410c64d72117819619add",
+  "size": 51147351
 }
