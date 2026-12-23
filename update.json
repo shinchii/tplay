@@ -1,12 +1,12 @@
 {
-  "version": "2.0.7",
-  "versionCode": 20007,
+  "version": "2.0.8",
+  "versionCode": 20008,
   "date": "23/12/2026",
   "notes": [
-    "Sửa triệt để ra lệnh giọng nói dẫn đường sang VIETMAP Live: tự động chuyển địa chỉ tiếng Việt sang tọa độ và mở đúng chuẩn liên kết mà VIETMAP Live nhận trực tiếp để bấm Dẫn đường ngay.",
-    "Giữ nguyên toàn bộ cải tiến giọng nói của bản 2.0.6: tự tạm dừng nhạc khi nghe lệnh, sửa lỗi Error 9 lặp lại và gọi số điện thoại đọc tự nhiên."
+    "Sửa lỗi chỉ đường HUD chỉ lên 1 lần trên VinFast VF8 và các dòng xe có HUD: gửi đúng thứ tự quyền dẫn đường và tự động đồng bộ lại mũi tên rẽ mỗi khi kết nối lại hoặc quay lại từ màn hình xe.",
+    "Tối ưu độ mượt cho Xiaomi / Redmi / POCO (HyperOS): tự mở khóa quyền chạy nền, chống đóng băng tiến trình (Greeze) cho TPlay và các ứng dụng Chia màn hình, giữ xung bộ mã hóa video ổn định và dùng phủ đen OLED thay tắt tấm nền vật lý để không bị tụt FPS."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.7/TPlayAuto-2.0.7.apk",
-  "sha256": "bd5bc54a396c887ab252cb12940ccd3aa573f22ae20f0c67007cd1e95d1f956d",
-  "size": 51180336
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.8/TPlayAuto-2.0.8.apk",
+  "sha256": "801a4bd524c476ce08017714a9d68c076d3bdeac0864d461001184cd86c58f98",
+  "size": 51180345
 }
