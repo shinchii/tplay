@@ -1,12 +1,14 @@
 {
-  "version": "2.0.4",
-  "versionCode": 20004,
-  "date": "22/12/2026",
+  "version": "2.0.5",
+  "versionCode": 20005,
+  "date": "23/12/2026",
   "notes": [
-    "Sửa triệt để lỗi ra lệnh giọng nói chập chờn (Error 9) trên Android 14/15/16 khi kết nối không dây tự động từ nền: tự động nâng cấp dịch vụ nền lên quyền micro (FOREGROUND_SERVICE_TYPE_MICROPHONE) và kết nối lại trình nhận dạng giọng nói ngay lần đầu bấm mic.",
-    "Tự động khôi phục quyền micro nền cho dịch vụ mỗi khi mở lại app TPlay trong lúc đang kết nối xe."
+    "TPlay Lite: tích hợp Google Maps 3D thật (microG Maps) có Tìm kiếm, bàn phím, HUD chỉ đường và nút tải cài 1 chạm trong Setup Wizard (không cần ADB).",
+    "YouTube Lite: phát tiếng thẳng loa xe mượt mà (im loa điện thoại), phát nền không tắt nhạc khi phóng to bản đồ, điều khiển nút vô-lăng, xem Fullscreen tự ẩn nút, thanh tua kéo tay, chọn độ phân giải 360p-1080p, Tự phát, Lặp bài và gợi ý tìm kiếm.",
+    "Chia sẻ từ điện thoại lên màn xe (ShareToCar) cho YouTube & Google Maps; mở khóa Bong bóng tốc độ Vietmap Live ngay trong bản Lite; sửa giọng nói bản Lite và mở khóa tìm kiếm khi đang di chuyển.",
+    "TPlay Auto Đầy đủ: sửa cảm ứng đa điểm 2 ngón (zoom bản đồ) trên các app chiếu màn hình."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.4/TPlayAuto-2.0.4.apk",
-  "sha256": "284f259602f792655658a78e28975dbe7b8c63c844a410c64d72117819619add",
-  "size": 51147351
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.5/TPlayAuto-2.0.5.apk",
+  "sha256": "4a8c8b4d1b0f190d0b7e537e2c5356cbaa5ef711b7244e10eea4a51374ede042",
+  "size": 51180335
 }
