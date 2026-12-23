@@ -1,14 +1,15 @@
 {
-  "version": "2.0.5",
-  "versionCode": 20005,
+  "version": "2.0.6",
+  "versionCode": 20006,
   "date": "23/12/2026",
   "notes": [
-    "TPlay Lite: tích hợp Google Maps 3D thật (microG Maps) có Tìm kiếm, bàn phím, HUD chỉ đường và nút tải cài 1 chạm trong Setup Wizard (không cần ADB).",
-    "YouTube Lite: phát tiếng thẳng loa xe mượt mà (im loa điện thoại), phát nền không tắt nhạc khi phóng to bản đồ, điều khiển nút vô-lăng, xem Fullscreen tự ẩn nút, thanh tua kéo tay, chọn độ phân giải 360p-1080p, Tự phát, Lặp bài và gợi ý tìm kiếm.",
-    "Chia sẻ từ điện thoại lên màn xe (ShareToCar) cho YouTube & Google Maps; mở khóa Bong bóng tốc độ Vietmap Live ngay trong bản Lite; sửa giọng nói bản Lite và mở khóa tìm kiếm khi đang di chuyển.",
-    "TPlay Auto Đầy đủ: sửa cảm ứng đa điểm 2 ngón (zoom bản đồ) trên các app chiếu màn hình."
+    "Ra lệnh giọng nói: tự tạm dừng nhạc khi bấm mic để không lẫn tiếng nhạc vào câu lệnh, xong lệnh tự phát nhạc tiếp.",
+    "Sửa lỗi ra lệnh giọng nói bị Error 9 trở lại sau vài phút trên Android 14/15/16: tự làm mới quyền mic mỗi lần bấm nút.",
+    "Sửa lỗi đọc số điện thoại bị báo không có trong danh bạ (hỗ trợ 'gọi cho số...', dấu chấm, số ghép tiếng Việt và tự tách dãy số).",
+    "Sửa dẫn đường bằng VIETMAP Live qua giọng nói: mở thẳng vào khung Chia màn hình với địa chỉ đã đọc, không bị nhảy sang Google Maps.",
+    "Bổ sung nhật ký kiểm tra kênh HUD của xe / cục không dây."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.5/TPlayAuto-2.0.5.apk",
-  "sha256": "4a8c8b4d1b0f190d0b7e537e2c5356cbaa5ef711b7244e10eea4a51374ede042",
-  "size": 51180335
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.6/TPlayAuto-2.0.6.apk",
+  "sha256": "09266abc91e61f0d9b2a27032d8a1630c90fb805c98bdf9961d273b576386ec9",
+  "size": 51180348
 }
