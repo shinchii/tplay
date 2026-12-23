@@ -1,15 +1,12 @@
 {
-  "version": "2.0.6",
-  "versionCode": 20006,
+  "version": "2.0.7",
+  "versionCode": 20007,
   "date": "23/12/2026",
   "notes": [
-    "Ra lệnh giọng nói: tự tạm dừng nhạc khi bấm mic để không lẫn tiếng nhạc vào câu lệnh, xong lệnh tự phát nhạc tiếp.",
-    "Sửa lỗi ra lệnh giọng nói bị Error 9 trở lại sau vài phút trên Android 14/15/16: tự làm mới quyền mic mỗi lần bấm nút.",
-    "Sửa lỗi đọc số điện thoại bị báo không có trong danh bạ (hỗ trợ 'gọi cho số...', dấu chấm, số ghép tiếng Việt và tự tách dãy số).",
-    "Sửa dẫn đường bằng VIETMAP Live qua giọng nói: mở thẳng vào khung Chia màn hình với địa chỉ đã đọc, không bị nhảy sang Google Maps.",
-    "Bổ sung nhật ký kiểm tra kênh HUD của xe / cục không dây."
+    "Sửa triệt để ra lệnh giọng nói dẫn đường sang VIETMAP Live: tự động chuyển địa chỉ tiếng Việt sang tọa độ và mở đúng chuẩn liên kết mà VIETMAP Live nhận trực tiếp để bấm Dẫn đường ngay.",
+    "Giữ nguyên toàn bộ cải tiến giọng nói của bản 2.0.6: tự tạm dừng nhạc khi nghe lệnh, sửa lỗi Error 9 lặp lại và gọi số điện thoại đọc tự nhiên."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.6/TPlayAuto-2.0.6.apk",
-  "sha256": "09266abc91e61f0d9b2a27032d8a1630c90fb805c98bdf9961d273b576386ec9",
-  "size": 51180348
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.7/TPlayAuto-2.0.7.apk",
+  "sha256": "bd5bc54a396c887ab252cb12940ccd3aa573f22ae20f0c67007cd1e95d1f956d",
+  "size": 51180336
 }
