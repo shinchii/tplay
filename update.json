@@ -1,12 +1,12 @@
 {
-  "version": "2.0.9",
-  "versionCode": 20009,
+  "version": "2.0.10",
+  "versionCode": 20010,
   "date": "24/12/2026",
   "notes": [
-    "Làm rõ giao diện thanh toán gia hạn gói & mua Bảng lái: nổi bật nút Lấy mã QR chuyển khoản (VietQR), tách rõ tùy chọn PayPal dành cho khách ở nước ngoài và luôn cho phép chuyển về chuyển khoản ngân hàng Việt Nam kể cả khi máy dùng tiếng Anh.",
-    "Giữ nguyên toàn bộ bản vá HUD VinFast VF8, dẫn đường VIETMAP Live và tối ưu mượt cho Xiaomi / HyperOS."
+    "Ra mắt bảng lái mới VIP Tết (50.000đ · dùng thử 10 phút · gói Vĩnh viễn được chọn miễn phí): giao diện Ngày/Đêm với Hoa Đào / Hoa Mai, đèn lồng đỏ, pháo hoa, đếm ngược tự động đến Xuân Đinh Mùi và chạm đổi trực tiếp 40 dòng xe + màu sơn.",
+    "Cải thiện đồng bộ tên bài hát & nút điều khiển YouTube trên thanh dock ổn định hơn trên Xiaomi / HyperOS."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.9/TPlayAuto-2.0.9.apk",
-  "sha256": "125d90b4fe1362a99c7cb2a671cb8218bd9715157d14f6609f28f251a3eadd52",
-  "size": 51180429
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.10/TPlayAuto-2.0.10.apk",
+  "sha256": "05dd5447ac87980bf449a3eafa5bf6a242e1afe5dff859fe532c49c2478e9ece",
+  "size": 51880532
 }
