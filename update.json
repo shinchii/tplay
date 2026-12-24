@@ -1,12 +1,12 @@
 {
-  "version": "2.0.8",
-  "versionCode": 20008,
-  "date": "23/12/2026",
+  "version": "2.0.9",
+  "versionCode": 20009,
+  "date": "24/12/2026",
   "notes": [
-    "Sửa lỗi chỉ đường HUD chỉ lên 1 lần trên VinFast VF8 và các dòng xe có HUD: gửi đúng thứ tự quyền dẫn đường và tự động đồng bộ lại mũi tên rẽ mỗi khi kết nối lại hoặc quay lại từ màn hình xe.",
-    "Tối ưu độ mượt cho Xiaomi / Redmi / POCO (HyperOS): tự mở khóa quyền chạy nền, chống đóng băng tiến trình (Greeze) cho TPlay và các ứng dụng Chia màn hình, giữ xung bộ mã hóa video ổn định và dùng phủ đen OLED thay tắt tấm nền vật lý để không bị tụt FPS."
+    "Làm rõ giao diện thanh toán gia hạn gói & mua Bảng lái: nổi bật nút Lấy mã QR chuyển khoản (VietQR), tách rõ tùy chọn PayPal dành cho khách ở nước ngoài và luôn cho phép chuyển về chuyển khoản ngân hàng Việt Nam kể cả khi máy dùng tiếng Anh.",
+    "Giữ nguyên toàn bộ bản vá HUD VinFast VF8, dẫn đường VIETMAP Live và tối ưu mượt cho Xiaomi / HyperOS."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.8/TPlayAuto-2.0.8.apk",
-  "sha256": "801a4bd524c476ce08017714a9d68c076d3bdeac0864d461001184cd86c58f98",
-  "size": 51180345
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.9/TPlayAuto-2.0.9.apk",
+  "sha256": "125d90b4fe1362a99c7cb2a671cb8218bd9715157d14f6609f28f251a3eadd52",
+  "size": 51180429
 }
