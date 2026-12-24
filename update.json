@@ -1,12 +1,12 @@
 {
-  "version": "2.0.10",
-  "versionCode": 20010,
+  "version": "2.1.0",
+  "versionCode": 20100,
   "date": "24/12/2026",
   "notes": [
-    "Ra mắt bảng lái mới VIP Tết (50.000đ · dùng thử 10 phút · gói Vĩnh viễn được chọn miễn phí): giao diện Ngày/Đêm với Hoa Đào / Hoa Mai, đèn lồng đỏ, pháo hoa, đếm ngược tự động đến Xuân Đinh Mùi và chạm đổi trực tiếp 40 dòng xe + màu sơn.",
-    "Cải thiện đồng bộ tên bài hát & nút điều khiển YouTube trên thanh dock ổn định hơn trên Xiaomi / HyperOS."
+    "Sửa lỗi đen màn hình VIETMAP Live khi ra lệnh giọng nói chỉ đường lúc Vietmap đang mở sẵn trên màn xe: gửi địa chỉ trực tiếp vào phiên bản đồ đang chạy mà không tạo lại cửa sổ.",
+    "Giữ nguyên bảng lái VIP Tết và cải thiện đồng bộ tên bài hát / nút điều khiển YouTube trên Xiaomi / HyperOS."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.0.10/TPlayAuto-2.0.10.apk",
-  "sha256": "05dd5447ac87980bf449a3eafa5bf6a242e1afe5dff859fe532c49c2478e9ece",
-  "size": 51880532
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.0/TPlayAuto-2.1.0.apk",
+  "sha256": "38b32f1e217c6e024740fcfc20c14fa3ea4863bca90958568168b94f96db5676",
+  "size": 51880534
 }
