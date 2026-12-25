@@ -1,13 +1,12 @@
 {
-  "version": "2.1.1",
-  "versionCode": 20101,
-  "date": "24/12/2026",
+  "version": "2.1.2",
+  "versionCode": 20102,
+  "date": "25/12/2026",
   "notes": [
-    "Kho bảng lái: tách rõ Trọn bộ 9 bảng lái thường (120k) và gói mới Trọn bộ TẤT CẢ Thường + VIP (250k — tự động mở miễn phí mọi bảng lái mới về sau).",
-    "Vá triệt để lỗi mất HUD chỉ đường sau lần đầu cài trên KIA / Hyundai / VinFast VF8 & VIETMAP Live, tự gửi lại HUD sau khi tắt cam 360.",
-    "Vá lỗi treo im khi ra lệnh giọng nói qua mic xe trên VF8 / HyperOS và thêm Bong bóng cảnh báo tốc độ WYN (Beta) cho cả bản Full & Lite."
+    "Sửa lỗi báo tích xanh giả cho Cầu nối ADB: chỉ hiện xanh khi Gỡ lỗi không dây đang bật hoặc cổng nội bộ đang mở; nếu đang tắt sẽ cảnh báo rõ và bấm 1 chạm mở thẳng Tùy chọn nhà phát triển.",
+    "Thêm nút Mở Giới thiệu điện thoại và Dán từ bộ nhớ tạm ngay dưới ô Địa chỉ Bluetooth điện thoại (Cài đặt → Kết nối) giúp nhập nhanh cho xe Peugeot, Hyundai, Kia dùng bản Lite."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.1/TPlayAuto-2.1.1.apk",
-  "sha256": "ef7fc515f1e649340ecdfedb20ae4e3d196b007d6831f9f12d92a0629c29f12e",
-  "size": 51896916
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.2/TPlayAuto-2.1.2.apk",
+  "sha256": "1d544ace0a8e71fe80337da581865caea7af7a3d17283af74b35ce1e67232c68",
+  "size": 51898042
 }
