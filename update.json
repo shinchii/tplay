@@ -1,12 +1,13 @@
 {
-  "version": "2.1.2",
-  "versionCode": 20102,
+  "version": "2.1.3",
+  "versionCode": 20103,
   "date": "25/12/2026",
   "notes": [
-    "Sửa lỗi báo tích xanh giả cho Cầu nối ADB: chỉ hiện xanh khi Gỡ lỗi không dây đang bật hoặc cổng nội bộ đang mở; nếu đang tắt sẽ cảnh báo rõ và bấm 1 chạm mở thẳng Tùy chọn nhà phát triển.",
-    "Thêm nút Mở Giới thiệu điện thoại và Dán từ bộ nhớ tạm ngay dưới ô Địa chỉ Bluetooth điện thoại (Cài đặt → Kết nối) giúp nhập nhanh cho xe Peugeot, Hyundai, Kia dùng bản Lite."
+    "Ra lệnh giọng nói: chủ động nâng cấp quyền micro trước khi nghe, bấm nút mic lần 2 chốt lệnh chạy ngay lập tức (tránh lỗi Error 5), tự gỡ kẹt và chuyển sang trình nhận dạng dự phòng nếu Google Speech bị treo 8 giây.",
+    "Âm thanh: mở rộng bộ đệm chờ (650 ms) riêng cho các đầu xe cửa sổ nhận nhỏ như Mazda 3 Panasonic CMU2 (window=4) giúp phát nhạc mượt, hết rớt gói / chập chờn.",
+    "Thiết lập Cầu nối ADB: sửa lỗi báo sai 'Cần kết nối Wi-Fi' khi máy đang bật VPN / tăng tốc 4G hoặc vừa bật Wi-Fi quay lại app."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.2/TPlayAuto-2.1.2.apk",
-  "sha256": "1d544ace0a8e71fe80337da581865caea7af7a3d17283af74b35ce1e67232c68",
-  "size": 51898042
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.3/TPlayAuto-2.1.3.apk",
+  "sha256": "c2d3f27193e9aeacb34fe5135aeb0a383ad82274fc40f7d4b2bbd04d066b9029",
+  "size": 51914441
 }
