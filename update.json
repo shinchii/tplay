@@ -1,14 +1,14 @@
 {
-  "version": "2.1.7",
-  "versionCode": 20107,
+  "version": "2.1.8",
+  "versionCode": 20108,
   "date": "28/12/2026",
   "notes": [
-    "Nâng cấp toàn diện Ra lệnh giọng nói bằng AI (thu âm trực tiếp từ mic xe + tự thích ứng độ ồn nền): nghe tiếng Việt 3 miền siêu chuẩn, phản hồi chưa tới 0.5 giây, hoạt động ổn định cả khi tắt màn hình, hết triệt để lỗi Error 9 và treo 8 giây (tự lùi về nhận dạng trên máy khi mất mạng).",
+    "Sửa lỗi bị kẹt thiếu quyền ACCESS_LOCAL_NETWORK khi kết nối Android Auto không dây trên các máy Android 17 / ColorOS 17 (tự nhận diện đúng quyền ROM hỗ trợ cho cả TPlay Lite và TPlay Full).",
+    "Nâng cấp toàn diện Ra lệnh giọng nói bằng AI (thu âm trực tiếp từ mic xe + tự thích ứng độ ồn nền): nghe tiếng Việt 3 miền siêu chuẩn, phản hồi chưa tới 0.5 giây, hoạt động ổn định cả khi tắt màn hình, hết triệt để lỗi Error 9 và treo 8 giây.",
     "Sửa lỗi ra lệnh giọng nói mở video YouTube và chỉ đường (microG Maps / Bản đồ 3D tích hợp) trên TPlay Lite.",
-    "Hỗ trợ màn hình dọc (Ford Everest, Jaecoo J5...) cho cả TPlay Full và TPlay Lite (Lite Minimal, VIP 3, VIP Tết).",
-    "Giữ nguyên các cải tiến bản trước: nút ẩn/hiện mã QR nổi trên thanh dock, chặn tự bật Nhà phát triển ngoài xe, tự gợi ý ghim nút Nhà phát triển sau thiết lập và sửa Bước 4/5 trên Xiaomi."
+    "Hỗ trợ màn hình dọc (Ford Everest, Jaecoo J5...) cho cả TPlay Full và TPlay Lite, cùng nút ẩn/hiện mã QR nổi trên thanh dock."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.7/TPlayAuto-2.1.7.apk",
-  "sha256": "87c7624283a7171dcc4c31c770e86e6be14250b98561f52c3a6d6eabda27fa35",
-  "size": 51950613
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.8/TPlayAuto-2.1.8.apk",
+  "sha256": "7cebc843853ef44471e70811aece0bca4d886339e37bb028cc97442b6b46f6df",
+  "size": 51950609
 }
