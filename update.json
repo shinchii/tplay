@@ -1,15 +1,14 @@
 {
-  "version": "2.1.6",
-  "versionCode": 20106,
-  "date": "27/12/2026",
+  "version": "2.1.7",
+  "versionCode": 20107,
+  "date": "28/12/2026",
   "notes": [
-    "Hỗ trợ màn hình dọc cho các dòng xe như Ford Everest, Jaecoo J5...: tự động chia trên/dưới đẹp mắt cho cả TPlay Full (chia màn, 4 nút chia nhanh trên thanh dock, thanh nhạc gọn) và TPlay Lite (YouTube ở trên + Bản đồ 3D ở dưới cho Lite Minimal, VIP 3 và VIP Tết).",
-    "Cải thiện Bước 4/5 thiết lập tự động trên Xiaomi/HyperOS: kiểm tra đúng trạng thái Gỡ lỗi USB (Cài đặt bảo mật), hiển thị chính xác quyền còn thiếu kèm nút cấp quyền trực tiếp 1 chạm.",
-    "Thêm nút ẩn/hiện mã QR nổi ngay trên thanh dock (chia màn, thanh bar và tất cả các bảng lái) khi bạn đã tải ảnh QR lên.",
-    "Khắc phục triệt để tình trạng Tùy chọn nhà phát triển tự bật lại sau khi thoát app và tắt bằng tay để mở app ngân hàng.",
-    "Tự gợi ý ghim nút tắt/bật Tùy chọn nhà phát triển (Widget màn hình chính hoặc ô Cài đặt nhanh trên Xiaomi) ngay sau khi hoàn tất thiết lập và sửa lỗi treo 8 giây ở giọng nói."
+    "Nâng cấp toàn diện Ra lệnh giọng nói bằng AI (thu âm trực tiếp từ mic xe + tự thích ứng độ ồn nền): nghe tiếng Việt 3 miền siêu chuẩn, phản hồi chưa tới 0.5 giây, hoạt động ổn định cả khi tắt màn hình, hết triệt để lỗi Error 9 và treo 8 giây (tự lùi về nhận dạng trên máy khi mất mạng).",
+    "Sửa lỗi ra lệnh giọng nói mở video YouTube và chỉ đường (microG Maps / Bản đồ 3D tích hợp) trên TPlay Lite.",
+    "Hỗ trợ màn hình dọc (Ford Everest, Jaecoo J5...) cho cả TPlay Full và TPlay Lite (Lite Minimal, VIP 3, VIP Tết).",
+    "Giữ nguyên các cải tiến bản trước: nút ẩn/hiện mã QR nổi trên thanh dock, chặn tự bật Nhà phát triển ngoài xe, tự gợi ý ghim nút Nhà phát triển sau thiết lập và sửa Bước 4/5 trên Xiaomi."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.6/TPlayAuto-2.1.6.apk",
-  "sha256": "92de16279a3bce7438d239763e1ca2fb0a0e29dded92eb72e17d64614026ec9a",
-  "size": 51934232
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.1.7/TPlayAuto-2.1.7.apk",
+  "sha256": "87c7624283a7171dcc4c31c770e86e6be14250b98561f52c3a6d6eabda27fa35",
+  "size": 51950613
 }
