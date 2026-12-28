@@ -1,7 +1,7 @@
 /**
- * Cloudflare Pages Function: POST /api/voice
- * Transcribes short 16 kHz mono WAV audio from TPlay Auto using Groq Whisper Large v3 Turbo.
- * Secret env var required in Cloudflare Pages: GROQ_API_KEY
+ * Cloudflare Worker for tplay.io.vn
+ * Serves static site assets via env.ASSETS and handles POST /api/voice via Groq Whisper Large v3 Turbo.
+ * Secret env var required in Cloudflare Workers: GROQ_API_KEY
  */
 const HALLUCINATIONS = [
   "cảm ơn các bạn đã theo dõi",
@@ -13,15 +13,27 @@ const HALLUCINATIONS = [
   "thanks for watching",
 ];
 
-export async function onRequestPost(context) {
-  const apiKey = context.env?.GROQ_API_KEY;
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === "/api/voice") {
+      if (request.method === "OPTIONS") return handleOptions();
+      if (request.method === "POST") return handleVoice(request, env);
+      return json({ ok: false, error: "method_not_allowed" }, 405);
+    }
+    return env.ASSETS.fetch(request);
+  },
+};
+
+async function handleVoice(request, env) {
+  const apiKey = env?.GROQ_API_KEY;
   if (!apiKey) {
     return json({ ok: false, error: "not_configured" }, 503);
   }
 
   let audioBuf;
   try {
-    audioBuf = await context.request.arrayBuffer();
+    audioBuf = await request.arrayBuffer();
   } catch {
     return json({ ok: false, error: "bad_body" }, 400);
   }
@@ -48,7 +60,7 @@ export async function onRequestPost(context) {
       headers: { Authorization: `Bearer ${apiKey}` },
       body: form,
     });
-  } catch (e) {
+  } catch {
     return json({ ok: false, error: "upstream_network" }, 502);
   }
 
@@ -75,7 +87,7 @@ export async function onRequestPost(context) {
   return json({ ok: true, text }, 200);
 }
 
-export async function onRequestOptions() {
+function handleOptions() {
   return new Response(null, {
     status: 204,
     headers: {
