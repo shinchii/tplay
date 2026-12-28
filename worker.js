@@ -78,7 +78,7 @@ async function handleVoice(request, env) {
     return json({ ok: false, error: "bad_upstream_json" }, 502);
   }
 
-  let text = (data?.text || "").trim();
+  let text = (data?.text || "").trim().replace(/[.?!,]+$/g, "").trim();
   const lower = text.toLowerCase();
   if (!text || HALLUCINATIONS.some((h) => lower.includes(h))) {
     text = "";
