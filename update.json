@@ -1,14 +1,14 @@
 {
-  "version": "2.2.0",
-  "versionCode": 20200,
-  "date": "28/12/2026",
+  "version": "2.2.1",
+  "versionCode": 20201,
+  "date": "29/12/2026",
   "notes": [
-    "Nút Sửa ngay 1 chạm khi thiếu quyền kết nối không dây (đặc biệt sau khi Xiaomi/HyperOS thu hồi quyền lúc cập nhật): bật thẳng bảng Cho phép Bluetooth/Wi-Fi ngay tại Trang chủ và tự kết nối lại.",
-    "Tự xóa khung cảnh báo đỏ cũ ngay khi quyền đã cấp đủ, giữ nút Tin tưởng đầu đĩa không bị biến mất sau 3 giây, đồng bộ kiểm tra quyền ACCESS_LOCAL_NETWORK.",
-    "Chống crash trên màn hình xe DPI thấp (< 120) và máy không hỗ trợ MediaProjection; tự kết nối lại microG Maps khi ra lệnh giọng nói; nhận diện màn hình dọc chính xác hơn.",
-    "Sửa triệt để các lỗi giọng nói AI: không bị kẹt tạm dừng nhạc khi hủy nhanh hoặc ra lệnh Tắt app nhạc, sửa tọa độ 0,0 trên ROM nội địa, tự tạm dừng YouTube Lite khi bấm nút Mic."
+    "Hoàn thiện chuyển đổi ngôn ngữ Tiếng Việt / Tiếng Anh 100% trên toàn bộ ứng dụng: giao diện điện thoại (Cửa hàng bảng lái, Thiết lập TPlay Lite, Trang chủ, Chẩn đoán lỗi, QR nhanh), tất cả 12 bảng lái màn hình xe, YouTube Lite, Bản đồ 3D (kể cả giọng đọc chỉ đường TTS) và các thông báo lỗi.",
+    "Nút Sửa ngay 1 chạm khi thiếu quyền kết nối không dây (bật thẳng bảng Cho phép Bluetooth/Wi-Fi ngay tại Trang chủ và tự kết nối lại).",
+    "Tự xóa khung cảnh báo đỏ cũ ngay khi quyền đã đủ, giữ nút Tin tưởng đầu đĩa không bị mất sau 3 giây, đồng bộ kiểm tra quyền ACCESS_LOCAL_NETWORK.",
+    "Chống crash trên màn hình xe DPI thấp (< 120), tối ưu giọng nói AI và tự kết nối lại microG Maps khi ra lệnh chỉ đường."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.0/TPlayAuto-2.2.0.apk",
-  "sha256": "ae1248c4e3355823f808f97a7be738cb3a5cadba465e9d00d14c1fc279900126",
-  "size": 51950610
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.1/TPlayAuto-2.2.1.apk",
+  "sha256": "72fc0020743dd8f63b22a129c1772a74997448745c8cf001d47d608cae2308c1",
+  "size": 51983355
 }
