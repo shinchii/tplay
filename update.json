@@ -1,14 +1,14 @@
 {
-  "version": "2.2.1",
-  "versionCode": 20201,
+  "version": "2.2.2",
+  "versionCode": 20202,
   "date": "29/12/2026",
   "notes": [
-    "Hoàn thiện chuyển đổi ngôn ngữ Tiếng Việt / Tiếng Anh 100% trên toàn bộ ứng dụng: giao diện điện thoại (Cửa hàng bảng lái, Thiết lập TPlay Lite, Trang chủ, Chẩn đoán lỗi, QR nhanh), tất cả 12 bảng lái màn hình xe, YouTube Lite, Bản đồ 3D (kể cả giọng đọc chỉ đường TTS) và các thông báo lỗi.",
-    "Nút Sửa ngay 1 chạm khi thiếu quyền kết nối không dây (bật thẳng bảng Cho phép Bluetooth/Wi-Fi ngay tại Trang chủ và tự kết nối lại).",
-    "Tự xóa khung cảnh báo đỏ cũ ngay khi quyền đã đủ, giữ nút Tin tưởng đầu đĩa không bị mất sau 3 giây, đồng bộ kiểm tra quyền ACCESS_LOCAL_NETWORK.",
-    "Chống crash trên màn hình xe DPI thấp (< 120), tối ưu giọng nói AI và tự kết nối lại microG Maps khi ra lệnh chỉ đường."
+    "Sửa lỗi không cảm ứng được trên đầu màn hình LG GEN5 Wide PIO (KIA Carnival KA4, Hyundai Creta…) khai báo sai kích thước panel 16000x0.",
+    "Sửa lỗi bấm mở được app nhưng không cảm ứng được bên trong app trên Samsung One UI / Android 14+ (Galaxy Z Fold 3…) do broadcast của helper bị chặn.",
+    "Sửa lỗi rút cáp khỏi xe vẫn bị mất loa ngoài điện thoại (giải phóng ngay AudioPolicy khi ngắt kết nối) và sửa lỗi nhận diện kênh âm thanh dẫn đường qua cầu ADB.",
+    "Chống crash khi hiển thị ảnh bìa nhạc, dò mDNS không dây, kết nối lại Shizuku, và giữ đầy đủ đa ngôn ngữ Tiếng Việt / Tiếng Anh 100% toàn ứng dụng."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.1/TPlayAuto-2.2.1.apk",
-  "sha256": "72fc0020743dd8f63b22a129c1772a74997448745c8cf001d47d608cae2308c1",
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.2/TPlayAuto-2.2.2.apk",
+  "sha256": "b2773d806e0a7fa1940fd96fbd60dba22beba9915927b5942dff07867f85983a",
   "size": 51983355
 }
