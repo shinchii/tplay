@@ -1,14 +1,14 @@
 {
-  "version": "2.2.3",
-  "versionCode": 20203,
+  "version": "2.2.4",
+  "versionCode": 20204,
   "date": "30/12/2026",
   "notes": [
-    "Sửa lỗi mất tiếng nhạc trên loa xe sau khi kết thúc cuộc gọi điện thoại (tự động xin lại audio focus khi cúp máy trên các đầu xe KIA/Hyundai GEN5 gửi LOSS).",
-    "Nâng cấp tìm tọa độ chỉ đường Vietmap Live theo đúng vị trí GPS hiện tại của xe và giới hạn chặt trong lãnh thổ Việt Nam (hết nhảy sai sang địa điểm nước ngoài).",
-    "Sửa lỗi không cảm ứng được trên đầu màn hình LG GEN5 Wide PIO (16000x0) và Samsung One UI / Android 14+ (Galaxy Z Fold 3…).",
-    "Sửa lỗi rút cáp khỏi xe vẫn bị mất loa ngoài điện thoại, chống crash ảnh bìa nhạc / mDNS và hỗ trợ song ngữ Việt–Anh 100% toàn ứng dụng."
+    "Sửa lỗi treo kết nối Android Auto không dây trên một số đầu xe (như BYD) khi bắt tay Bluetooth RFCOMM không phản hồi — tự giới hạn 12 giây mỗi lần thử, tự chuyển sang chế độ tương thích và tự giải phóng kết nối sau 60 giây để xe tự kết nối lại bình thường.",
+    "Sửa lỗi mất tiếng nhạc trên loa xe sau khi kết thúc cuộc gọi điện thoại (tự động xin lại audio focus khi cúp máy trên các đầu xe KIA/Hyundai GEN5).",
+    "Nâng cấp tìm tọa độ chỉ đường Vietmap Live theo đúng vị trí GPS hiện tại của xe và giới hạn chặt trong lãnh thổ Việt Nam.",
+    "Sửa lỗi không cảm ứng được trên đầu màn hình LG GEN5 Wide PIO (16000x0) và Samsung One UI / Android 14+ (Galaxy Z Fold 3…)."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.3/TPlayAuto-2.2.3.apk",
-  "sha256": "f2977e26199603d662afd34a2d25afffe0c18321327a6c8dacda7e76a3972c9f",
-  "size": 51983356
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.4/TPlayAuto-2.2.4.apk",
+  "sha256": "22dc08c0c2e73662d0b29c44015f746ef2300c15fa20d59cd9d80a90d2572f37",
+  "size": 51983360
 }
