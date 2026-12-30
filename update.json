@@ -1,14 +1,14 @@
 {
-  "version": "2.2.4",
-  "versionCode": 20204,
+  "version": "2.2.5",
+  "versionCode": 20205,
   "date": "30/12/2026",
   "notes": [
-    "Sửa lỗi treo kết nối Android Auto không dây trên một số đầu xe (như BYD) khi bắt tay Bluetooth RFCOMM không phản hồi — tự giới hạn 12 giây mỗi lần thử, tự chuyển sang chế độ tương thích và tự giải phóng kết nối sau 60 giây để xe tự kết nối lại bình thường.",
-    "Sửa lỗi mất tiếng nhạc trên loa xe sau khi kết thúc cuộc gọi điện thoại (tự động xin lại audio focus khi cúp máy trên các đầu xe KIA/Hyundai GEN5).",
-    "Nâng cấp tìm tọa độ chỉ đường Vietmap Live theo đúng vị trí GPS hiện tại của xe và giới hạn chặt trong lãnh thổ Việt Nam.",
-    "Sửa lỗi không cảm ứng được trên đầu màn hình LG GEN5 Wide PIO (16000x0) và Samsung One UI / Android 14+ (Galaxy Z Fold 3…)."
+    "Sửa triệt để lỗi tắt máy xuống xe, thoát app vẫn bị mất loa ngoài điện thoại (tự dọn tiến trình thu âm thanh ngầm và gỡ AudioPolicy ngay khi ngắt xe hoặc thoát app).",
+    "Giữ nguyên Tùy chọn nhà phát triển & cầu nối ADB khi chuyển từ Bản đầy đủ sang TPlay Lite để quay lại Bản đầy đủ vẫn load app bình thường.",
+    "Sửa lỗi tranh chấp kết nối Không dây và USB khi cắm cáp lên các xe có sẵn Android Auto không dây (như Mitsubishi 23SDA).",
+    "Sửa lỗi treo kết nối Android Auto không dây trên một số đầu xe (như BYD) với giới hạn timeout tự động."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.4/TPlayAuto-2.2.4.apk",
-  "sha256": "22dc08c0c2e73662d0b29c44015f746ef2300c15fa20d59cd9d80a90d2572f37",
-  "size": 51983360
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.5/TPlayAuto-2.2.5.apk",
+  "sha256": "341ee23635c381e0fcebae80041162d16d33b2c97092fb30d1e91b3aa53cd5d7",
+  "size": 51983367
 }
