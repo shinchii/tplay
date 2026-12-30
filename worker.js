@@ -50,7 +50,7 @@ async function handleVoice(request, env) {
   form.append("response_format", "json");
   form.append(
     "prompt",
-    "Mở bài hát, mở video YouTube, chỉ đường đến, dẫn đường tới, gọi điện thoại, tạm dừng, phát tiếp, bài tiếp theo, Vietmap, Google Maps, Zing MP3, Sơn Tùng M-TP, MCK.",
+    "Mở bài hát, mở nhạc, mở video YouTube, chỉ đường đến, dẫn đường đến, gọi điện thoại, tạm dừng, phát tiếp, bài tiếp theo. Vietmap, Google Maps, Zing MP3, Hồ Gươm, Cầu Giấy, Hà Nội, TP. Hồ Chí Minh, Đà Nẵng, Sa Đéc, Đồng Tháp, Cần Thơ, Hải Phòng, Nha Trang, khách sạn, bệnh viện, sân bay, Đàm Vĩnh Hưng, Sơn Tùng M-TP, Jack.",
   );
 
   let groqRes;
