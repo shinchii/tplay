@@ -1,14 +1,14 @@
 {
-  "version": "2.2.5",
-  "versionCode": 20205,
-  "date": "30/12/2026",
+  "version": "2.2.6",
+  "versionCode": 20206,
+  "date": "02/01/2027",
   "notes": [
-    "Sửa triệt để lỗi tắt máy xuống xe, thoát app vẫn bị mất loa ngoài điện thoại (tự dọn tiến trình thu âm thanh ngầm và gỡ AudioPolicy ngay khi ngắt xe hoặc thoát app).",
-    "Giữ nguyên Tùy chọn nhà phát triển & cầu nối ADB khi chuyển từ Bản đầy đủ sang TPlay Lite để quay lại Bản đầy đủ vẫn load app bình thường.",
-    "Sửa lỗi tranh chấp kết nối Không dây và USB khi cắm cáp lên các xe có sẵn Android Auto không dây (như Mitsubishi 23SDA).",
-    "Sửa lỗi treo kết nối Android Auto không dây trên một số đầu xe (như BYD) với giới hạn timeout tự động."
+    "Sửa lỗi lệch/kẹt cảm ứng trên đầu màn hình Toyota Pioneer 9 inch (Veloz/Avanza 1024x600 gửi tọa độ vượt khung).",
+    "Nâng cấp Bản đồ TPlay Lite: thêm nút chuyển nhanh 1 chạm giữa Google Maps 3D (microG) và Bản đồ 3D tích hợp ngay trên màn hình xe, thêm lớp Google Đường phố tiếng Việt và giới hạn tìm kiếm chuẩn Việt Nam.",
+    "Nâng cấp YouTube TPlay Lite: thêm chế độ Chỉ nghe nhạc (tiết kiệm 4G/RAM), bộ đệm mượt hơn trên 4G yếu + tự thử lại khi rớt mạng, và nhớ bài + mốc thời gian để Tiếp tục nghe 1 chạm.",
+    "Hoàn thiện nhận diện lệnh giọng nói tiếng Việt (\"Chỉ đường đi đến...\", \"Mở nhạc...\")."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.5/TPlayAuto-2.2.5.apk",
-  "sha256": "341ee23635c381e0fcebae80041162d16d33b2c97092fb30d1e91b3aa53cd5d7",
-  "size": 51983367
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.6/TPlayAuto-2.2.6.apk",
+  "sha256": "87732c4c906cc71d836a424f30609e8eae0290fbc8f2d9a9ac46512861fb157d",
+  "size": 51999738
 }
