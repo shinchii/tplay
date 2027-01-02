@@ -1,14 +1,14 @@
 {
-  "version": "2.2.6",
-  "versionCode": 20206,
+  "version": "2.2.7",
+  "versionCode": 20207,
   "date": "02/01/2027",
   "notes": [
-    "Sửa lỗi lệch/kẹt cảm ứng trên đầu màn hình Toyota Pioneer 9 inch (Veloz/Avanza 1024x600 gửi tọa độ vượt khung).",
-    "Nâng cấp Bản đồ TPlay Lite: thêm nút chuyển nhanh 1 chạm giữa Google Maps 3D (microG) và Bản đồ 3D tích hợp ngay trên màn hình xe, thêm lớp Google Đường phố tiếng Việt và giới hạn tìm kiếm chuẩn Việt Nam.",
-    "Nâng cấp YouTube TPlay Lite: thêm chế độ Chỉ nghe nhạc (tiết kiệm 4G/RAM), bộ đệm mượt hơn trên 4G yếu + tự thử lại khi rớt mạng, và nhớ bài + mốc thời gian để Tiếp tục nghe 1 chạm.",
-    "Hoàn thiện nhận diện lệnh giọng nói tiếng Việt (\"Chỉ đường đi đến...\", \"Mở nhạc...\")."
+    "Chống màn hình đen trên các đầu xe kén giải mã (Toyota Pioneer, Mazda...) bằng cách tự gửi lại cấu hình hình ảnh SPS/PPS mỗi khi xe bật màn hình TPlay hoặc đồng bộ lại khung hình.",
+    "Cải thiện cảm ứng trên đầu Toyota Pioneer 9 inch: tránh lệch tọa độ khi bấm nút viền xe, bổ sung xử lý nhả chạm (ACTION_UP) và đẩy trực tiếp cảm ứng vào giao diện.",
+    "Nâng cấp Bản đồ TPlay Lite: nút chuyển nhanh 1 chạm GMaps ↔ Bản đồ 3D tích hợp, lớp Google Đường phố tiếng Việt và tìm kiếm chuẩn Việt Nam.",
+    "Nâng cấp YouTube TPlay Lite: chế độ Chỉ nghe nhạc tiết kiệm 4G/RAM, bộ đệm mượt hơn + tự thử lại khi rớt 4G và nhớ bài đang nghe dở."
   ],
-  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.6/TPlayAuto-2.2.6.apk",
-  "sha256": "87732c4c906cc71d836a424f30609e8eae0290fbc8f2d9a9ac46512861fb157d",
-  "size": 51999738
+  "apk": "https://github.com/shinchii/tplay/releases/download/v2.2.7/TPlayAuto-2.2.7.apk",
+  "sha256": "f666793242d8e6bb576b77a42379a6c12c0a3ea9cda7ea44db588d5f89a44c04",
+  "size": 51999728
 }
